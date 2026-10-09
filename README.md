@@ -14,7 +14,7 @@ This project is developed collaboratively by the following team members:
 * **Haneen Mohammed Ali Atta** — Team Member
 * **Moamen Mohamed Abdel Aziz Ahmed** — Team Member
 * **Nagham Hamdy Mohamed** — Team Member
-* **Mohamedet Allah Amr Hamdy Ali** — Team Member
+* **Mennatullah Amr Hamdi Ali** — Team Member
 
 ## 🎯 Objectives
 
