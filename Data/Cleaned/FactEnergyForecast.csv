@@ -1,0 +1,3151 @@
+ForecastID,CountryID,Year,Indicator,Value,Unit,EnergySourceID,ScenarioID
+1,EGY,2026,Electricity generation,7.839153812,TWh,1,1
+2,EGY,2026,Electricity generation,10.1742582,TWh,2,1
+3,EGY,2026,Electricity generation,14.378664,TWh,3,1
+4,EGY,2026,Electricity generation,0,TWh,6,1
+5,EGY,2026,Electricity generation,18.70972777,TWh,8,1
+6,EGY,2026,Electricity generation,202.4645044,TWh,9,1
+7,EGY,2026,Electricity generation,0,TWh,7,1
+8,EGY,2026,Electricity generation,0,TWh,4,1
+9,EGY,2026,Installed capacity,3.579522289,GW,1,1
+10,EGY,2026,Installed capacity,3.318414286,GW,2,1
+11,EGY,2026,Installed capacity,2.83,GW,3,1
+12,EGY,2026,Installed capacity,0,GW,6,1
+13,EGY,2026,Installed capacity,0.13,GW,4,1
+14,EGY,2026,Electricity demand,252.1215447,TWh,,1
+15,EGY,2026,Total electricity generation,253.5663082,TWh,,1
+16,EGY,2026,Renewable electricity share,12.7745978,%,,1
+17,EGY,2026,Renewable installed capacity,9.857936574,GW,,1
+18,EGY,2026,Renewable installed capacity share,14.87791058,%,,1
+19,EGY,2026,Fossil thermal capacity,56.40094113,GW,,1
+20,EGY,2026,Unspecified capacity,0,GW,,1
+21,EGY,2026,Total installed capacity,66.2588777,GW,,1
+22,EGY,2026,Total final energy consumption,2556371.496,TJ,,1
+23,EGY,2026,Population,120282832.7,people,,1
+24,EGY,2026,Real GDP,5.24E+11,constant 2015 USD,,1
+25,EGY,2026,Final sector demand,984758.9963,TJ,,1
+26,EGY,2026,Final sector demand,634109.9766,TJ,,1
+27,EGY,2026,Final sector demand,573216.7519,TJ,,1
+28,EGY,2026,Final sector demand,196504.9108,TJ,,1
+29,EGY,2026,Final sector demand,54462.38212,TJ,,1
+30,EGY,2026,Final sector demand,113318.2304,TJ,,1
+31,EGY,2026,Fuel supply,65177.53135,TJ,7,1
+32,EGY,2026,Fuel imports,65177.53135,TJ,7,1
+33,EGY,2026,Fuel exports,0,TJ,7,1
+34,EGY,2026,Territorial fossil CO2,5.901874349,Mt CO2,7,1
+35,EGY,2026,Fuel supply,1656847.668,TJ,8,1
+36,EGY,2026,Fuel imports,596193.0014,TJ,8,1
+37,EGY,2026,Fuel exports,261868.2752,TJ,8,1
+38,EGY,2026,Primary production,1375489.942,TJ,8,1
+39,EGY,2026,Territorial fossil CO2,109.6250547,Mt CO2,8,1
+40,EGY,2026,Fuel supply,1856352.861,TJ,9,1
+41,EGY,2026,Fuel imports,692587.346,TJ,9,1
+42,EGY,2026,Fuel exports,229752.0469,TJ,9,1
+43,EGY,2026,Primary production,1393517.562,TJ,9,1
+44,EGY,2026,Territorial fossil CO2,101.4652186,Mt CO2,9,1
+45,EGY,2026,Biofuels and waste production proxy,155176.7823,TJ,,1
+46,EGY,2026,Modeled direct combustion CO2 by sector,26.77614155,Mt CO2,,1
+47,EGY,2026,Modeled direct combustion CO2 by sector,16.90800915,Mt CO2,,1
+48,EGY,2026,Modeled direct combustion CO2 by sector,71.39119911,Mt CO2,,1
+49,EGY,2026,Modeled direct combustion CO2 by sector,1.608322032,Mt CO2,,1
+50,EGY,2026,Modeled direct combustion CO2 by sector,1.005780421,Mt CO2,,1
+51,EGY,2026,Modeled direct combustion CO2 by sector,7.914556334,Mt CO2,,1
+52,EGY,2026,Modeled direct combustion CO2 by sector,94.77189146,Mt CO2,,1
+53,EGY,2026,Unallocated fossil CO2 reconciliation,-3.383752446,Mt CO2,,1
+54,EGY,2026,Total primary energy supply,3850166.316,TJ,,1
+55,EGY,2026,Fossil fuel supply,3578378.06,TJ,,1
+56,EGY,2026,Fossil share of energy supply,92.94086973,%,,1
+57,EGY,2026,Renewable share of energy supply,7.059130272,%,,1
+58,EGY,2026,Renewable final energy consumption,167671.9278,TJ,,1
+59,EGY,2026,Renewable final energy share,6.558981279,%,,1
+60,EGY,2026,Fossil final energy consumption,1802250.344,TJ,,1
+61,EGY,2026,Energy self-sufficiency,78.97829626,%,,1
+62,EGY,2026,Net fuel import dependency,22.39741055,%,,1
+63,EGY,2026,Fuel import cost,19302063500,constant 2023 USD,,1
+64,EGY,2026,Fuel export value,6611231323,constant 2023 USD,,1
+65,EGY,2026,Fuel trade balance,-12690832177,constant 2023 USD,,1
+66,EGY,2026,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+67,EGY,2026,Territorial fossil CO2 total,216.9921476,Mt CO2,,1
+68,EGY,2026,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+69,EGY,2026,Direct electricity carbon intensity,373.7558517,g CO2/kWh,,1
+70,EGY,2026,Territorial fossil CO2 per final energy,84.88286932,kg CO2/GJ,,1
+71,EGY,2027,Electricity generation,8.522964424,TWh,1,1
+72,EGY,2027,Electricity generation,11.0646684,TWh,2,1
+73,EGY,2027,Electricity generation,14.378664,TWh,3,1
+74,EGY,2027,Electricity generation,0,TWh,6,1
+75,EGY,2027,Electricity generation,19.26239599,TWh,8,1
+76,EGY,2027,Electricity generation,208.4451203,TWh,9,1
+77,EGY,2027,Electricity generation,0,TWh,7,1
+78,EGY,2027,Electricity generation,0,TWh,4,1
+79,EGY,2027,Installed capacity,3.891764577,GW,1,1
+80,EGY,2027,Installed capacity,3.608828571,GW,2,1
+81,EGY,2027,Installed capacity,2.83,GW,3,1
+82,EGY,2027,Installed capacity,0,GW,6,1
+83,EGY,2027,Installed capacity,0.13,GW,4,1
+84,EGY,2027,Electricity demand,260.182855,TWh,,1
+85,EGY,2027,Total electricity generation,261.6738132,TWh,,1
+86,EGY,2027,Renewable electricity share,12.98039587,%,,1
+87,EGY,2027,Renewable installed capacity,10.46059315,GW,,1
+88,EGY,2027,Renewable installed capacity share,15.15095322,%,,1
+89,EGY,2027,Fossil thermal capacity,58.58188225,GW,,1
+90,EGY,2027,Unspecified capacity,0,GW,,1
+91,EGY,2027,Total installed capacity,69.0424754,GW,,1
+92,EGY,2027,Total final energy consumption,2590710.856,TJ,,1
+93,EGY,2027,Population,122230711.9,people,,1
+94,EGY,2027,Real GDP,5.46E+11,constant 2015 USD,,1
+95,EGY,2027,Final sector demand,991170.1283,TJ,,1
+96,EGY,2027,Final sector demand,643580.3276,TJ,,1
+97,EGY,2027,Final sector demand,583828.3957,TJ,,1
+98,EGY,2027,Final sector demand,202228.0699,TJ,,1
+99,EGY,2027,Final sector demand,55853.63665,TJ,,1
+100,EGY,2027,Final sector demand,114049.9906,TJ,,1
+101,EGY,2027,Fuel supply,65598.41969,TJ,7,1
+102,EGY,2027,Fuel imports,65598.41969,TJ,7,1
+103,EGY,2027,Fuel exports,0,TJ,7,1
+104,EGY,2027,Territorial fossil CO2,5.939986104,Mt CO2,7,1
+105,EGY,2027,Fuel supply,1672532.017,TJ,8,1
+106,EGY,2027,Fuel imports,622443.1025,TJ,8,1
+107,EGY,2027,Fuel exports,263559.3074,TJ,8,1
+108,EGY,2027,Primary production,1366615.222,TJ,8,1
+109,EGY,2027,Territorial fossil CO2,110.662807,Mt CO2,8,1
+110,EGY,2027,Fuel supply,1894729.191,TJ,9,1
+111,EGY,2027,Fuel imports,781220.4303,TJ,9,1
+112,EGY,2027,Fuel exports,231235.6864,TJ,9,1
+113,EGY,2027,Primary production,1344744.447,TJ,9,1
+114,EGY,2027,Territorial fossil CO2,103.5628061,Mt CO2,9,1
+115,EGY,2027,Biofuels and waste production proxy,156178.8469,TJ,,1
+116,EGY,2027,Modeled direct combustion CO2 by sector,26.94905031,Mt CO2,,1
+117,EGY,2027,Modeled direct combustion CO2 by sector,17.01719376,Mt CO2,,1
+118,EGY,2027,Modeled direct combustion CO2 by sector,71.85221263,Mt CO2,,1
+119,EGY,2027,Modeled direct combustion CO2 by sector,1.618707881,Mt CO2,,1
+120,EGY,2027,Modeled direct combustion CO2 by sector,1.012275317,Mt CO2,,1
+121,EGY,2027,Modeled direct combustion CO2 by sector,7.965665119,Mt CO2,,1
+122,EGY,2027,Modeled direct combustion CO2 by sector,97.57136631,Mt CO2,,1
+123,EGY,2027,Unallocated fossil CO2 reconciliation,-3.820872038,Mt CO2,,1
+124,EGY,2027,Total primary energy supply,3911317.143,TJ,,1
+125,EGY,2027,Fossil fuel supply,3632859.627,TJ,,1
+126,EGY,2027,Fossil share of energy supply,92.88072265,%,,1
+127,EGY,2027,Renewable share of energy supply,7.119277352,%,,1
+128,EGY,2027,Renewable final energy consumption,172516.7218,TJ,,1
+129,EGY,2027,Renewable final energy share,6.659049634,%,,1
+130,EGY,2027,Fossil final energy consumption,1813888.498,TJ,,1
+131,EGY,2027,Energy self-sufficiency,76.44016261,%,,1
+132,EGY,2027,Net fuel import dependency,24.91403594,%,,1
+133,EGY,2027,Fuel import cost,20945841780,constant 2023 USD,,1
+134,EGY,2027,Fuel export value,6653923799,constant 2023 USD,,1
+135,EGY,2027,Fuel trade balance,-14291917981,constant 2023 USD,,1
+136,EGY,2027,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+137,EGY,2027,Territorial fossil CO2 total,220.1655993,Mt CO2,,1
+138,EGY,2027,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+139,EGY,2027,Direct electricity carbon intensity,372.8740187,g CO2/kWh,,1
+140,EGY,2027,Territorial fossil CO2 per final energy,84.98269838,kg CO2/GJ,,1
+141,EGY,2028,Electricity generation,9.206775036,TWh,1,1
+142,EGY,2028,Electricity generation,11.9550786,TWh,2,1
+143,EGY,2028,Electricity generation,14.378664,TWh,3,1
+144,EGY,2028,Electricity generation,0,TWh,6,1
+145,EGY,2028,Electricity generation,19.83699306,TWh,8,1
+146,EGY,2028,Electricity generation,214.6630361,TWh,9,1
+147,EGY,2028,Electricity generation,0,TWh,7,1
+148,EGY,2028,Electricity generation,0,TWh,4,1
+149,EGY,2028,Installed capacity,4.204006866,GW,1,1
+150,EGY,2028,Installed capacity,3.899242857,GW,2,1
+151,EGY,2028,Installed capacity,2.83,GW,3,1
+152,EGY,2028,Installed capacity,0,GW,6,1
+153,EGY,2028,Installed capacity,0.13,GW,4,1
+154,EGY,2028,Electricity demand,268.5019168,TWh,,1
+155,EGY,2028,Total electricity generation,270.0405468,TWh,,1
+156,EGY,2028,Renewable electricity share,13.16117822,%,,1
+157,EGY,2028,Renewable installed capacity,11.06324972,GW,,1
+158,EGY,2028,Renewable installed capacity share,15.40283249,%,,1
+159,EGY,2028,Fossil thermal capacity,60.76282338,GW,,1
+160,EGY,2028,Unspecified capacity,0,GW,,1
+161,EGY,2028,Total installed capacity,71.8260731,GW,,1
+162,EGY,2028,Total final energy consumption,2625842.105,TJ,,1
+163,EGY,2028,Population,124210135.5,people,,1
+164,EGY,2028,Real GDP,5.69E+11,constant 2015 USD,,1
+165,EGY,2028,Final sector demand,997624.3227,TJ,,1
+166,EGY,2028,Final sector demand,653283.7111,TJ,,1
+167,EGY,2028,Final sector demand,594729.5064,TJ,,1
+168,EGY,2028,Final sector demand,208130.6054,TJ,,1
+169,EGY,2028,Final sector demand,57287.11409,TJ,,1
+170,EGY,2028,Final sector demand,114786.4761,TJ,,1
+171,EGY,2028,Fuel supply,66022.02595,TJ,7,1
+172,EGY,2028,Fuel imports,66022.02595,TJ,7,1
+173,EGY,2028,Fuel exports,0,TJ,7,1
+174,EGY,2028,Territorial fossil CO2,5.978343968,Mt CO2,7,1
+175,EGY,2028,Fuel supply,1688529.59,TJ,8,1
+176,EGY,2028,Fuel imports,648960.0883,TJ,8,1
+177,EGY,2028,Fuel exports,265261.2596,TJ,8,1
+178,EGY,2028,Primary production,1357797.761,TJ,8,1
+179,EGY,2028,Territorial fossil CO2,111.7212838,Mt CO2,8,1
+180,EGY,2028,Fuel supply,1934475.253,TJ,9,1
+181,EGY,2028,Fuel imports,869525.7681,TJ,9,1
+182,EGY,2028,Fuel exports,232728.9065,TJ,9,1
+183,EGY,2028,Primary production,1297678.391,TJ,9,1
+184,EGY,2028,Territorial fossil CO2,105.735261,Mt CO2,9,1
+185,EGY,2028,Biofuels and waste production proxy,157187.3825,TJ,,1
+186,EGY,2028,Modeled direct combustion CO2 by sector,27.12307563,Mt CO2,,1
+187,EGY,2028,Modeled direct combustion CO2 by sector,17.12708345,Mt CO2,,1
+188,EGY,2028,Modeled direct combustion CO2 by sector,72.31620317,Mt CO2,,1
+189,EGY,2028,Modeled direct combustion CO2 by sector,1.629160797,Mt CO2,,1
+190,EGY,2028,Modeled direct combustion CO2 by sector,1.018812153,Mt CO2,,1
+191,EGY,2028,Modeled direct combustion CO2 by sector,8.017103943,Mt CO2,,1
+192,EGY,2028,Modeled direct combustion CO2 by sector,100.4819191,Mt CO2,,1
+193,EGY,2028,Unallocated fossil CO2 reconciliation,-4.278469416,Mt CO2,,1
+194,EGY,2028,Total primary energy supply,3974160.115,TJ,,1
+195,EGY,2028,Fossil fuel supply,3689026.869,TJ,,1
+196,EGY,2028,Fossil share of energy supply,92.82532063,%,,1
+197,EGY,2028,Renewable share of energy supply,7.174679372,%,,1
+198,EGY,2028,Renewable final energy consumption,177364.7851,TJ,,1
+199,EGY,2028,Renewable final energy share,6.754586831,%,,1
+200,EGY,2028,Fossil final energy consumption,1825601.806,TJ,,1
+201,EGY,2028,Energy self-sufficiency,73.9932291,%,,1
+202,EGY,2028,Net fuel import dependency,27.33955565,%,,1
+203,EGY,2028,Fuel import cost,22588791160,constant 2023 USD,,1
+204,EGY,2028,Fuel export value,6696891964,constant 2023 USD,,1
+205,EGY,2028,Fuel trade balance,-15891899195,constant 2023 USD,,1
+206,EGY,2028,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+207,EGY,2028,Territorial fossil CO2 total,223.4348889,Mt CO2,,1
+208,EGY,2028,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+209,EGY,2028,Direct electricity carbon intensity,372.0993767,g CO2/kWh,,1
+210,EGY,2028,Territorial fossil CO2 per final energy,85.09075561,kg CO2/GJ,,1
+211,EGY,2029,Electricity generation,9.890585648,TWh,1,1
+212,EGY,2029,Electricity generation,12.8454888,TWh,2,1
+213,EGY,2029,Electricity generation,14.378664,TWh,3,1
+214,EGY,2029,Electricity generation,0,TWh,6,1
+215,EGY,2029,Electricity generation,20.43422013,TWh,8,1
+216,EGY,2029,Electricity generation,221.1258389,TWh,9,1
+217,EGY,2029,Electricity generation,0,TWh,7,1
+218,EGY,2029,Electricity generation,0,TWh,4,1
+219,EGY,2029,Installed capacity,4.516249154,GW,1,1
+220,EGY,2029,Installed capacity,4.189657143,GW,2,1
+221,EGY,2029,Installed capacity,2.83,GW,3,1
+222,EGY,2029,Installed capacity,0,GW,6,1
+223,EGY,2029,Installed capacity,0.13,GW,4,1
+224,EGY,2029,Electricity demand,277.0869715,TWh,,1
+225,EGY,2029,Total electricity generation,278.6747975,TWh,,1
+226,EGY,2029,Renewable electricity share,13.31829745,%,,1
+227,EGY,2029,Renewable installed capacity,11.6659063,GW,,1
+228,EGY,2029,Renewable installed capacity share,15.63591713,%,,1
+229,EGY,2029,Fossil thermal capacity,62.94376451,GW,,1
+230,EGY,2029,Unspecified capacity,0,GW,,1
+231,EGY,2029,Total installed capacity,74.6096708,GW,,1
+232,EGY,2029,Total final energy consumption,2661788.587,TJ,,1
+233,EGY,2029,Population,126221614.1,people,,1
+234,EGY,2029,Real GDP,5.93E+11,constant 2015 USD,,1
+235,EGY,2029,Final sector demand,1004121.911,TJ,,1
+236,EGY,2029,Final sector demand,663227.1275,TJ,,1
+237,EGY,2029,Final sector demand,605929.0177,TJ,,1
+238,EGY,2029,Final sector demand,214218.2292,TJ,,1
+239,EGY,2029,Final sector demand,58764.14988,TJ,,1
+240,EGY,2029,Final sector demand,115527.7176,TJ,,1
+241,EGY,2029,Fuel supply,66448.36767,TJ,7,1
+242,EGY,2029,Fuel imports,66448.36767,TJ,7,1
+243,EGY,2029,Fuel exports,0,TJ,7,1
+244,EGY,2029,Territorial fossil CO2,6.016949531,Mt CO2,7,1
+245,EGY,2029,Fuel supply,1704848.87,TJ,8,1
+246,EGY,2029,Fuel imports,675752.8808,TJ,8,1
+247,EGY,2029,Fuel exports,266974.2022,TJ,8,1
+248,EGY,2029,Primary production,1349037.191,TJ,8,1
+249,EGY,2029,Territorial fossil CO2,112.8010463,Mt CO2,8,1
+250,EGY,2029,Fuel supply,1975634.084,TJ,9,1
+251,EGY,2029,Fuel imports,957606.2053,TJ,9,1
+252,EGY,2029,Fuel exports,234231.7693,TJ,9,1
+253,EGY,2029,Primary production,1252259.648,TJ,9,1
+254,EGY,2029,Territorial fossil CO2,107.9849356,Mt CO2,9,1
+255,EGY,2029,Biofuels and waste production proxy,158202.4307,TJ,,1
+256,EGY,2029,Modeled direct combustion CO2 by sector,27.29822474,Mt CO2,,1
+257,EGY,2029,Modeled direct combustion CO2 by sector,17.23768276,Mt CO2,,1
+258,EGY,2029,Modeled direct combustion CO2 by sector,72.78318997,Mt CO2,,1
+259,EGY,2029,Modeled direct combustion CO2 by sector,1.639681214,Mt CO2,,1
+260,EGY,2029,Modeled direct combustion CO2 by sector,1.025391202,Mt CO2,,1
+261,EGY,2029,Modeled direct combustion CO2 by sector,8.068874937,Mt CO2,,1
+262,EGY,2029,Modeled direct combustion CO2 by sector,103.5071015,Mt CO2,,1
+263,EGY,2029,Unallocated fossil CO2 reconciliation,-4.75721488,Mt CO2,,1
+264,EGY,2029,Total primary energy supply,4038746.81,TJ,,1
+265,EGY,2029,Fossil fuel supply,3746931.321,TJ,,1
+266,EGY,2029,Fossil share of energy supply,92.77460304,%,,1
+267,EGY,2029,Renewable share of energy supply,7.225396956,%,,1
+268,EGY,2029,Renewable final energy consumption,182216.1387,TJ,,1
+269,EGY,2029,Renewable final energy share,6.845627772,%,,1
+270,EGY,2029,Fossil final energy consumption,1837390.754,TJ,,1
+271,EGY,2029,Energy self-sufficiency,71.6339118,%,,1
+272,EGY,2029,Net fuel import dependency,29.67755937,%,,1
+273,EGY,2029,Fuel import cost,24232505254,constant 2023 USD,,1
+274,EGY,2029,Fuel export value,6740137599,constant 2023 USD,,1
+275,EGY,2029,Fuel trade balance,-17492367654,constant 2023 USD,,1
+276,EGY,2029,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+277,EGY,2029,Territorial fossil CO2 total,226.8029314,Mt CO2,,1
+278,EGY,2029,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+279,EGY,2029,Direct electricity carbon intensity,371.4261298,g CO2/kWh,,1
+280,EGY,2029,Territorial fossil CO2 per final energy,85.20696669,kg CO2/GJ,,1
+281,EGY,2030,Electricity generation,10.57439626,TWh,1,1
+282,EGY,2030,Electricity generation,13.735899,TWh,2,1
+283,EGY,2030,Electricity generation,14.378664,TWh,3,1
+284,EGY,2030,Electricity generation,0,TWh,6,1
+285,EGY,2030,Electricity generation,21.05480076,TWh,8,1
+286,EGY,2030,Electricity generation,227.8413589,TWh,9,1
+287,EGY,2030,Electricity generation,0,TWh,7,1
+288,EGY,2030,Electricity generation,0,TWh,4,1
+289,EGY,2030,Installed capacity,4.828491443,GW,1,1
+290,EGY,2030,Installed capacity,4.480071429,GW,2,1
+291,EGY,2030,Installed capacity,2.83,GW,3,1
+292,EGY,2030,Installed capacity,0,GW,6,1
+293,EGY,2030,Installed capacity,0.13,GW,4,1
+294,EGY,2030,Electricity demand,285.946524,TWh,,1
+295,EGY,2030,Total electricity generation,287.5851189,TWh,,1
+296,EGY,2030,Renewable electricity share,13.45304632,%,,1
+297,EGY,2030,Renewable installed capacity,12.26856287,GW,,1
+298,EGY,2030,Renewable installed capacity share,15.8522351,%,,1
+299,EGY,2030,Fossil thermal capacity,65.12470563,GW,,1
+300,EGY,2030,Unspecified capacity,0,GW,,1
+301,EGY,2030,Total installed capacity,77.3932685,GW,,1
+302,EGY,2030,Total final energy consumption,2698574.377,TJ,,1
+303,EGY,2030,Population,128265666.9,people,,1
+304,EGY,2030,Real GDP,6.18E+11,constant 2015 USD,,1
+305,EGY,2030,Final sector demand,1010663.228,TJ,,1
+306,EGY,2030,Final sector demand,673417.7982,TJ,,1
+307,EGY,2030,Final sector demand,617436.1467,TJ,,1
+308,EGY,2030,Final sector demand,220496.8358,TJ,,1
+309,EGY,2030,Final sector demand,60286.12205,TJ,,1
+310,EGY,2030,Final sector demand,116273.7457,TJ,,1
+311,EGY,2030,Fuel supply,66877.46252,TJ,7,1
+312,EGY,2030,Fuel imports,66877.46252,TJ,7,1
+313,EGY,2030,Fuel exports,0,TJ,7,1
+314,EGY,2030,Territorial fossil CO2,6.055804391,Mt CO2,7,1
+315,EGY,2030,Fuel supply,1721498.6,TJ,8,1
+316,EGY,2030,Fuel imports,702830.6611,TJ,8,1
+317,EGY,2030,Fuel exports,268698.2062,TJ,8,1
+318,EGY,2030,Primary production,1340333.145,TJ,8,1
+319,EGY,2030,Territorial fossil CO2,113.902673,Mt CO2,8,1
+320,EGY,2030,Fuel supply,2018250.091,TJ,9,1
+321,EGY,2030,Fuel imports,1045563.868,TJ,9,1
+322,EGY,2030,Fuel exports,235744.3368,TJ,9,1
+323,EGY,2030,Primary production,1208430.56,TJ,9,1
+324,EGY,2030,Territorial fossil CO2,110.314257,Mt CO2,9,1
+325,EGY,2030,Biofuels and waste production proxy,159224.0336,TJ,,1
+326,EGY,2030,Modeled direct combustion CO2 by sector,27.47450488,Mt CO2,,1
+327,EGY,2030,Modeled direct combustion CO2 by sector,17.34899626,Mt CO2,,1
+328,EGY,2030,Modeled direct combustion CO2 by sector,73.25319237,Mt CO2,,1
+329,EGY,2030,Modeled direct combustion CO2 by sector,1.650269566,Mt CO2,,1
+330,EGY,2030,Modeled direct combustion CO2 by sector,1.032012736,Mt CO2,,1
+331,EGY,2030,Modeled direct combustion CO2 by sector,8.120980246,Mt CO2,,1
+332,EGY,2030,Modeled direct combustion CO2 by sector,106.6505786,Mt CO2,,1
+333,EGY,2030,Unallocated fossil CO2 reconciliation,-5.257800258,Mt CO2,,1
+334,EGY,2030,Total primary energy supply,4105130.44,TJ,,1
+335,EGY,2030,Fossil fuel supply,3806626.154,TJ,,1
+336,EGY,2030,Fossil share of energy supply,92.72850665,%,,1
+337,EGY,2030,Renewable share of energy supply,7.271493349,%,,1
+338,EGY,2030,Renewable final energy consumption,187070.804,TJ,,1
+339,EGY,2030,Renewable final energy share,6.932208563,%,,1
+340,EGY,2030,Fossil final energy consumption,1849255.83,TJ,,1
+341,EGY,2030,Energy self-sufficiency,69.35877028,%,,1
+342,EGY,2030,Net fuel import dependency,31.93149323,%,,1
+343,EGY,2030,Fuel import cost,25878571118,constant 2023 USD,,1
+344,EGY,2030,Fuel export value,6783662496,constant 2023 USD,,1
+345,EGY,2030,Fuel trade balance,-19094908622,constant 2023 USD,,1
+346,EGY,2030,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+347,EGY,2030,Territorial fossil CO2 total,230.2727344,Mt CO2,,1
+348,EGY,2030,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+349,EGY,2030,Direct electricity carbon intensity,370.8487386,g CO2/kWh,,1
+350,EGY,2030,Territorial fossil CO2 per final energy,85.33125355,kg CO2/GJ,,1
+351,EGY,2031,Electricity generation,11.25820687,TWh,1,1
+352,EGY,2031,Electricity generation,14.6263092,TWh,2,1
+353,EGY,2031,Electricity generation,14.378664,TWh,3,1
+354,EGY,2031,Electricity generation,0,TWh,6,1
+355,EGY,2031,Electricity generation,21.69948167,TWh,8,1
+356,EGY,2031,Electricity generation,234.8176764,TWh,9,1
+357,EGY,2031,Electricity generation,0,TWh,7,1
+358,EGY,2031,Electricity generation,0,TWh,4,1
+359,EGY,2031,Installed capacity,5.140733731,GW,1,1
+360,EGY,2031,Installed capacity,4.770485714,GW,2,1
+361,EGY,2031,Installed capacity,2.83,GW,3,1
+362,EGY,2031,Installed capacity,0,GW,6,1
+363,EGY,2031,Installed capacity,0.13,GW,4,1
+364,EGY,2031,Electricity demand,295.0893509,TWh,,1
+365,EGY,2031,Total electricity generation,296.7803382,TWh,,1
+366,EGY,2031,Renewable electricity share,13.56666022,%,,1
+367,EGY,2031,Renewable installed capacity,12.87121945,GW,,1
+368,EGY,2031,Renewable installed capacity share,16.05353271,%,,1
+369,EGY,2031,Fossil thermal capacity,67.30564676,GW,,1
+370,EGY,2031,Unspecified capacity,0,GW,,1
+371,EGY,2031,Total installed capacity,80.17686621,GW,,1
+372,EGY,2031,Total final energy consumption,2736224.31,TJ,,1
+373,EGY,2031,Population,130342821.5,people,,1
+374,EGY,2031,Real GDP,6.44E+11,constant 2015 USD,,1
+375,EGY,2031,Final sector demand,1017248.612,TJ,,1
+376,EGY,2031,Final sector demand,683863.1724,TJ,,1
+377,EGY,2031,Final sector demand,629260.4032,TJ,,1
+378,EGY,2031,Final sector demand,226972.5082,TJ,,1
+379,EGY,2031,Final sector demand,61854.4526,TJ,,1
+380,EGY,2031,Final sector demand,117024.5913,TJ,,1
+381,EGY,2031,Fuel supply,67309.32828,TJ,7,1
+382,EGY,2031,Fuel imports,67309.32828,TJ,7,1
+383,EGY,2031,Fuel exports,0,TJ,7,1
+384,EGY,2031,Territorial fossil CO2,6.09491016,Mt CO2,7,1
+385,EGY,2031,Fuel supply,1738487.793,TJ,8,1
+386,EGY,2031,Fuel imports,730202.8782,TJ,8,1
+387,EGY,2031,Fuel exports,270433.3432,TJ,8,1
+388,EGY,2031,Primary production,1331685.257,TJ,8,1
+389,EGY,2031,Territorial fossil CO2,115.0267601,Mt CO2,8,1
+390,EGY,2031,Fuel supply,2062369.099,TJ,9,1
+391,EGY,2031,Fuel imports,1133500.28,TJ,9,1
+392,EGY,2031,Fuel exports,237266.6719,TJ,9,1
+393,EGY,2031,Primary production,1166135.49,TJ,9,1
+394,EGY,2031,Territorial fossil CO2,112.72573,Mt CO2,9,1
+395,EGY,2031,Biofuels and waste production proxy,160252.2336,TJ,,1
+396,EGY,2031,Modeled direct combustion CO2 by sector,27.65192336,Mt CO2,,1
+397,EGY,2031,Modeled direct combustion CO2 by sector,17.46102859,Mt CO2,,1
+398,EGY,2031,Modeled direct combustion CO2 by sector,73.72622984,Mt CO2,,1
+399,EGY,2031,Modeled direct combustion CO2 by sector,1.660926294,Mt CO2,,1
+400,EGY,2031,Modeled direct combustion CO2 by sector,1.038677028,Mt CO2,,1
+401,EGY,2031,Modeled direct combustion CO2 by sector,8.173422028,Mt CO2,,1
+402,EGY,2031,Modeled direct combustion CO2 by sector,109.9161328,Mt CO2,,1
+403,EGY,2031,Unallocated fossil CO2 reconciliation,-5.780939604,Mt CO2,,1
+404,EGY,2031,Total primary energy supply,4173365.901,TJ,,1
+405,EGY,2031,Fossil fuel supply,3868166.22,TJ,,1
+406,EGY,2031,Fossil share of energy supply,92.68696565,%,,1
+407,EGY,2031,Renewable share of energy supply,7.313034349,%,,1
+408,EGY,2031,Renewable final energy consumption,191928.8024,TJ,,1
+409,EGY,2031,Renewable final energy share,7.014366537,%,,1
+410,EGY,2031,Fossil final energy consumption,1861197.525,TJ,,1
+411,EGY,2031,Energy self-sufficiency,67.16450213,%,,1
+412,EGY,2031,Net fuel import dependency,34.10466529,%,,1
+413,EGY,2031,Fuel import cost,27528571034,constant 2023 USD,,1
+414,EGY,2031,Fuel export value,6827468458,constant 2023 USD,,1
+415,EGY,2031,Fuel trade balance,-20701102576,constant 2023 USD,,1
+416,EGY,2031,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+417,EGY,2031,Territorial fossil CO2 total,233.8474003,Mt CO2,,1
+418,EGY,2031,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+419,EGY,2031,Direct electricity carbon intensity,370.3619096,g CO2/kWh,,1
+420,EGY,2031,Territorial fossil CO2 per final energy,85.46353433,kg CO2/GJ,,1
+421,EGY,2032,Electricity generation,11.94201748,TWh,1,1
+422,EGY,2032,Electricity generation,15.5167194,TWh,2,1
+423,EGY,2032,Electricity generation,14.378664,TWh,3,1
+424,EGY,2032,Electricity generation,0,TWh,6,1
+425,EGY,2032,Electricity generation,22.36903344,TWh,8,1
+426,EGY,2032,Electricity generation,242.0631301,TWh,9,1
+427,EGY,2032,Electricity generation,0,TWh,7,1
+428,EGY,2032,Electricity generation,0,TWh,4,1
+429,EGY,2032,Installed capacity,5.45297602,GW,1,1
+430,EGY,2032,Installed capacity,5.0609,GW,2,1
+431,EGY,2032,Installed capacity,2.83,GW,3,1
+432,EGY,2032,Installed capacity,0,GW,6,1
+433,EGY,2032,Installed capacity,0.13,GW,4,1
+434,EGY,2032,Electricity demand,304.5245097,TWh,,1
+435,EGY,2032,Total electricity generation,306.2695644,TWh,,1
+436,EGY,2032,Renewable electricity share,13.66031945,%,,1
+437,EGY,2032,Renewable installed capacity,13.47387602,GW,,1
+438,EGY,2032,Renewable installed capacity share,16.24132193,%,,1
+439,EGY,2032,Fossil thermal capacity,69.48658789,GW,,1
+440,EGY,2032,Unspecified capacity,0,GW,,1
+441,EGY,2032,Total installed capacity,82.96046391,GW,,1
+442,EGY,2032,Total final energy consumption,2774764.001,TJ,,1
+443,EGY,2032,Population,132453613.8,people,,1
+444,EGY,2032,Real GDP,6.71E+11,constant 2015 USD,,1
+445,EGY,2032,Final sector demand,1023878.407,TJ,,1
+446,EGY,2032,Final sector demand,694570.9347,TJ,,1
+447,EGY,2032,Final sector demand,641411.599,TJ,,1
+448,EGY,2032,Final sector demand,233651.5234,TJ,,1
+449,EGY,2032,Final sector demand,63470.60891,TJ,,1
+450,EGY,2032,Final sector demand,117780.2856,TJ,,1
+451,EGY,2032,Fuel supply,67743.98284,TJ,7,1
+452,EGY,2032,Fuel imports,67743.98284,TJ,7,1
+453,EGY,2032,Fuel exports,0,TJ,7,1
+454,EGY,2032,Territorial fossil CO2,6.134268456,Mt CO2,7,1
+455,EGY,2032,Fuel supply,1755825.739,TJ,8,1
+456,EGY,2032,Fuel imports,757879.2572,TJ,8,1
+457,EGY,2032,Fuel exports,272179.6849,TJ,8,1
+458,EGY,2032,Primary production,1323093.167,TJ,8,1
+459,EGY,2032,Territorial fossil CO2,116.1739225,Mt CO2,8,1
+460,EGY,2032,Fuel supply,2108038.39,TJ,9,1
+461,EGY,2032,Fuel imports,1221516.479,TJ,9,1
+462,EGY,2032,Fuel exports,238798.8376,TJ,9,1
+463,EGY,2032,Primary production,1125320.748,TJ,9,1
+464,EGY,2032,Territorial fossil CO2,115.2219389,Mt CO2,9,1
+465,EGY,2032,Biofuels and waste production proxy,161287.0733,TJ,,1
+466,EGY,2032,Modeled direct combustion CO2 by sector,27.83048754,Mt CO2,,1
+467,EGY,2032,Modeled direct combustion CO2 by sector,17.57378437,Mt CO2,,1
+468,EGY,2032,Modeled direct combustion CO2 by sector,74.20232198,Mt CO2,,1
+469,EGY,2032,Modeled direct combustion CO2 by sector,1.671651839,Mt CO2,,1
+470,EGY,2032,Modeled direct combustion CO2 by sector,1.045384356,Mt CO2,,1
+471,EGY,2032,Modeled direct combustion CO2 by sector,8.226202456,Mt CO2,,1
+472,EGY,2032,Modeled direct combustion CO2 by sector,113.3076673,Mt CO2,,1
+473,EGY,2032,Unallocated fossil CO2 reconciliation,-6.327369902,Mt CO2,,1
+474,EGY,2032,Total primary energy supply,4243509.828,TJ,,1
+475,EGY,2032,Fossil fuel supply,3931608.111,TJ,,1
+476,EGY,2032,Fossil share of energy supply,92.64991177,%,,1
+477,EGY,2032,Renewable share of energy supply,7.350088233,%,,1
+478,EGY,2032,Renewable final energy consumption,196790.1553,TJ,,1
+479,EGY,2032,Renewable final energy share,7.092140277,%,,1
+480,EGY,2032,Fossil final energy consumption,1873216.335,TJ,,1
+481,EGY,2032,Energy self-sufficiency,65.04793775,%,,1
+482,EGY,2032,Net fuel import dependency,36.20025071,%,,1
+483,EGY,2032,Fuel import cost,29184084284,constant 2023 USD,,1
+484,EGY,2032,Fuel export value,6871557300,constant 2023 USD,,1
+485,EGY,2032,Fuel trade balance,-22312526985,constant 2023 USD,,1
+486,EGY,2032,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+487,EGY,2032,Territorial fossil CO2 total,237.5301299,Mt CO2,,1
+488,EGY,2032,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+489,EGY,2032,Direct electricity carbon intensity,369.9605851,g CO2/kWh,,1
+490,EGY,2032,Territorial fossil CO2 per final energy,85.60372333,kg CO2/GJ,,1
+491,EGY,2033,Electricity generation,12.6258281,TWh,1,1
+492,EGY,2033,Electricity generation,16.4071296,TWh,2,1
+493,EGY,2033,Electricity generation,14.378664,TWh,3,1
+494,EGY,2033,Electricity generation,0,TWh,6,1
+495,EGY,2033,Electricity generation,23.06425128,TWh,8,1
+496,EGY,2033,Electricity generation,249.5863254,TWh,9,1
+497,EGY,2033,Electricity generation,0,TWh,7,1
+498,EGY,2033,Electricity generation,0,TWh,4,1
+499,EGY,2033,Installed capacity,5.765218309,GW,1,1
+500,EGY,2033,Installed capacity,5.351314286,GW,2,1
+501,EGY,2033,Installed capacity,2.83,GW,3,1
+502,EGY,2033,Installed capacity,0,GW,6,1
+503,EGY,2033,Installed capacity,0.13,GW,4,1
+504,EGY,2033,Electricity demand,314.2613474,TWh,,1
+505,EGY,2033,Total electricity generation,316.0621984,TWh,,1
+506,EGY,2033,Renewable electricity share,13.73515147,%,,1
+507,EGY,2033,Renewable installed capacity,14.07653259,GW,,1
+508,EGY,2033,Renewable installed capacity share,16.41691836,%,,1
+509,EGY,2033,Fossil thermal capacity,71.66752901,GW,,1
+510,EGY,2033,Unspecified capacity,0,GW,,1
+511,EGY,2033,Total installed capacity,85.74406161,GW,,1
+512,EGY,2033,Total final energy consumption,2814219.871,TJ,,1
+513,EGY,2033,Population,134598588.6,people,,1
+514,EGY,2033,Real GDP,6.99E+11,constant 2015 USD,,1
+515,EGY,2033,Final sector demand,1030552.96,TJ,,1
+516,EGY,2033,Final sector demand,705549.0123,TJ,,1
+517,EGY,2033,Final sector demand,653899.8574,TJ,,1
+518,EGY,2033,Final sector demand,240540.3591,TJ,,1
+519,EGY,2033,Final sector demand,65136.10516,TJ,,1
+520,EGY,2033,Final sector demand,118540.8598,TJ,,1
+521,EGY,2033,Fuel supply,68181.44422,TJ,7,1
+522,EGY,2033,Fuel imports,68181.44422,TJ,7,1
+523,EGY,2033,Fuel exports,0,TJ,7,1
+524,EGY,2033,Territorial fossil CO2,6.173880912,Mt CO2,7,1
+525,EGY,2033,Fuel supply,1773522.017,TJ,8,1
+526,EGY,2033,Fuel imports,785869.8084,TJ,8,1
+527,EGY,2033,Fuel exports,273937.3037,TJ,8,1
+528,EGY,2033,Primary production,1314556.512,TJ,8,1
+529,EGY,2033,Territorial fossil CO2,117.3447939,Mt CO2,8,1
+530,EGY,2033,Fuel supply,2155306.754,TJ,9,1
+531,EGY,2033,Fuel imports,1309713.129,TJ,9,1
+532,EGY,2033,Fuel exports,240340.8973,TJ,9,1
+533,EGY,2033,Primary production,1085934.522,TJ,9,1
+534,EGY,2033,Territorial fossil CO2,117.8055506,Mt CO2,9,1
+535,EGY,2033,Biofuels and waste production proxy,162328.5956,TJ,,1
+536,EGY,2033,Modeled direct combustion CO2 by sector,28.0102048,Mt CO2,,1
+537,EGY,2033,Modeled direct combustion CO2 by sector,17.68726827,Mt CO2,,1
+538,EGY,2033,Modeled direct combustion CO2 by sector,74.68148852,Mt CO2,,1
+539,EGY,2033,Modeled direct combustion CO2 by sector,1.682446644,Mt CO2,,1
+540,EGY,2033,Modeled direct combustion CO2 by sector,1.052134996,Mt CO2,,1
+541,EGY,2033,Modeled direct combustion CO2 by sector,8.279323718,Mt CO2,,1
+542,EGY,2033,Modeled direct combustion CO2 by sector,116.8292102,Mt CO2,,1
+543,EGY,2033,Unallocated fossil CO2 reconciliation,-6.897851802,Mt CO2,,1
+544,EGY,2033,Total primary energy supply,4315620.648,TJ,,1
+545,EGY,2033,Fossil fuel supply,3997010.215,TJ,,1
+546,EGY,2033,Fossil share of energy supply,92.61727432,%,,1
+547,EGY,2033,Renewable share of energy supply,7.382725676,%,,1
+548,EGY,2033,Renewable final energy consumption,201654.8845,TJ,,1
+549,EGY,2033,Renewable final energy share,7.165569633,%,,1
+550,EGY,2033,Fossil final energy consumption,1885312.756,TJ,,1
+551,EGY,2033,Energy self-sufficiency,63.00603527,%,,1
+552,EGY,2033,Net fuel import dependency,38.22129689,%,,1
+553,EGY,2033,Fuel import cost,30846688917,constant 2023 USD,,1
+554,EGY,2033,Fuel export value,6915930848,constant 2023 USD,,1
+555,EGY,2033,Fuel trade balance,-23930758069,constant 2023 USD,,1
+556,EGY,2033,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+557,EGY,2033,Territorial fossil CO2 total,241.3242253,Mt CO2,,1
+558,EGY,2033,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+559,EGY,2033,Direct electricity carbon intensity,369.6399342,g CO2/kWh,,1
+560,EGY,2033,Territorial fossil CO2 per final energy,85.75173099,kg CO2/GJ,,1
+561,EGY,2034,Electricity generation,13.30963871,TWh,1,1
+562,EGY,2034,Electricity generation,17.2975398,TWh,2,1
+563,EGY,2034,Electricity generation,14.378664,TWh,3,1
+564,EGY,2034,Electricity generation,0,TWh,6,1
+565,EGY,2034,Electricity generation,23.78595584,TWh,8,1
+566,EGY,2034,Electricity generation,257.3961427,TWh,9,1
+567,EGY,2034,Electricity generation,0,TWh,7,1
+568,EGY,2034,Electricity generation,0,TWh,4,1
+569,EGY,2034,Installed capacity,6.077460597,GW,1,1
+570,EGY,2034,Installed capacity,5.641728571,GW,2,1
+571,EGY,2034,Installed capacity,2.83,GW,3,1
+572,EGY,2034,Installed capacity,0,GW,6,1
+573,EGY,2034,Installed capacity,0.13,GW,4,1
+574,EGY,2034,Electricity demand,324.3095098,TWh,,1
+575,EGY,2034,Total electricity generation,326.167941,TWh,,1
+576,EGY,2034,Renewable electricity share,13.79223303,%,,1
+577,EGY,2034,Renewable installed capacity,14.67918917,GW,,1
+578,EGY,2034,Renewable installed capacity share,16.58147214,%,,1
+579,EGY,2034,Fossil thermal capacity,73.84847014,GW,,1
+580,EGY,2034,Unspecified capacity,0,GW,,1
+581,EGY,2034,Total installed capacity,88.52765931,GW,,1
+582,EGY,2034,Total final energy consumption,2854619.173,TJ,,1
+583,EGY,2034,Population,136778299.5,people,,1
+584,EGY,2034,Real GDP,7.28E+11,constant 2015 USD,,1
+585,EGY,2034,Final sector demand,1037272.622,TJ,,1
+586,EGY,2034,Final sector demand,716805.5831,TJ,,1
+587,EGY,2034,Final sector demand,666735.6235,TJ,,1
+588,EGY,2034,Final sector demand,247645.7,TJ,,1
+589,EGY,2034,Final sector demand,66852.50389,TJ,,1
+590,EGY,2034,Final sector demand,119306.3454,TJ,,1
+591,EGY,2034,Fuel supply,68621.73053,TJ,7,1
+592,EGY,2034,Fuel imports,68621.73053,TJ,7,1
+593,EGY,2034,Fuel exports,0,TJ,7,1
+594,EGY,2034,Territorial fossil CO2,6.213749168,Mt CO2,7,1
+595,EGY,2034,Fuel supply,1791586.5,TJ,8,1
+596,EGY,2034,Fuel imports,814184.8362,TJ,8,1
+597,EGY,2034,Fuel exports,275706.2724,TJ,8,1
+598,EGY,2034,Primary production,1306074.937,TJ,8,1
+599,EGY,2034,Territorial fossil CO2,118.5400275,Mt CO2,8,1
+600,EGY,2034,Fuel supply,2204224.536,TJ,9,1
+601,EGY,2034,Fuel imports,1398190.637,TJ,9,1
+602,EGY,2034,Fuel exports,241892.915,TJ,9,1
+603,EGY,2034,Primary production,1047926.814,TJ,9,1
+604,EGY,2034,Territorial fossil CO2,120.4793167,Mt CO2,9,1
+605,EGY,2034,Biofuels and waste production proxy,163376.8435,TJ,,1
+606,EGY,2034,Modeled direct combustion CO2 by sector,28.1910826,Mt CO2,,1
+607,EGY,2034,Modeled direct combustion CO2 by sector,17.80148501,Mt CO2,,1
+608,EGY,2034,Modeled direct combustion CO2 by sector,75.16374931,Mt CO2,,1
+609,EGY,2034,Modeled direct combustion CO2 by sector,1.693311158,Mt CO2,,1
+610,EGY,2034,Modeled direct combustion CO2 by sector,1.058929229,Mt CO2,,1
+611,EGY,2034,Modeled direct combustion CO2 by sector,8.332788013,Mt CO2,,1
+612,EGY,2034,Modeled direct combustion CO2 by sector,120.4849184,Mt CO2,,1
+613,EGY,2034,Unallocated fossil CO2 reconciliation,-7.49317038,Mt CO2,,1
+614,EGY,2034,Total primary energy supply,4389758.644,TJ,,1
+615,EGY,2034,Fossil fuel supply,4064432.767,TJ,,1
+616,EGY,2034,Fossil share of energy supply,92.58898033,%,,1
+617,EGY,2034,Renewable share of energy supply,7.41101967,%,,1
+618,EGY,2034,Renewable final energy consumption,206523.0117,TJ,,1
+619,EGY,2034,Renewable final energy share,7.23469574,%,,1
+620,EGY,2034,Fossil final energy consumption,1897487.292,TJ,,1
+621,EGY,2034,Energy self-sufficiency,61.03587565,%,,1
+622,EGY,2034,Net fuel import dependency,40.17072828,%,,1
+623,EGY,2034,Fuel import cost,32517963496,constant 2023 USD,,1
+624,EGY,2034,Fuel export value,6960590942,constant 2023 USD,,1
+625,EGY,2034,Fuel trade balance,-25557372555,constant 2023 USD,,1
+626,EGY,2034,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+627,EGY,2034,Territorial fossil CO2 total,245.2330934,Mt CO2,,1
+628,EGY,2034,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+629,EGY,2034,Direct electricity carbon intensity,369.395343,g CO2/kWh,,1
+630,EGY,2034,Territorial fossil CO2 per final energy,85.90746384,kg CO2/GJ,,1
+631,EGY,2035,Electricity generation,13.99344932,TWh,1,1
+632,EGY,2035,Electricity generation,18.18795,TWh,2,1
+633,EGY,2035,Electricity generation,14.378664,TWh,3,1
+634,EGY,2035,Electricity generation,0,TWh,6,1
+635,EGY,2035,Electricity generation,24.53499399,TWh,8,1
+636,EGY,2035,Electricity generation,265.5017464,TWh,9,1
+637,EGY,2035,Electricity generation,0,TWh,7,1
+638,EGY,2035,Electricity generation,0,TWh,4,1
+639,EGY,2035,Installed capacity,6.389702886,GW,1,1
+640,EGY,2035,Installed capacity,5.932142857,GW,2,1
+641,EGY,2035,Installed capacity,2.83,GW,3,1
+642,EGY,2035,Installed capacity,0,GW,6,1
+643,EGY,2035,Installed capacity,0.13,GW,4,1
+644,EGY,2035,Electricity demand,334.6789513,TWh,,1
+645,EGY,2035,Total electricity generation,336.5968037,TWh,,1
+646,EGY,2035,Renewable electricity share,13.83259223,%,,1
+647,EGY,2035,Renewable installed capacity,15.28184574,GW,,1
+648,EGY,2035,Renewable installed capacity share,16.73599318,%,,1
+649,EGY,2035,Fossil thermal capacity,76.02941127,GW,,1
+650,EGY,2035,Unspecified capacity,0,GW,,1
+651,EGY,2035,Total installed capacity,91.31125701,GW,,1
+652,EGY,2035,Total final energy consumption,2895990.017,TJ,,1
+653,EGY,2035,Population,138993309,people,,1
+654,EGY,2035,Real GDP,7.58E+11,constant 2015 USD,,1
+655,EGY,2035,Final sector demand,1044037.749,TJ,,1
+656,EGY,2035,Final sector demand,728349.0831,TJ,,1
+657,EGY,2035,Final sector demand,679929.6738,TJ,,1
+658,EGY,2035,Final sector demand,254974.4445,TJ,,1
+659,EGY,2035,Final sector demand,68621.41745,TJ,,1
+660,EGY,2035,Final sector demand,120076.7743,TJ,,1
+661,EGY,2035,Fuel supply,69064.86002,TJ,7,1
+662,EGY,2035,Fuel imports,69064.86002,TJ,7,1
+663,EGY,2035,Fuel exports,0,TJ,7,1
+664,EGY,2035,Territorial fossil CO2,6.253874875,Mt CO2,7,1
+665,EGY,2035,Fuel supply,1810029.369,TJ,8,1
+666,EGY,2035,Fuel imports,842834.9487,TJ,8,1
+667,EGY,2035,Fuel exports,277486.6644,TJ,8,1
+668,EGY,2035,Primary production,1297648.085,TJ,8,1
+669,EGY,2035,Territorial fossil CO2,119.7602968,Mt CO2,8,1
+670,EGY,2035,Fuel supply,2254843.687,TJ,9,1
+671,EGY,2035,Fuel imports,1487049.266,TJ,9,1
+672,EGY,2035,Fuel exports,243454.9549,TJ,9,1
+673,EGY,2035,Primary production,1011249.375,TJ,9,1
+674,EGY,2035,Territorial fossil CO2,123.2460769,Mt CO2,9,1
+675,EGY,2035,Biofuels and waste production proxy,164431.8606,TJ,,1
+676,EGY,2035,Modeled direct combustion CO2 by sector,28.37312844,Mt CO2,,1
+677,EGY,2035,Modeled direct combustion CO2 by sector,17.91643931,Mt CO2,,1
+678,EGY,2035,Modeled direct combustion CO2 by sector,75.64912433,Mt CO2,,1
+679,EGY,2035,Modeled direct combustion CO2 by sector,1.70424583,Mt CO2,,1
+680,EGY,2035,Modeled direct combustion CO2 by sector,1.065767337,Mt CO2,,1
+681,EGY,2035,Modeled direct combustion CO2 by sector,8.386597558,Mt CO2,,1
+682,EGY,2035,Modeled direct combustion CO2 by sector,124.2790818,Mt CO2,,1
+683,EGY,2035,Unallocated fossil CO2 reconciliation,-8.114135916,Mt CO2,,1
+684,EGY,2035,Total primary energy supply,4465986.004,TJ,,1
+685,EGY,2035,Fossil fuel supply,4133937.916,TJ,,1
+686,EGY,2035,Fossil share of energy supply,92.56495456,%,,1
+687,EGY,2035,Renewable share of energy supply,7.435045435,%,,1
+688,EGY,2035,Renewable final energy consumption,211394.5588,TJ,,1
+689,EGY,2035,Renewable final energy share,7.299561036,%,,1
+690,EGY,2035,Fossil final energy consumption,1909740.445,TJ,,1
+691,EGY,2035,Energy self-sufficiency,59.13465797,%,,1
+692,EGY,2035,Net fuel import dependency,42.05135112,%,,1
+693,EGY,2035,Fuel import cost,34199488852,constant 2023 USD,,1
+694,EGY,2035,Fuel export value,7005539431,constant 2023 USD,,1
+695,EGY,2035,Fuel trade balance,-27193949422,constant 2023 USD,,1
+696,EGY,2035,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+697,EGY,2035,Territorial fossil CO2 total,249.2602486,Mt CO2,,1
+698,EGY,2035,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+699,EGY,2035,Direct electricity carbon intensity,369.2224061,g CO2/kWh,,1
+700,EGY,2035,Territorial fossil CO2 per final energy,86.07082456,kg CO2/GJ,,1
+701,EGY,2036,Electricity generation,14.67725993,TWh,1,1
+702,EGY,2036,Electricity generation,19.0783602,TWh,2,1
+703,EGY,2036,Electricity generation,14.378664,TWh,3,1
+704,EGY,2036,Electricity generation,0,TWh,6,1
+705,EGY,2036,Electricity generation,25.31223971,TWh,8,1
+706,EGY,2036,Electricity generation,273.912594,TWh,9,1
+707,EGY,2036,Electricity generation,0,TWh,7,1
+708,EGY,2036,Electricity generation,0,TWh,4,1
+709,EGY,2036,Installed capacity,6.701945174,GW,1,1
+710,EGY,2036,Installed capacity,6.222557143,GW,2,1
+711,EGY,2036,Installed capacity,2.83,GW,3,1
+712,EGY,2036,Installed capacity,0,GW,6,1
+713,EGY,2036,Installed capacity,0.13,GW,4,1
+714,EGY,2036,Electricity demand,345.3799442,TWh,,1
+715,EGY,2036,Total electricity generation,347.3591179,TWh,,1
+716,EGY,2036,Renewable electricity share,13.85721049,%,,1
+717,EGY,2036,Renewable installed capacity,15.88450232,GW,,1
+718,EGY,2036,Renewable installed capacity share,16.88137185,%,,1
+719,EGY,2036,Fossil thermal capacity,78.21035239,GW,,1
+720,EGY,2036,Unspecified capacity,0,GW,,1
+721,EGY,2036,Total installed capacity,94.09485471,GW,,1
+722,EGY,2036,Total final energy consumption,2938361.399,TJ,,1
+723,EGY,2036,Population,141244188.6,people,,1
+724,EGY,2036,Real GDP,7.90E+11,constant 2015 USD,,1
+725,EGY,2036,Final sector demand,1050848.7,TJ,,1
+726,EGY,2036,Final sector demand,740188.2153,TJ,,1
+727,EGY,2036,Final sector demand,693493.1275,TJ,,1
+728,EGY,2036,Final sector demand,262533.711,TJ,,1
+729,EGY,2036,Final sector demand,70444.50969,TJ,,1
+730,EGY,2036,Final sector demand,120852.1782,TJ,,1
+731,EGY,2036,Fuel supply,69510.85105,TJ,7,1
+732,EGY,2036,Fuel imports,69510.85105,TJ,7,1
+733,EGY,2036,Fuel exports,0,TJ,7,1
+734,EGY,2036,Territorial fossil CO2,6.294259697,Mt CO2,7,1
+735,EGY,2036,Fuel supply,1828861.117,TJ,8,1
+736,EGY,2036,Fuel imports,871831.0676,TJ,8,1
+737,EGY,2036,Fuel exports,279278.5534,TJ,8,1
+738,EGY,2036,Primary production,1289275.603,TJ,8,1
+739,EGY,2036,Territorial fossil CO2,121.0062964,Mt CO2,8,1
+740,EGY,2036,Fuel supply,2307217.811,TJ,9,1
+741,EGY,2036,Fuel imports,1576389.246,TJ,9,1
+742,EGY,2036,Fuel exports,245027.0819,TJ,9,1
+743,EGY,2036,Primary production,975855.6471,TJ,9,1
+744,EGY,2036,Territorial fossil CO2,126.1087611,Mt CO2,9,1
+745,EGY,2036,Biofuels and waste production proxy,165493.6905,TJ,,1
+746,EGY,2036,Modeled direct combustion CO2 by sector,28.55634984,Mt CO2,,1
+747,EGY,2036,Modeled direct combustion CO2 by sector,18.03213593,Mt CO2,,1
+748,EGY,2036,Modeled direct combustion CO2 by sector,76.13763369,Mt CO2,,1
+749,EGY,2036,Modeled direct combustion CO2 by sector,1.715251113,Mt CO2,,1
+750,EGY,2036,Modeled direct combustion CO2 by sector,1.072649602,Mt CO2,,1
+751,EGY,2036,Modeled direct combustion CO2 by sector,8.440754582,Mt CO2,,1
+752,EGY,2036,Modeled direct combustion CO2 by sector,128.2161271,Mt CO2,,1
+753,EGY,2036,Unallocated fossil CO2 reconciliation,-8.761584704,Mt CO2,,1
+754,EGY,2036,Total primary energy supply,4544366.893,TJ,,1
+755,EGY,2036,Fossil fuel supply,4205589.779,TJ,,1
+756,EGY,2036,Fossil share of energy supply,92.54511968,%,,1
+757,EGY,2036,Renewable share of energy supply,7.454880325,%,,1
+758,EGY,2036,Renewable final energy consumption,216269.5481,TJ,,1
+759,EGY,2036,Renewable final energy share,7.360209269,%,,1
+760,EGY,2036,Fossil final energy consumption,1922072.724,TJ,,1
+761,EGY,2036,Energy self-sufficiency,57.29969488,%,,1
+762,EGY,2036,Net fuel import dependency,43.86585802,%,,1
+763,EGY,2036,Fuel import cost,35892849824,constant 2023 USD,,1
+764,EGY,2036,Fuel export value,7050778178,constant 2023 USD,,1
+765,EGY,2036,Fuel trade balance,-28842071646,constant 2023 USD,,1
+766,EGY,2036,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+767,EGY,2036,Territorial fossil CO2 total,253.4093172,Mt CO2,,1
+768,EGY,2036,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+769,EGY,2036,Direct electricity carbon intensity,369.1169183,g CO2/kWh,,1
+770,EGY,2036,Territorial fossil CO2 per final energy,86.24171188,kg CO2/GJ,,1
+771,EGY,2037,Electricity generation,15.36107054,TWh,1,1
+772,EGY,2037,Electricity generation,19.9687704,TWh,2,1
+773,EGY,2037,Electricity generation,14.378664,TWh,3,1
+774,EGY,2037,Electricity generation,0,TWh,6,1
+775,EGY,2037,Electricity generation,26.1185949,TWh,8,1
+776,EGY,2037,Electricity generation,282.6384454,TWh,9,1
+777,EGY,2037,Electricity generation,0,TWh,7,1
+778,EGY,2037,Electricity generation,0,TWh,4,1
+779,EGY,2037,Installed capacity,7.014187463,GW,1,1
+780,EGY,2037,Installed capacity,6.512971429,GW,2,1
+781,EGY,2037,Installed capacity,2.83,GW,3,1
+782,EGY,2037,Installed capacity,0,GW,6,1
+783,EGY,2037,Installed capacity,0.13,GW,4,1
+784,EGY,2037,Electricity demand,356.4230896,TWh,,1
+785,EGY,2037,Total electricity generation,358.4655452,TWh,,1
+786,EGY,2037,Renewable electricity share,13.86702449,%,,1
+787,EGY,2037,Renewable installed capacity,16.48715889,GW,,1
+788,EGY,2037,Renewable installed capacity share,17.01839623,%,,1
+789,EGY,2037,Fossil thermal capacity,80.39129352,GW,,1
+790,EGY,2037,Unspecified capacity,0,GW,,1
+791,EGY,2037,Total installed capacity,96.87845241,GW,,1
+792,EGY,2037,Total final energy consumption,2981763.231,TJ,,1
+793,EGY,2037,Population,143531519.4,people,,1
+794,EGY,2037,Real GDP,8.23E+11,constant 2015 USD,,1
+795,EGY,2037,Final sector demand,1057705.839,TJ,,1
+796,EGY,2037,Final sector demand,752331.958,TJ,,1
+797,EGY,2037,Final sector demand,707437.4572,TJ,,1
+798,EGY,2037,Final sector demand,270330.8458,TJ,,1
+799,EGY,2037,Final sector demand,72323.49753,TJ,,1
+800,EGY,2037,Final sector demand,121632.5894,TJ,,1
+801,EGY,2037,Fuel supply,69959.72209,TJ,7,1
+802,EGY,2037,Fuel imports,69959.72209,TJ,7,1
+803,EGY,2037,Fuel exports,0,TJ,7,1
+804,EGY,2037,Territorial fossil CO2,6.334905307,Mt CO2,7,1
+805,EGY,2037,Fuel supply,1848092.565,TJ,8,1
+806,EGY,2037,Fuel imports,901184.4376,TJ,8,1
+807,EGY,2037,Fuel exports,281082.0137,TJ,8,1
+808,EGY,2037,Primary production,1280957.141,TJ,8,1
+809,EGY,2037,Territorial fossil CO2,122.278742,Mt CO2,8,1
+810,EGY,2037,Fuel supply,2361402.224,TJ,9,1
+811,EGY,2037,Fuel imports,1666310.885,TJ,9,1
+812,EGY,2037,Fuel exports,246609.3609,TJ,9,1
+813,EGY,2037,Primary production,941700.6994,TJ,9,1
+814,EGY,2037,Territorial fossil CO2,129.0703927,Mt CO2,9,1
+815,EGY,2037,Biofuels and waste production proxy,166562.3773,TJ,,1
+816,EGY,2037,Modeled direct combustion CO2 by sector,28.74075441,Mt CO2,,1
+817,EGY,2037,Modeled direct combustion CO2 by sector,18.14857968,Mt CO2,,1
+818,EGY,2037,Modeled direct combustion CO2 by sector,76.62929764,Mt CO2,,1
+819,EGY,2037,Modeled direct combustion CO2 by sector,1.726327464,Mt CO2,,1
+820,EGY,2037,Modeled direct combustion CO2 by sector,1.07957631,Mt CO2,,1
+821,EGY,2037,Modeled direct combustion CO2 by sector,8.495261329,Mt CO2,,1
+822,EGY,2037,Modeled direct combustion CO2 by sector,132.300623,Mt CO2,,1
+823,EGY,2037,Unallocated fossil CO2 reconciliation,-9.43637988,Mt CO2,,1
+824,EGY,2037,Total primary energy supply,4624967.506,TJ,,1
+825,EGY,2037,Fossil fuel supply,4279454.511,TJ,,1
+826,EGY,2037,Fossil share of energy supply,92.52939627,%,,1
+827,EGY,2037,Renewable share of energy supply,7.470603731,%,,1
+828,EGY,2037,Renewable final energy consumption,221148.0016,TJ,,1
+829,EGY,2037,Renewable final energy share,7.416685513,%,,1
+830,EGY,2037,Fossil final energy consumption,1934484.639,TJ,,1
+831,EGY,2037,Energy self-sufficiency,55.5284082,%,,1
+832,EGY,2037,Net fuel import dependency,45.61683228,%,,1
+833,EGY,2037,Fuel import cost,37599636999,constant 2023 USD,,1
+834,EGY,2037,Fuel export value,7096309057,constant 2023 USD,,1
+835,EGY,2037,Fuel trade balance,-30503327941,constant 2023 USD,,1
+836,EGY,2037,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+837,EGY,2037,Territorial fossil CO2 total,257.68404,Mt CO2,,1
+838,EGY,2037,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+839,EGY,2037,Direct electricity carbon intensity,369.0748659,g CO2/kWh,,1
+840,EGY,2037,Territorial fossil CO2 per final energy,86.42002066,kg CO2/GJ,,1
+841,EGY,2038,Electricity generation,16.04488116,TWh,1,1
+842,EGY,2038,Electricity generation,20.8591806,TWh,2,1
+843,EGY,2038,Electricity generation,14.378664,TWh,3,1
+844,EGY,2038,Electricity generation,0,TWh,6,1
+845,EGY,2038,Electricity generation,26.9549903,TWh,8,1
+846,EGY,2038,Electricity generation,291.6893724,TWh,9,1
+847,EGY,2038,Electricity generation,0,TWh,7,1
+848,EGY,2038,Electricity generation,0,TWh,4,1
+849,EGY,2038,Installed capacity,7.326429751,GW,1,1
+850,EGY,2038,Installed capacity,6.803385714,GW,2,1
+851,EGY,2038,Installed capacity,2.83,GW,3,1
+852,EGY,2038,Installed capacity,0,GW,6,1
+853,EGY,2038,Installed capacity,0.13,GW,4,1
+854,EGY,2038,Electricity demand,367.8193276,TWh,,1
+855,EGY,2038,Total electricity generation,369.9270885,TWh,,1
+856,EGY,2038,Renewable electricity share,13.86292795,%,,1
+857,EGY,2038,Renewable installed capacity,17.08981547,GW,,1
+858,EGY,2038,Renewable installed capacity share,17.14776632,%,,1
+859,EGY,2038,Fossil thermal capacity,82.57223465,GW,,1
+860,EGY,2038,Unspecified capacity,0,GW,,1
+861,EGY,2038,Total installed capacity,99.66205011,GW,,1
+862,EGY,2038,Total final energy consumption,3026226.364,TJ,,1
+863,EGY,2038,Population,145855891.6,people,,1
+864,EGY,2038,Real GDP,8.58E+11,constant 2015 USD,,1
+865,EGY,2038,Final sector demand,1064609.536,TJ,,1
+866,EGY,2038,Final sector demand,764789.5732,TJ,,1
+867,EGY,2038,Final sector demand,721774.5,TJ,,1
+868,EGY,2038,Final sector demand,278373.4296,TJ,,1
+869,EGY,2038,Final sector demand,74260.15271,TJ,,1
+870,EGY,2038,Final sector demand,122418.0401,TJ,,1
+871,EGY,2038,Fuel supply,70411.49176,TJ,7,1
+872,EGY,2038,Fuel imports,70411.49176,TJ,7,1
+873,EGY,2038,Fuel exports,0,TJ,7,1
+874,EGY,2038,Territorial fossil CO2,6.375813389,Mt CO2,7,1
+875,EGY,2038,Fuel supply,1867734.868,TJ,8,1
+876,EGY,2038,Fuel imports,930906.6374,TJ,8,1
+877,EGY,2038,Fuel exports,282897.1199,TJ,8,1
+878,EGY,2038,Primary production,1272692.35,TJ,8,1
+879,EGY,2038,Territorial fossil CO2,123.5783717,Mt CO2,8,1
+880,EGY,2038,Fuel supply,2417454.003,TJ,9,1
+881,EGY,2038,Fuel imports,1756914.685,TJ,9,1
+882,EGY,2038,Fuel exports,248201.8576,TJ,9,1
+883,EGY,2038,Primary production,908741.1749,TJ,9,1
+884,EGY,2038,Territorial fossil CO2,132.1340915,Mt CO2,9,1
+885,EGY,2038,Biofuels and waste production proxy,167637.9651,TJ,,1
+886,EGY,2038,Modeled direct combustion CO2 by sector,28.92634979,Mt CO2,,1
+887,EGY,2038,Modeled direct combustion CO2 by sector,18.26577537,Mt CO2,,1
+888,EGY,2038,Modeled direct combustion CO2 by sector,77.12413654,Mt CO2,,1
+889,EGY,2038,Modeled direct combustion CO2 by sector,1.737475341,Mt CO2,,1
+890,EGY,2038,Modeled direct combustion CO2 by sector,1.086547747,Mt CO2,,1
+891,EGY,2038,Modeled direct combustion CO2 by sector,8.550120056,Mt CO2,,1
+892,EGY,2038,Modeled direct combustion CO2 by sector,136.537284,Mt CO2,,1
+893,EGY,2038,Unallocated fossil CO2 reconciliation,-10.13941229,Mt CO2,,1
+894,EGY,2038,Total primary energy supply,4707856.14,TJ,,1
+895,EGY,2038,Fossil fuel supply,4355600.362,TJ,,1
+896,EGY,2038,Fossil share of energy supply,92.51770302,%,,1
+897,EGY,2038,Renewable share of energy supply,7.482296981,%,,1
+898,EGY,2038,Renewable final energy consumption,226029.9417,TJ,,1
+899,EGY,2038,Renewable final energy share,7.46903617,%,,1
+900,EGY,2038,Fossil final energy consumption,1946976.705,TJ,,1
+901,EGY,2038,Energy self-sufficiency,53.81832468,%,,1
+902,EGY,2038,Net fuel import dependency,47.30675218,%,,1
+903,EGY,2038,Fuel import cost,39321448450,constant 2023 USD,,1
+904,EGY,2038,Fuel export value,7142133955,constant 2023 USD,,1
+905,EGY,2038,Fuel trade balance,-32179314494,constant 2023 USD,,1
+906,EGY,2038,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+907,EGY,2038,Territorial fossil CO2 total,262.0882766,Mt CO2,,1
+908,EGY,2038,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+909,EGY,2038,Direct electricity carbon intensity,369.0924193,g CO2/kWh,,1
+910,EGY,2038,Territorial fossil CO2 per final energy,86.60564183,kg CO2/GJ,,1
+911,EGY,2039,Electricity generation,16.72869177,TWh,1,1
+912,EGY,2039,Electricity generation,21.7495908,TWh,2,1
+913,EGY,2039,Electricity generation,14.378664,TWh,3,1
+914,EGY,2039,Electricity generation,0,TWh,6,1
+915,EGY,2039,Electricity generation,27.82238642,TWh,8,1
+916,EGY,2039,Electricity generation,301.075769,TWh,9,1
+917,EGY,2039,Electricity generation,0,TWh,7,1
+918,EGY,2039,Electricity generation,0,TWh,4,1
+919,EGY,2039,Installed capacity,7.63867204,GW,1,1
+920,EGY,2039,Installed capacity,7.0938,GW,2,1
+921,EGY,2039,Installed capacity,2.83,GW,3,1
+922,EGY,2039,Installed capacity,0,GW,6,1
+923,EGY,2039,Installed capacity,0.13,GW,4,1
+924,EGY,2039,Electricity demand,379.5799478,TWh,,1
+925,EGY,2039,Total electricity generation,381.755102,TWh,,1
+926,EGY,2039,Renewable electricity share,13.84577345,%,,1
+927,EGY,2039,Renewable installed capacity,17.69247204,GW,,1
+928,EGY,2039,Renewable installed capacity share,17.27010607,%,,1
+929,EGY,2039,Fossil thermal capacity,84.75317577,GW,,1
+930,EGY,2039,Unspecified capacity,0,GW,,1
+931,EGY,2039,Total installed capacity,102.4456478,GW,,1
+932,EGY,2039,Total final energy consumption,3071782.626,TJ,,1
+933,EGY,2039,Population,148217905,people,,1
+934,EGY,2039,Real GDP,8.93E+11,constant 2015 USD,,1
+935,EGY,2039,Final sector demand,1071560.163,TJ,,1
+936,EGY,2039,Final sector demand,777570.6161,TJ,,1
+937,EGY,2039,Final sector demand,736516.4692,TJ,,1
+938,EGY,2039,Final sector demand,286669.2856,TJ,,1
+939,EGY,2039,Final sector demand,76256.3035,TJ,,1
+940,EGY,2039,Final sector demand,123208.5629,TJ,,1
+941,EGY,2039,Fuel supply,70866.17875,TJ,7,1
+942,EGY,2039,Fuel imports,70866.17875,TJ,7,1
+943,EGY,2039,Fuel exports,0,TJ,7,1
+944,EGY,2039,Territorial fossil CO2,6.416985637,Mt CO2,7,1
+945,EGY,2039,Fuel supply,1887799.527,TJ,8,1
+946,EGY,2039,Fuel imports,961009.59,TJ,8,1
+947,EGY,2039,Fuel exports,284723.9473,TJ,8,1
+948,EGY,2039,Primary production,1264480.884,TJ,8,1
+949,EGY,2039,Territorial fossil CO2,124.9059466,Mt CO2,8,1
+950,EGY,2039,Fuel supply,2475432.046,TJ,9,1
+951,EGY,2039,Fuel imports,1848301.45,TJ,9,1
+952,EGY,2039,Fuel exports,249804.638,TJ,9,1
+953,EGY,2039,Primary production,876935.2338,TJ,9,1
+954,EGY,2039,Territorial fossil CO2,135.3030767,Mt CO2,9,1
+955,EGY,2039,Biofuels and waste production proxy,168720.4987,TJ,,1
+956,EGY,2039,Modeled direct combustion CO2 by sector,29.11314366,Mt CO2,,1
+957,EGY,2039,Modeled direct combustion CO2 by sector,18.38372785,Mt CO2,,1
+958,EGY,2039,Modeled direct combustion CO2 by sector,77.62217089,Mt CO2,,1
+959,EGY,2039,Modeled direct combustion CO2 by sector,1.748695206,Mt CO2,,1
+960,EGY,2039,Modeled direct combustion CO2 by sector,1.093564203,Mt CO2,,1
+961,EGY,2039,Modeled direct combustion CO2 by sector,8.605333038,Mt CO2,,1
+962,EGY,2039,Modeled direct combustion CO2 by sector,140.9309755,Mt CO2,,1
+963,EGY,2039,Unallocated fossil CO2 reconciliation,-10.87160135,Mt CO2,,1
+964,EGY,2039,Total primary energy supply,4793103.258,TJ,,1
+965,EGY,2039,Fossil fuel supply,4434097.751,TJ,,1
+966,EGY,2039,Fossil share of energy supply,92.50995676,%,,1
+967,EGY,2039,Renewable share of energy supply,7.490043235,%,,1
+968,EGY,2039,Renewable final energy consumption,230915.391,TJ,,1
+969,EGY,2039,Renewable final energy share,7.517308975,%,,1
+970,EGY,2039,Fossil final energy consumption,1959549.439,TJ,,1
+971,EGY,2039,Energy self-sufficiency,52.16707193,%,,1
+972,EGY,2039,Net fuel import dependency,48.93799502,%,,1
+973,EGY,2039,Fuel import cost,41059891479,constant 2023 USD,,1
+974,EGY,2039,Fuel export value,7188254771,constant 2023 USD,,1
+975,EGY,2039,Fuel trade balance,-33871636708,constant 2023 USD,,1
+976,EGY,2039,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+977,EGY,2039,Territorial fossil CO2 total,266.626009,Mt CO2,,1
+978,EGY,2039,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+979,EGY,2039,Direct electricity carbon intensity,369.1659253,g CO2/kWh,,1
+980,EGY,2039,Territorial fossil CO2 per final energy,86.79846247,kg CO2/GJ,,1
+981,EGY,2040,Electricity generation,17.41250238,TWh,1,1
+982,EGY,2040,Electricity generation,22.640001,TWh,2,1
+983,EGY,2040,Electricity generation,14.378664,TWh,3,1
+984,EGY,2040,Electricity generation,0,TWh,6,1
+985,EGY,2040,Electricity generation,28.72177447,TWh,8,1
+986,EGY,2040,Electricity generation,310.8083614,TWh,9,1
+987,EGY,2040,Electricity generation,0,TWh,7,1
+988,EGY,2040,Electricity generation,0,TWh,4,1
+989,EGY,2040,Installed capacity,7.950914329,GW,1,1
+990,EGY,2040,Installed capacity,7.384214286,GW,2,1
+991,EGY,2040,Installed capacity,2.83,GW,3,1
+992,EGY,2040,Installed capacity,0,GW,6,1
+993,EGY,2040,Installed capacity,0.13,GW,4,1
+994,EGY,2040,Electricity demand,391.7166009,TWh,,1
+995,EGY,2040,Total electricity generation,393.9613033,TWh,,1
+996,EGY,2040,Renewable electricity share,13.81637408,%,,1
+997,EGY,2040,Renewable installed capacity,18.29512861,GW,,1
+998,EGY,2040,Renewable installed capacity share,17.38597338,%,,1
+999,EGY,2040,Fossil thermal capacity,86.9341169,GW,,1
+1000,EGY,2040,Unspecified capacity,0,GW,,1
+1001,EGY,2040,Total installed capacity,105.2292455,GW,,1
+1002,EGY,2040,Total final energy consumption,3118464.846,TJ,,1
+1003,EGY,2040,Population,150618169.3,people,,1
+1004,EGY,2040,Real GDP,9.31E+11,constant 2015 USD,,1
+1005,EGY,2040,Final sector demand,1078558.1,TJ,,1
+1006,EGY,2040,Final sector demand,790684.9445,TJ,,1
+1007,EGY,2040,Final sector demand,751675.9665,TJ,,1
+1008,EGY,2040,Final sector demand,295226.4868,TJ,,1
+1009,EGY,2040,Final sector demand,78313.83653,TJ,,1
+1010,EGY,2040,Final sector demand,124004.1906,TJ,,1
+1011,EGY,2040,Fuel supply,71323.80192,TJ,7,1
+1012,EGY,2040,Fuel imports,71323.80192,TJ,7,1
+1013,EGY,2040,Fuel exports,0,TJ,7,1
+1014,EGY,2040,Territorial fossil CO2,6.458423758,Mt CO2,7,1
+1015,EGY,2040,Fuel supply,1908298.401,TJ,8,1
+1016,EGY,2040,Fuel imports,991505.5741,TJ,8,1
+1017,EGY,2040,Fuel exports,286562.5715,TJ,8,1
+1018,EGY,2040,Primary production,1256322.399,TJ,8,1
+1019,EGY,2040,Territorial fossil CO2,126.2622513,Mt CO2,8,1
+1020,EGY,2040,Fuel supply,2535397.129,TJ,9,1
+1021,EGY,2040,Fuel imports,1940572.397,TJ,9,1
+1022,EGY,2040,Fuel exports,251417.7684,TJ,9,1
+1023,EGY,2040,Primary production,846242.5006,TJ,9,1
+1024,EGY,2040,Territorial fossil CO2,138.5806703,Mt CO2,9,1
+1025,EGY,2040,Biofuels and waste production proxy,169810.0228,TJ,,1
+1026,EGY,2040,Modeled direct combustion CO2 by sector,29.30114376,Mt CO2,,1
+1027,EGY,2040,Modeled direct combustion CO2 by sector,18.50244202,Mt CO2,,1
+1028,EGY,2040,Modeled direct combustion CO2 by sector,78.12342134,Mt CO2,,1
+1029,EGY,2040,Modeled direct combustion CO2 by sector,1.759987524,Mt CO2,,1
+1030,EGY,2040,Modeled direct combustion CO2 by sector,1.100625968,Mt CO2,,1
+1031,EGY,2040,Modeled direct combustion CO2 by sector,8.660902561,Mt CO2,,1
+1032,EGY,2040,Modeled direct combustion CO2 by sector,145.4867182,Mt CO2,,1
+1033,EGY,2040,Unallocated fossil CO2 reconciliation,-11.63389602,Mt CO2,,1
+1034,EGY,2040,Total primary energy supply,4880781.558,TJ,,1
+1035,EGY,2040,Fossil fuel supply,4515019.332,TJ,,1
+1036,EGY,2040,Fossil share of energy supply,92.50607262,%,,1
+1037,EGY,2040,Renewable share of energy supply,7.493927377,%,,1
+1038,EGY,2040,Renewable final energy consumption,235804.3722,TJ,,1
+1039,EGY,2040,Renewable final energy share,7.561553003,%,,1
+1040,EGY,2040,Fossil final energy consumption,1972203.363,TJ,,1
+1041,EGY,2040,Energy self-sufficiency,50.57237444,%,,1
+1042,EGY,2040,Net fuel import dependency,50.5128411,%,,1
+1043,EGY,2040,Fuel import cost,42816584359,constant 2023 USD,,1
+1044,EGY,2040,Fuel export value,7234673415,constant 2023 USD,,1
+1045,EGY,2040,Fuel trade balance,-35581910944,constant 2023 USD,,1
+1046,EGY,2040,Gross fuel import savings vs BAU,0,constant 2023 USD,,1
+1047,EGY,2040,Territorial fossil CO2 total,271.3013454,Mt CO2,,1
+1048,EGY,2040,Avoided fossil CO2 vs BAU,0,Mt CO2,,1
+1049,EGY,2040,Direct electricity carbon intensity,369.2919,g CO2/kWh,,1
+1050,EGY,2040,Territorial fossil CO2 per final energy,86.99836579,kg CO2/GJ,,1
+1051,EGY,2026,Electricity generation,10.28452032,TWh,1,2
+1052,EGY,2026,Electricity generation,23.5068064,TWh,2,2
+1053,EGY,2026,Electricity generation,14.4023744,TWh,3,2
+1054,EGY,2026,Electricity generation,0,TWh,6,2
+1055,EGY,2026,Electricity generation,17.37302548,TWh,8,2
+1056,EGY,2026,Electricity generation,187.9995816,TWh,9,2
+1057,EGY,2026,Electricity generation,0,TWh,7,2
+1058,EGY,2026,Electricity generation,0,TWh,4,2
+1059,EGY,2026,Installed capacity,4.696128,GW,1,2
+1060,EGY,2026,Installed capacity,5.526133333,GW,2,2
+1061,EGY,2026,Installed capacity,2.834666667,GW,3,2
+1062,EGY,2026,Installed capacity,0,GW,6,2
+1063,EGY,2026,Installed capacity,0.121333333,GW,4,2
+1064,EGY,2026,Electricity demand,252.1215447,TWh,,2
+1065,EGY,2026,Total electricity generation,253.5663082,TWh,,2
+1066,EGY,2026,Renewable electricity share,19.00635044,%,,2
+1067,EGY,2026,Renewable installed capacity,13.17826133,GW,,2
+1068,EGY,2026,Renewable installed capacity share,19.55901185,%,,2
+1069,EGY,2026,Fossil thermal capacity,53.872,GW,,2
+1070,EGY,2026,Unspecified capacity,0.326666667,GW,,2
+1071,EGY,2026,Total installed capacity,67.376928,GW,,2
+1072,EGY,2026,Total final energy consumption,2528647.361,TJ,,2
+1073,EGY,2026,Population,120282832.7,people,,2
+1074,EGY,2026,Real GDP,5.24E+11,constant 2015 USD,,2
+1075,EGY,2026,Final sector demand,970091.7518,TJ,,2
+1076,EGY,2026,Final sector demand,627790.0914,TJ,,2
+1077,EGY,2026,Final sector demand,568703.2808,TJ,,2
+1078,EGY,2026,Final sector demand,196177.4291,TJ,,2
+1079,EGY,2026,Final sector demand,54257.58814,TJ,,2
+1080,EGY,2026,Final sector demand,111626.9416,TJ,,2
+1081,EGY,2026,Fuel supply,64204.74855,TJ,7,2
+1082,EGY,2026,Fuel imports,64204.74855,TJ,7,2
+1083,EGY,2026,Fuel exports,0,TJ,7,2
+1084,EGY,2026,Territorial fossil CO2,5.813788137,Mt CO2,7,2
+1085,EGY,2026,Fuel supply,1619912.021,TJ,8,2
+1086,EGY,2026,Fuel imports,555348.9373,TJ,8,2
+1087,EGY,2026,Fuel exports,257959.8585,TJ,8,2
+1088,EGY,2026,Primary production,1375489.942,TJ,8,2
+1089,EGY,2026,Territorial fossil CO2,107.1812136,Mt CO2,8,2
+1090,EGY,2026,Fuel supply,1764028.971,TJ,9,2
+1091,EGY,2026,Fuel imports,596834.3787,TJ,9,2
+1092,EGY,2026,Fuel exports,226322.9689,TJ,9,2
+1093,EGY,2026,Primary production,1393517.562,TJ,9,2
+1094,EGY,2026,Territorial fossil CO2,96.4189454,Mt CO2,9,2
+1095,EGY,2026,Biofuels and waste production proxy,152860.7494,TJ,,2
+1096,EGY,2026,Modeled direct combustion CO2 by sector,26.37650429,Mt CO2,,2
+1097,EGY,2026,Modeled direct combustion CO2 by sector,16.655655,Mt CO2,,2
+1098,EGY,2026,Modeled direct combustion CO2 by sector,70.32567653,Mt CO2,,2
+1099,EGY,2026,Modeled direct combustion CO2 by sector,1.584317625,Mt CO2,,2
+1100,EGY,2026,Modeled direct combustion CO2 by sector,0.990769023,Mt CO2,,2
+1101,EGY,2026,Modeled direct combustion CO2 by sector,7.796430591,Mt CO2,,2
+1102,EGY,2026,Modeled direct combustion CO2 by sector,88.00098562,Mt CO2,,2
+1103,EGY,2026,Unallocated fossil CO2 reconciliation,-2.31639151,Mt CO2,,2
+1104,EGY,2026,Total primary energy supply,3774503.814,TJ,,2
+1105,EGY,2026,Fossil fuel supply,3448145.741,TJ,,2
+1106,EGY,2026,Fossil share of energy supply,91.35361654,%,,2
+1107,EGY,2026,Renewable share of energy supply,8.646383459,%,,2
+1108,EGY,2026,Renewable final energy consumption,210050.7543,TJ,,2
+1109,EGY,2026,Renewable final energy share,8.306842526,%,,2
+1110,EGY,2026,Fossil final energy consumption,1775351.532,TJ,,2
+1111,EGY,2026,Energy self-sufficiency,82.00721815,%,,2
+1112,EGY,2026,Net fuel import dependency,19.39606563,%,,2
+1113,EGY,2026,Fuel import cost,17340864166,constant 2023 USD,,2
+1114,EGY,2026,Fuel export value,6512557869,constant 2023 USD,,2
+1115,EGY,2026,Fuel trade balance,-10828306297,constant 2023 USD,,2
+1116,EGY,2026,Gross fuel import savings vs BAU,1961199334,constant 2023 USD,,2
+1117,EGY,2026,Territorial fossil CO2 total,209.4139472,Mt CO2,,2
+1118,EGY,2026,Avoided fossil CO2 vs BAU,7.578200428,Mt CO2,,2
+1119,EGY,2026,Direct electricity carbon intensity,347.0531486,g CO2/kWh,,2
+1120,EGY,2026,Territorial fossil CO2 per final energy,82.8165882,kg CO2/GJ,,2
+1121,EGY,2027,Electricity generation,13.41369744,TWh,1,2
+1122,EGY,2027,Electricity generation,34.13324862,TWh,2,2
+1123,EGY,2027,Electricity generation,14.4260848,TWh,3,2
+1124,EGY,2027,Electricity generation,0,TWh,6,2
+1125,EGY,2027,Electricity generation,16.89323045,TWh,8,2
+1126,EGY,2027,Electricity generation,182.8075518,TWh,9,2
+1127,EGY,2027,Electricity generation,0,TWh,7,2
+1128,EGY,2027,Electricity generation,0,TWh,4,2
+1129,EGY,2027,Installed capacity,6.124976,GW,1,2
+1130,EGY,2027,Installed capacity,8.024266667,GW,2,2
+1131,EGY,2027,Installed capacity,2.839333333,GW,3,2
+1132,EGY,2027,Installed capacity,0,GW,6,2
+1133,EGY,2027,Installed capacity,0.112666667,GW,4,2
+1134,EGY,2027,Electricity demand,260.182855,TWh,,2
+1135,EGY,2027,Total electricity generation,261.6738132,TWh,,2
+1136,EGY,2027,Renewable electricity share,23.68331401,%,,2
+1137,EGY,2027,Renewable installed capacity,17.10124267,GW,,2
+1138,EGY,2027,Renewable installed capacity share,23.99212165,%,,2
+1139,EGY,2027,Fossil thermal capacity,53.524,GW,,2
+1140,EGY,2027,Unspecified capacity,0.653333333,GW,,2
+1141,EGY,2027,Total installed capacity,71.278576,GW,,2
+1142,EGY,2027,Total final energy consumption,2553599.491,TJ,,2
+1143,EGY,2027,Population,122230711.9,people,,2
+1144,EGY,2027,Real GDP,5.46E+11,constant 2015 USD,,2
+1145,EGY,2027,Final sector demand,971536.6403,TJ,,2
+1146,EGY,2027,Final sector demand,635120.5661,TJ,,2
+1147,EGY,2027,Final sector demand,577786.6895,TJ,,2
+1148,EGY,2027,Final sector demand,201789.7049,TJ,,2
+1149,EGY,2027,Final sector demand,55579.50062,TJ,,2
+1150,EGY,2027,Final sector demand,111786.0413,TJ,,2
+1151,EGY,2027,Fuel supply,64296.2583,TJ,7,2
+1152,EGY,2027,Fuel imports,64296.2583,TJ,7,2
+1153,EGY,2027,Fuel exports,0,TJ,7,2
+1154,EGY,2027,Territorial fossil CO2,5.822074413,Mt CO2,7,2
+1155,EGY,2027,Fuel supply,1616396.392,TJ,8,2
+1156,EGY,2027,Fuel imports,561075.6938,TJ,8,2
+1157,EGY,2027,Fuel exports,258327.5236,TJ,8,2
+1158,EGY,2027,Primary production,1366615.222,TJ,8,2
+1159,EGY,2027,Territorial fossil CO2,106.9486026,Mt CO2,8,2
+1160,EGY,2027,Fuel supply,1735711.49,TJ,9,2
+1161,EGY,2027,Fuel imports,617612.5861,TJ,9,2
+1162,EGY,2027,Fuel exports,226645.5425,TJ,9,2
+1163,EGY,2027,Primary production,1344744.447,TJ,9,2
+1164,EGY,2027,Territorial fossil CO2,94.87115809,Mt CO2,9,2
+1165,EGY,2027,Biofuels and waste production proxy,153078.6188,TJ,,2
+1166,EGY,2027,Modeled direct combustion CO2 by sector,26.4140982,Mt CO2,,2
+1167,EGY,2027,Modeled direct combustion CO2 by sector,16.67939397,Mt CO2,,2
+1168,EGY,2027,Modeled direct combustion CO2 by sector,70.42591033,Mt CO2,,2
+1169,EGY,2027,Modeled direct combustion CO2 by sector,1.586575721,Mt CO2,,2
+1170,EGY,2027,Modeled direct combustion CO2 by sector,0.992181146,Mt CO2,,2
+1171,EGY,2027,Modeled direct combustion CO2 by sector,7.807542689,Mt CO2,,2
+1172,EGY,2027,Modeled direct combustion CO2 by sector,85.57064121,Mt CO2,,2
+1173,EGY,2027,Unallocated fossil CO2 reconciliation,-1.834508142,Mt CO2,,2
+1174,EGY,2027,Total primary energy supply,3792585.671,TJ,,2
+1175,EGY,2027,Fossil fuel supply,3416404.141,TJ,,2
+1176,EGY,2027,Fossil share of energy supply,90.08113296,%,,2
+1177,EGY,2027,Renewable share of energy supply,9.918867037,%,,2
+1178,EGY,2027,Renewable final energy consumption,248136.3804,TJ,,2
+1179,EGY,2027,Renewable final energy share,9.717122098,%,,2
+1180,EGY,2027,Fossil final energy consumption,1777881.905,TJ,,2
+1181,EGY,2027,Energy self-sufficiency,81.40992628,%,,2
+1182,EGY,2027,Net fuel import dependency,19.98666709,%,,2
+1183,EGY,2027,Fuel import cost,17720024280,constant 2023 USD,,2
+1184,EGY,2027,Fuel export value,6521840089,constant 2023 USD,,2
+1185,EGY,2027,Fuel trade balance,-11198184191,constant 2023 USD,,2
+1186,EGY,2027,Gross fuel import savings vs BAU,3225817500,constant 2023 USD,,2
+1187,EGY,2027,Territorial fossil CO2 total,207.6418351,Mt CO2,,2
+1188,EGY,2027,Avoided fossil CO2 vs BAU,12.52376416,Mt CO2,,2
+1189,EGY,2027,Direct electricity carbon intensity,327.0126276,g CO2/kWh,,2
+1190,EGY,2027,Territorial fossil CO2 per final energy,81.3133915,kg CO2/GJ,,2
+1191,EGY,2028,Electricity generation,16.54287456,TWh,1,2
+1192,EGY,2028,Electricity generation,44.75969085,TWh,2,2
+1193,EGY,2028,Electricity generation,14.4497952,TWh,3,2
+1194,EGY,2028,Electricity generation,0,TWh,6,2
+1195,EGY,2028,Electricity generation,16.43536427,TWh,8,2
+1196,EGY,2028,Electricity generation,177.8528219,TWh,9,2
+1197,EGY,2028,Electricity generation,0,TWh,7,2
+1198,EGY,2028,Electricity generation,0,TWh,4,2
+1199,EGY,2028,Installed capacity,7.553824,GW,1,2
+1200,EGY,2028,Installed capacity,10.5224,GW,2,2
+1201,EGY,2028,Installed capacity,2.844,GW,3,2
+1202,EGY,2028,Installed capacity,0,GW,6,2
+1203,EGY,2028,Installed capacity,0.104,GW,4,2
+1204,EGY,2028,Electricity demand,268.5019168,TWh,,2
+1205,EGY,2028,Total electricity generation,270.0405468,TWh,,2
+1206,EGY,2028,Renewable electricity share,28.05221717,%,,2
+1207,EGY,2028,Renewable installed capacity,21.024224,GW,,2
+1208,EGY,2028,Renewable installed capacity share,27.96509891,%,,2
+1209,EGY,2028,Fossil thermal capacity,53.176,GW,,2
+1210,EGY,2028,Unspecified capacity,0.98,GW,,2
+1211,EGY,2028,Total installed capacity,75.180224,GW,,2
+1212,EGY,2028,Total final energy consumption,2579269.767,TJ,,2
+1213,EGY,2028,Population,124210135.5,people,,2
+1214,EGY,2028,Real GDP,5.69E+11,constant 2015 USD,,2
+1215,EGY,2028,Final sector demand,972985.5781,TJ,,2
+1216,EGY,2028,Final sector demand,642667.2631,TJ,,2
+1217,EGY,2028,Final sector demand,587147.5599,TJ,,2
+1218,EGY,2028,Final sector demand,207580.4859,TJ,,2
+1219,EGY,2028,Final sector demand,56943.09129,TJ,,2
+1220,EGY,2028,Final sector demand,111945.3677,TJ,,2
+1221,EGY,2028,Fuel supply,64387.89849,TJ,7,2
+1222,EGY,2028,Fuel imports,64387.89849,TJ,7,2
+1223,EGY,2028,Fuel exports,0,TJ,7,2
+1224,EGY,2028,Territorial fossil CO2,5.830372501,Mt CO2,7,2
+1225,EGY,2028,Fuel supply,1613136.787,TJ,8,2
+1226,EGY,2028,Fuel imports,567001.7381,TJ,8,2
+1227,EGY,2028,Fuel exports,258695.7126,TJ,8,2
+1228,EGY,2028,Primary production,1357797.761,TJ,8,2
+1229,EGY,2028,Territorial fossil CO2,106.7329314,Mt CO2,8,2
+1230,EGY,2028,Fuel supply,1708735.433,TJ,9,2
+1231,EGY,2028,Fuel imports,638025.6179,TJ,9,2
+1232,EGY,2028,Fuel exports,226968.5759,TJ,9,2
+1233,EGY,2028,Primary production,1297678.391,TJ,9,2
+1234,EGY,2028,Territorial fossil CO2,93.39669082,Mt CO2,9,2
+1235,EGY,2028,Biofuels and waste production proxy,153296.7987,TJ,,2
+1236,EGY,2028,Modeled direct combustion CO2 by sector,26.45174569,Mt CO2,,2
+1237,EGY,2028,Modeled direct combustion CO2 by sector,16.70316678,Mt CO2,,2
+1238,EGY,2028,Modeled direct combustion CO2 by sector,70.52628698,Mt CO2,,2
+1239,EGY,2028,Modeled direct combustion CO2 by sector,1.588837036,Mt CO2,,2
+1240,EGY,2028,Modeled direct combustion CO2 by sector,0.993595282,Mt CO2,,2
+1241,EGY,2028,Modeled direct combustion CO2 by sector,7.818670624,Mt CO2,,2
+1242,EGY,2028,Modeled direct combustion CO2 by sector,83.25137477,Mt CO2,,2
+1243,EGY,2028,Unallocated fossil CO2 reconciliation,-1.373682471,Mt CO2,,2
+1244,EGY,2028,Total primary energy supply,3812265.415,TJ,,2
+1245,EGY,2028,Fossil fuel supply,3386260.118,TJ,,2
+1246,EGY,2028,Fossil share of energy supply,88.82540299,%,,2
+1247,EGY,2028,Renewable share of energy supply,11.17459701,%,,2
+1248,EGY,2028,Renewable final energy consumption,286222.1634,TJ,,2
+1249,EGY,2028,Renewable final energy share,11.09702316,%,,2
+1250,EGY,2028,Fossil final energy consumption,1780415.885,TJ,,2
+1251,EGY,2028,Energy self-sufficiency,80.83071648,%,,2
+1252,EGY,2028,Net fuel import dependency,20.55866737,%,,2
+1253,EGY,2028,Fuel import cost,18096821352,constant 2023 USD,,2
+1254,EGY,2028,Fuel export value,6531135538,constant 2023 USD,,2
+1255,EGY,2028,Fuel trade balance,-11565685814,constant 2023 USD,,2
+1256,EGY,2028,Gross fuel import savings vs BAU,4491969807,constant 2023 USD,,2
+1257,EGY,2028,Territorial fossil CO2 total,205.9599947,Mt CO2,,2
+1258,EGY,2028,Avoided fossil CO2 vs BAU,17.47489418,Mt CO2,,2
+1259,EGY,2028,Direct electricity carbon intensity,308.2921279,g CO2/kWh,,2
+1260,EGY,2028,Territorial fossil CO2 per final energy,79.85205632,kg CO2/GJ,,2
+1261,EGY,2029,Electricity generation,19.67205168,TWh,1,2
+1262,EGY,2029,Electricity generation,55.38613308,TWh,2,2
+1263,EGY,2029,Electricity generation,14.4735056,TWh,3,2
+1264,EGY,2029,Electricity generation,0,TWh,6,2
+1265,EGY,2029,Electricity generation,16.00012809,TWh,8,2
+1266,EGY,2029,Electricity generation,173.142979,TWh,9,2
+1267,EGY,2029,Electricity generation,0,TWh,7,2
+1268,EGY,2029,Electricity generation,0,TWh,4,2
+1269,EGY,2029,Installed capacity,8.982672,GW,1,2
+1270,EGY,2029,Installed capacity,13.02053333,GW,2,2
+1271,EGY,2029,Installed capacity,2.848666667,GW,3,2
+1272,EGY,2029,Installed capacity,0,GW,6,2
+1273,EGY,2029,Installed capacity,0.095333333,GW,4,2
+1274,EGY,2029,Electricity demand,277.0869715,TWh,,2
+1275,EGY,2029,Total electricity generation,278.6747975,TWh,,2
+1276,EGY,2029,Renewable electricity share,32.12765961,%,,2
+1277,EGY,2029,Renewable installed capacity,24.94720533,GW,,2
+1278,EGY,2029,Renewable installed capacity share,31.54604804,%,,2
+1279,EGY,2029,Fossil thermal capacity,52.828,GW,,2
+1280,EGY,2029,Unspecified capacity,1.306666667,GW,,2
+1281,EGY,2029,Total installed capacity,79.081872,GW,,2
+1282,EGY,2029,Total final energy consumption,2605681.037,TJ,,2
+1283,EGY,2029,Population,126221614.1,people,,2
+1284,EGY,2029,Real GDP,5.93E+11,constant 2015 USD,,2
+1285,EGY,2029,Final sector demand,974438.6346,TJ,,2
+1286,EGY,2029,Final sector demand,650437.0701,TJ,,2
+1287,EGY,2029,Final sector demand,596794.7449,TJ,,2
+1288,EGY,2029,Final sector demand,213555.4783,TJ,,2
+1289,EGY,2029,Final sector demand,58349.69192,TJ,,2
+1290,EGY,2029,Final sector demand,112104.9212,TJ,,2
+1291,EGY,2029,Fuel supply,64479.66928,TJ,7,2
+1292,EGY,2029,Fuel imports,64479.66928,TJ,7,2
+1293,EGY,2029,Fuel exports,0,TJ,7,2
+1294,EGY,2029,Territorial fossil CO2,5.838682415,Mt CO2,7,2
+1295,EGY,2029,Fuel supply,1610141.303,TJ,8,2
+1296,EGY,2029,Fuel imports,573135.5383,TJ,8,2
+1297,EGY,2029,Fuel exports,259064.4265,TJ,8,2
+1298,EGY,2029,Primary production,1349037.191,TJ,8,2
+1299,EGY,2029,Territorial fossil CO2,106.5347357,Mt CO2,8,2
+1300,EGY,2029,Fuel supply,1683143.647,TJ,9,2
+1301,EGY,2029,Fuel imports,658176.069,TJ,9,2
+1302,EGY,2029,Fuel exports,227292.0697,TJ,9,2
+1303,EGY,2029,Primary production,1252259.648,TJ,9,2
+1304,EGY,2029,Territorial fossil CO2,91.99788553,Mt CO2,9,2
+1305,EGY,2029,Biofuels and waste production proxy,153515.2896,TJ,,2
+1306,EGY,2029,Modeled direct combustion CO2 by sector,26.48944684,Mt CO2,,2
+1307,EGY,2029,Modeled direct combustion CO2 by sector,16.72697347,Mt CO2,,2
+1308,EGY,2029,Modeled direct combustion CO2 by sector,70.62680669,Mt CO2,,2
+1309,EGY,2029,Modeled direct combustion CO2 by sector,1.591101574,Mt CO2,,2
+1310,EGY,2029,Modeled direct combustion CO2 by sector,0.995011434,Mt CO2,,2
+1311,EGY,2029,Modeled direct combustion CO2 by sector,7.82981442,Mt CO2,,2
+1312,EGY,2029,Modeled direct combustion CO2 by sector,81.04673788,Mt CO2,,2
+1313,EGY,2029,Unallocated fossil CO2 reconciliation,-0.934588687,Mt CO2,,2
+1314,EGY,2029,Total primary energy supply,3833593.994,TJ,,2
+1315,EGY,2029,Fossil fuel supply,3357764.619,TJ,,2
+1316,EGY,2029,Fossil share of energy supply,87.58790379,%,,2
+1317,EGY,2029,Renewable share of energy supply,12.41209621,%,,2
+1318,EGY,2029,Renewable final energy consumption,324308.1036,TJ,,2
+1319,EGY,2029,Renewable final energy share,12.44619349,%,,2
+1320,EGY,2029,Fossil final energy consumption,1782953.477,TJ,,2
+1321,EGY,2029,Energy self-sufficiency,80.26739969,%,,2
+1322,EGY,2029,Net fuel import dependency,21.11425419,%,,2
+1323,EGY,2029,Fuel import cost,18472838702,constant 2023 USD,,2
+1324,EGY,2029,Fuel export value,6540444236,constant 2023 USD,,2
+1325,EGY,2029,Fuel trade balance,-11932394466,constant 2023 USD,,2
+1326,EGY,2029,Gross fuel import savings vs BAU,5759666552,constant 2023 USD,,2
+1327,EGY,2029,Territorial fossil CO2 total,204.3713036,Mt CO2,,2
+1328,EGY,2029,Avoided fossil CO2 vs BAU,22.43162782,Mt CO2,,2
+1329,EGY,2029,Direct electricity carbon intensity,290.8290904,g CO2/kWh,,2
+1330,EGY,2029,Territorial fossil CO2 per final energy,78.4329704,kg CO2/GJ,,2
+1331,EGY,2030,Electricity generation,22.8012288,TWh,1,2
+1332,EGY,2030,Electricity generation,66.01257531,TWh,2,2
+1333,EGY,2030,Electricity generation,14.497216,TWh,3,2
+1334,EGY,2030,Electricity generation,8.9352,TWh,6,2
+1335,EGY,2030,Electricity generation,14.8323927,TWh,8,2
+1336,EGY,2030,Electricity generation,160.5065061,TWh,9,2
+1337,EGY,2030,Electricity generation,0,TWh,7,2
+1338,EGY,2030,Electricity generation,0,TWh,4,2
+1339,EGY,2030,Installed capacity,10.41152,GW,1,2
+1340,EGY,2030,Installed capacity,15.51866667,GW,2,2
+1341,EGY,2030,Installed capacity,2.853333333,GW,3,2
+1342,EGY,2030,Installed capacity,1.2,GW,6,2
+1343,EGY,2030,Installed capacity,0.086666667,GW,4,2
+1344,EGY,2030,Electricity demand,285.946524,TWh,,2
+1345,EGY,2030,Total electricity generation,287.5851189,TWh,,2
+1346,EGY,2030,Renewable electricity share,35.9236321,%,,2
+1347,EGY,2030,Renewable installed capacity,28.87018667,GW,,2
+1348,EGY,2030,Renewable installed capacity share,34.29434486,%,,2
+1349,EGY,2030,Fossil thermal capacity,52.48,GW,,2
+1350,EGY,2030,Unspecified capacity,1.633333333,GW,,2
+1351,EGY,2030,Total installed capacity,84.18352,GW,,2
+1352,EGY,2030,Total final energy consumption,2632856.88,TJ,,2
+1353,EGY,2030,Population,128265666.9,people,,2
+1354,EGY,2030,Real GDP,6.18E+11,constant 2015 USD,,2
+1355,EGY,2030,Final sector demand,975895.8813,TJ,,2
+1356,EGY,2030,Final sector demand,658437.0948,TJ,,2
+1357,EGY,2030,Final sector demand,606737.3807,TJ,,2
+1358,EGY,2030,Final sector demand,219720.5708,TJ,,2
+1359,EGY,2030,Final sector demand,59800.67687,TJ,,2
+1360,EGY,2030,Final sector demand,112264.7022,TJ,,2
+1361,EGY,2030,Fuel supply,64571.57087,TJ,7,2
+1362,EGY,2030,Fuel imports,64571.57087,TJ,7,2
+1363,EGY,2030,Fuel exports,0,TJ,7,2
+1364,EGY,2030,Territorial fossil CO2,5.847004173,Mt CO2,7,2
+1365,EGY,2030,Fuel supply,1598692.946,TJ,8,2
+1366,EGY,2030,Fuel imports,570760.4674,TJ,8,2
+1367,EGY,2030,Fuel exports,259433.6659,TJ,8,2
+1368,EGY,2030,Primary production,1340333.145,TJ,8,2
+1369,EGY,2030,Territorial fossil CO2,105.777257,Mt CO2,8,2
+1370,EGY,2030,Fuel supply,1612792.774,TJ,9,2
+1371,EGY,2030,Fuel imports,631978.2387,TJ,9,2
+1372,EGY,2030,Fuel exports,227616.0246,TJ,9,2
+1373,EGY,2030,Primary production,1208430.56,TJ,9,2
+1374,EGY,2030,Territorial fossil CO2,88.1526216,Mt CO2,9,2
+1375,EGY,2030,Biofuels and waste production proxy,153734.0919,TJ,,2
+1376,EGY,2030,Modeled direct combustion CO2 by sector,26.52720172,Mt CO2,,2
+1377,EGY,2030,Modeled direct combustion CO2 by sector,16.75081409,Mt CO2,,2
+1378,EGY,2030,Modeled direct combustion CO2 by sector,70.72746968,Mt CO2,,2
+1379,EGY,2030,Modeled direct combustion CO2 by sector,1.593369339,Mt CO2,,2
+1380,EGY,2030,Modeled direct combustion CO2 by sector,0.996429604,Mt CO2,,2
+1381,EGY,2030,Modeled direct combustion CO2 by sector,7.840974099,Mt CO2,,2
+1382,EGY,2030,Modeled direct combustion CO2 by sector,75.13171371,Mt CO2,,2
+1383,EGY,2030,Unallocated fossil CO2 reconciliation,0.208910574,Mt CO2,,2
+1384,EGY,2030,Total primary energy supply,3899185.965,TJ,,2
+1385,EGY,2030,Fossil fuel supply,3276057.291,TJ,,2
+1386,EGY,2030,Fossil share of energy supply,84.01900604,%,,2
+1387,EGY,2030,Renewable share of energy supply,13.48111552,%,,2
+1388,EGY,2030,Renewable final energy consumption,362394.201,TJ,,2
+1389,EGY,2030,Renewable final energy share,13.7642955,%,,2
+1390,EGY,2030,Fossil final energy consumption,1785494.685,TJ,,2
+1391,EGY,2030,Energy self-sufficiency,81.34755323,%,,2
+1392,EGY,2030,Net fuel import dependency,20.01085851,%,,2
+1393,EGY,2030,Fuel import cost,18066812729,constant 2023 USD,,2
+1394,EGY,2030,Fuel export value,6549766201,constant 2023 USD,,2
+1395,EGY,2030,Fuel trade balance,-11517046528,constant 2023 USD,,2
+1396,EGY,2030,Gross fuel import savings vs BAU,7811758388,constant 2023 USD,,2
+1397,EGY,2030,Territorial fossil CO2 total,199.7768828,Mt CO2,,2
+1398,EGY,2030,Avoided fossil CO2 vs BAU,30.49585159,Mt CO2,,2
+1399,EGY,2030,Direct electricity carbon intensity,261.2503525,g CO2/kWh,,2
+1400,EGY,2030,Territorial fossil CO2 per final energy,75.87836784,kg CO2/GJ,,2
+1401,EGY,2031,Electricity generation,25.93040592,TWh,1,2
+1402,EGY,2031,Electricity generation,76.63901754,TWh,2,2
+1403,EGY,2031,Electricity generation,14.5209264,TWh,3,2
+1404,EGY,2031,Electricity generation,17.8704,TWh,6,2
+1405,EGY,2031,Electricity generation,13.68875757,TWh,8,2
+1406,EGY,2031,Electricity generation,148.1308307,TWh,9,2
+1407,EGY,2031,Electricity generation,0,TWh,7,2
+1408,EGY,2031,Electricity generation,0,TWh,4,2
+1409,EGY,2031,Installed capacity,11.840368,GW,1,2
+1410,EGY,2031,Installed capacity,18.0168,GW,2,2
+1411,EGY,2031,Installed capacity,2.858,GW,3,2
+1412,EGY,2031,Installed capacity,2.4,GW,6,2
+1413,EGY,2031,Installed capacity,0.078,GW,4,2
+1414,EGY,2031,Electricity demand,295.0893509,TWh,,2
+1415,EGY,2031,Total electricity generation,296.7803382,TWh,,2
+1416,EGY,2031,Renewable electricity share,39.45354015,%,,2
+1417,EGY,2031,Renewable installed capacity,32.793168,GW,,2
+1418,EGY,2031,Renewable installed capacity share,36.72857288,%,,2
+1419,EGY,2031,Fossil thermal capacity,52.132,GW,,2
+1420,EGY,2031,Unspecified capacity,1.96,GW,,2
+1421,EGY,2031,Total installed capacity,89.285168,GW,,2
+1422,EGY,2031,Total final energy consumption,2660821.629,TJ,,2
+1423,EGY,2031,Population,130342821.5,people,,2
+1424,EGY,2031,Real GDP,6.44E+11,constant 2015 USD,,2
+1425,EGY,2031,Final sector demand,977357.392,TJ,,2
+1426,EGY,2031,Final sector demand,666674.6723,TJ,,2
+1427,EGY,2031,Final sector demand,616984.8955,TJ,,2
+1428,EGY,2031,Final sector demand,226081.8403,TJ,,2
+1429,EGY,2031,Final sector demand,61297.46443,TJ,,2
+1430,EGY,2031,Final sector demand,112424.7108,TJ,,2
+1431,EGY,2031,Fuel supply,64663.60345,TJ,7,2
+1432,EGY,2031,Fuel imports,64663.60345,TJ,7,2
+1433,EGY,2031,Fuel exports,0,TJ,7,2
+1434,EGY,2031,Territorial fossil CO2,5.855337792,Mt CO2,7,2
+1435,EGY,2031,Fuel supply,1587525.692,TJ,8,2
+1436,EGY,2031,Fuel imports,568610.8663,TJ,8,2
+1437,EGY,2031,Fuel exports,259803.4315,TJ,8,2
+1438,EGY,2031,Primary production,1331685.257,TJ,8,2
+1439,EGY,2031,Territorial fossil CO2,105.0383775,Mt CO2,8,2
+1440,EGY,2031,Fuel supply,1543916.019,TJ,9,2
+1441,EGY,2031,Fuel imports,605720.9702,TJ,9,2
+1442,EGY,2031,Fuel exports,227940.4412,TJ,9,2
+1443,EGY,2031,Primary production,1166135.49,TJ,9,2
+1444,EGY,2031,Territorial fossil CO2,84.38793057,Mt CO2,9,2
+1445,EGY,2031,Biofuels and waste production proxy,153953.2061,TJ,,2
+1446,EGY,2031,Modeled direct combustion CO2 by sector,26.56501042,Mt CO2,,2
+1447,EGY,2031,Modeled direct combustion CO2 by sector,16.7746887,Mt CO2,,2
+1448,EGY,2031,Modeled direct combustion CO2 by sector,70.82827614,Mt CO2,,2
+1449,EGY,2031,Modeled direct combustion CO2 by sector,1.595640337,Mt CO2,,2
+1450,EGY,2031,Modeled direct combustion CO2 by sector,0.997849795,Mt CO2,,2
+1451,EGY,2031,Modeled direct combustion CO2 by sector,7.852149684,Mt CO2,,2
+1452,EGY,2031,Modeled direct combustion CO2 by sector,69.33876659,Mt CO2,,2
+1453,EGY,2031,Unallocated fossil CO2 reconciliation,1.329264205,Mt CO2,,2
+1454,EGY,2031,Total primary energy supply,3966533.599,TJ,,2
+1455,EGY,2031,Fossil fuel supply,3196105.315,TJ,,2
+1456,EGY,2031,Fossil share of energy supply,80.57678664,%,,2
+1457,EGY,2031,Renewable share of energy supply,14.50834718,%,,2
+1458,EGY,2031,Renewable final energy consumption,400480.4561,TJ,,2
+1459,EGY,2031,Renewable final energy share,15.05100724,%,,2
+1460,EGY,2031,Fossil final energy consumption,1788039.515,TJ,,2
+1461,EGY,2031,Energy self-sufficiency,82.39559681,%,,2
+1462,EGY,2031,Net fuel import dependency,18.9397505,%,,2
+1463,EGY,2031,Fuel import cost,17663155578,constant 2023 USD,,2
+1464,EGY,2031,Fuel export value,6559101453,constant 2023 USD,,2
+1465,EGY,2031,Fuel trade balance,-11104054125,constant 2023 USD,,2
+1466,EGY,2031,Gross fuel import savings vs BAU,9865415456,constant 2023 USD,,2
+1467,EGY,2031,Territorial fossil CO2 total,195.2816459,Mt CO2,,2
+1468,EGY,2031,Avoided fossil CO2 vs BAU,38.56575444,Mt CO2,,2
+1469,EGY,2031,Direct electricity carbon intensity,233.6366588,g CO2/kWh,,2
+1470,EGY,2031,Territorial fossil CO2 per final energy,73.3914832,kg CO2/GJ,,2
+1471,EGY,2032,Electricity generation,29.05958304,TWh,1,2
+1472,EGY,2032,Electricity generation,87.26545977,TWh,2,2
+1473,EGY,2032,Electricity generation,14.5446368,TWh,3,2
+1474,EGY,2032,Electricity generation,26.8056,TWh,6,2
+1475,EGY,2032,Electricity generation,12.56999331,TWh,8,2
+1476,EGY,2032,Electricity generation,136.0242915,TWh,9,2
+1477,EGY,2032,Electricity generation,0,TWh,7,2
+1478,EGY,2032,Electricity generation,0,TWh,4,2
+1479,EGY,2032,Installed capacity,13.269216,GW,1,2
+1480,EGY,2032,Installed capacity,20.51493333,GW,2,2
+1481,EGY,2032,Installed capacity,2.862666667,GW,3,2
+1482,EGY,2032,Installed capacity,3.6,GW,6,2
+1483,EGY,2032,Installed capacity,0.069333333,GW,4,2
+1484,EGY,2032,Electricity demand,304.5245097,TWh,,2
+1485,EGY,2032,Total electricity generation,306.2695644,TWh,,2
+1486,EGY,2032,Renewable electricity share,42.73022683,%,,2
+1487,EGY,2032,Renewable installed capacity,36.71614933,GW,,2
+1488,EGY,2032,Renewable installed capacity share,38.89965875,%,,2
+1489,EGY,2032,Fossil thermal capacity,51.784,GW,,2
+1490,EGY,2032,Unspecified capacity,2.286666667,GW,,2
+1491,EGY,2032,Total installed capacity,94.386816,GW,,2
+1492,EGY,2032,Total final energy consumption,2689600.393,TJ,,2
+1493,EGY,2032,Population,132453613.8,people,,2
+1494,EGY,2032,Real GDP,6.71E+11,constant 2015 USD,,2
+1495,EGY,2032,Final sector demand,978823.2426,TJ,,2
+1496,EGY,2032,Final sector demand,675157.372,TJ,,2
+1497,EGY,2032,Final sector demand,627547.0188,TJ,,2
+1498,EGY,2032,Final sector demand,232645.5579,TJ,,2
+1499,EGY,2032,Final sector demand,62841.51825,TJ,,2
+1500,EGY,2032,Final sector demand,112584.9475,TJ,,2
+1501,EGY,2032,Fuel supply,64755.7672,TJ,7,2
+1502,EGY,2032,Fuel imports,64755.7672,TJ,7,2
+1503,EGY,2032,Fuel exports,0,TJ,7,2
+1504,EGY,2032,Territorial fossil CO2,5.863683288,Mt CO2,7,2
+1505,EGY,2032,Fuel supply,1576648.44,TJ,8,2
+1506,EGY,2032,Fuel imports,566695.9976,TJ,8,2
+1507,EGY,2032,Fuel exports,260173.7242,TJ,8,2
+1508,EGY,2032,Primary production,1323093.167,TJ,8,2
+1509,EGY,2032,Territorial fossil CO2,104.3186859,Mt CO2,8,2
+1510,EGY,2032,Fuel supply,1476560.472,TJ,9,2
+1511,EGY,2032,Fuel imports,579505.0445,TJ,9,2
+1512,EGY,2032,Fuel exports,228265.3202,TJ,9,2
+1513,EGY,2032,Primary production,1125320.748,TJ,9,2
+1514,EGY,2032,Territorial fossil CO2,80.70638628,Mt CO2,9,2
+1515,EGY,2032,Biofuels and waste production proxy,154172.6325,TJ,,2
+1516,EGY,2032,Modeled direct combustion CO2 by sector,26.602873,Mt CO2,,2
+1517,EGY,2032,Modeled direct combustion CO2 by sector,16.79859733,Mt CO2,,2
+1518,EGY,2032,Modeled direct combustion CO2 by sector,70.92922627,Mt CO2,,2
+1519,EGY,2032,Modeled direct combustion CO2 by sector,1.597914571,Mt CO2,,2
+1520,EGY,2032,Modeled direct combustion CO2 by sector,0.999272011,Mt CO2,,2
+1521,EGY,2032,Modeled direct combustion CO2 by sector,7.863341197,Mt CO2,,2
+1522,EGY,2032,Modeled direct combustion CO2 by sector,63.67179982,Mt CO2,,2
+1523,EGY,2032,Unallocated fossil CO2 reconciliation,2.425731255,Mt CO2,,2
+1524,EGY,2032,Total primary energy supply,4035692.886,TJ,,2
+1525,EGY,2032,Fossil fuel supply,3117964.68,TJ,,2
+1526,EGY,2032,Fossil share of energy supply,77.25971147,%,,2
+1527,EGY,2032,Renewable share of energy supply,15.49432766,%,,2
+1528,EGY,2032,Renewable final energy consumption,438566.8689,TJ,,2
+1529,EGY,2032,Renewable final energy share,16.30602338,%,,2
+1530,EGY,2032,Fossil final energy consumption,1790587.972,TJ,,2
+1531,EGY,2032,Energy self-sufficiency,83.4092736,%,,2
+1532,EGY,2032,Net fuel import dependency,17.90318999,%,,2
+1533,EGY,2032,Fuel import cost,17263436031,constant 2023 USD,,2
+1534,EGY,2032,Fuel export value,6568450010,constant 2023 USD,,2
+1535,EGY,2032,Fuel trade balance,-10694986022,constant 2023 USD,,2
+1536,EGY,2032,Gross fuel import savings vs BAU,11920648253,constant 2023 USD,,2
+1537,EGY,2032,Territorial fossil CO2 total,190.8887554,Mt CO2,,2
+1538,EGY,2032,Avoided fossil CO2 vs BAU,46.64137445,Mt CO2,,2
+1539,EGY,2032,Direct electricity carbon intensity,207.8946367,g CO2/kWh,,2
+1540,EGY,2032,Territorial fossil CO2 per final energy,70.97290584,kg CO2/GJ,,2
+1541,EGY,2033,Electricity generation,32.18876016,TWh,1,2
+1542,EGY,2033,Electricity generation,97.891902,TWh,2,2
+1543,EGY,2033,Electricity generation,14.5683472,TWh,3,2
+1544,EGY,2033,Electricity generation,35.7408,TWh,6,2
+1545,EGY,2033,Electricity generation,11.47689512,TWh,8,2
+1546,EGY,2033,Electricity generation,124.1954939,TWh,9,2
+1547,EGY,2033,Electricity generation,0,TWh,7,2
+1548,EGY,2033,Electricity generation,0,TWh,4,2
+1549,EGY,2033,Installed capacity,14.698064,GW,1,2
+1550,EGY,2033,Installed capacity,23.01306667,GW,2,2
+1551,EGY,2033,Installed capacity,2.867333333,GW,3,2
+1552,EGY,2033,Installed capacity,4.8,GW,6,2
+1553,EGY,2033,Installed capacity,0.060666667,GW,4,2
+1554,EGY,2033,Electricity demand,314.2613474,TWh,,2
+1555,EGY,2033,Total electricity generation,316.0621984,TWh,,2
+1556,EGY,2033,Renewable electricity share,45.76599483,%,,2
+1557,EGY,2033,Renewable installed capacity,40.63913067,GW,,2
+1558,EGY,2033,Renewable installed capacity share,40.84808332,%,,2
+1559,EGY,2033,Fossil thermal capacity,51.436,GW,,2
+1560,EGY,2033,Unspecified capacity,2.613333333,GW,,2
+1561,EGY,2033,Total installed capacity,99.488464,GW,,2
+1562,EGY,2033,Total final energy consumption,2719219.086,TJ,,2
+1563,EGY,2033,Population,134598588.6,people,,2
+1564,EGY,2033,Real GDP,6.99E+11,constant 2015 USD,,2
+1565,EGY,2033,Final sector demand,980293.5116,TJ,,2
+1566,EGY,2033,Final sector demand,683893.0054,TJ,,2
+1567,EGY,2033,Final sector demand,638433.7913,TJ,,2
+1568,EGY,2033,Final sector demand,239418.1954,TJ,,2
+1569,EGY,2033,Final sector demand,64434.34878,TJ,,2
+1570,EGY,2033,Final sector demand,112745.4126,TJ,,2
+1571,EGY,2033,Fuel supply,64848.06231,TJ,7,2
+1572,EGY,2033,Fuel imports,64848.06231,TJ,7,2
+1573,EGY,2033,Fuel exports,0,TJ,7,2
+1574,EGY,2033,Territorial fossil CO2,5.87204068,Mt CO2,7,2
+1575,EGY,2033,Fuel supply,1566070.374,TJ,8,2
+1576,EGY,2033,Fuel imports,565025.406,TJ,8,2
+1577,EGY,2033,Fuel exports,260544.5447,TJ,8,2
+1578,EGY,2033,Primary production,1314556.512,TJ,8,2
+1579,EGY,2033,Territorial fossil CO2,103.6187899,Mt CO2,8,2
+1580,EGY,2033,Fuel supply,1410774.728,TJ,9,2
+1581,EGY,2033,Fuel imports,553430.8687,TJ,9,2
+1582,EGY,2033,Fuel exports,228590.6622,TJ,9,2
+1583,EGY,2033,Primary production,1085934.522,TJ,9,2
+1584,EGY,2033,Territorial fossil CO2,77.11064485,Mt CO2,9,2
+1585,EGY,2033,Biofuels and waste production proxy,154392.3717,TJ,,2
+1586,EGY,2033,Modeled direct combustion CO2 by sector,26.64078954,Mt CO2,,2
+1587,EGY,2033,Modeled direct combustion CO2 by sector,16.82254003,Mt CO2,,2
+1588,EGY,2033,Modeled direct combustion CO2 by sector,71.03032029,Mt CO2,,2
+1589,EGY,2033,Modeled direct combustion CO2 by sector,1.600192047,Mt CO2,,2
+1590,EGY,2033,Modeled direct combustion CO2 by sector,1.000696253,Mt CO2,,2
+1591,EGY,2033,Modeled direct combustion CO2 by sector,7.874548661,Mt CO2,,2
+1592,EGY,2033,Modeled direct combustion CO2 by sector,58.13484147,Mt CO2,,2
+1593,EGY,2033,Unallocated fossil CO2 reconciliation,3.497547077,Mt CO2,,2
+1594,EGY,2033,Total primary energy supply,4106721.606,TJ,,2
+1595,EGY,2033,Fossil fuel supply,3041693.164,TJ,,2
+1596,EGY,2033,Fossil share of energy supply,74.06621281,%,,2
+1597,EGY,2033,Renewable share of energy supply,16.43960488,%,,2
+1598,EGY,2033,Renewable final energy consumption,476653.4397,TJ,,2
+1599,EGY,2033,Renewable final energy share,17.52905612,%,,2
+1600,EGY,2033,Fossil final energy consumption,1793140.062,TJ,,2
+1601,EGY,2033,Energy self-sufficiency,84.38652064,%,,2
+1602,EGY,2033,Net fuel import dependency,16.90324295,%,,2
+1603,EGY,2033,Fuel import cost,16869221570,constant 2023 USD,,2
+1604,EGY,2033,Fuel export value,6577811891,constant 2023 USD,,2
+1605,EGY,2033,Fuel trade balance,-10291409679,constant 2023 USD,,2
+1606,EGY,2033,Gross fuel import savings vs BAU,13977467347,constant 2023 USD,,2
+1607,EGY,2033,Territorial fossil CO2 total,186.6014754,Mt CO2,,2
+1608,EGY,2033,Avoided fossil CO2 vs BAU,54.72274997,Mt CO2,,2
+1609,EGY,2033,Direct electricity carbon intensity,183.9348134,g CO2/kWh,,2
+1610,EGY,2033,Territorial fossil CO2 per final energy,68.62318535,kg CO2/GJ,,2
+1611,EGY,2034,Electricity generation,35.31793728,TWh,1,2
+1612,EGY,2034,Electricity generation,108.5183442,TWh,2,2
+1613,EGY,2034,Electricity generation,14.5920576,TWh,3,2
+1614,EGY,2034,Electricity generation,35.7408,TWh,6,2
+1615,EGY,2034,Electricity generation,11.16613643,TWh,8,2
+1616,EGY,2034,Electricity generation,120.8326655,TWh,9,2
+1617,EGY,2034,Electricity generation,0,TWh,7,2
+1618,EGY,2034,Electricity generation,0,TWh,4,2
+1619,EGY,2034,Installed capacity,16.126912,GW,1,2
+1620,EGY,2034,Installed capacity,25.5112,GW,2,2
+1621,EGY,2034,Installed capacity,2.872,GW,3,2
+1622,EGY,2034,Installed capacity,4.8,GW,6,2
+1623,EGY,2034,Installed capacity,0.052,GW,4,2
+1624,EGY,2034,Electricity demand,324.3095098,TWh,,2
+1625,EGY,2034,Total electricity generation,326.167941,TWh,,2
+1626,EGY,2034,Renewable electricity share,48.57262753,%,,2
+1627,EGY,2034,Renewable installed capacity,44.562112,GW,,2
+1628,EGY,2034,Renewable installed capacity share,43.1009418,%,,2
+1629,EGY,2034,Fossil thermal capacity,51.088,GW,,2
+1630,EGY,2034,Unspecified capacity,2.94,GW,,2
+1631,EGY,2034,Total installed capacity,103.390112,GW,,2
+1632,EGY,2034,Total final energy consumption,2749704.45,TJ,,2
+1633,EGY,2034,Population,136778299.5,people,,2
+1634,EGY,2034,Real GDP,7.28E+11,constant 2015 USD,,2
+1635,EGY,2034,Final sector demand,981768.2796,TJ,,2
+1636,EGY,2034,Final sector demand,692889.6338,TJ,,2
+1637,EGY,2034,Final sector demand,649655.5747,TJ,,2
+1638,EGY,2034,Final sector demand,246406.4314,TJ,,2
+1639,EGY,2034,Final sector demand,66077.51476,TJ,,2
+1640,EGY,2034,Final sector demand,112906.1064,TJ,,2
+1641,EGY,2034,Fuel supply,64940.48896,TJ,7,2
+1642,EGY,2034,Fuel imports,64940.48896,TJ,7,2
+1643,EGY,2034,Fuel exports,0,TJ,7,2
+1644,EGY,2034,Territorial fossil CO2,5.880409983,Mt CO2,7,2
+1645,EGY,2034,Fuel supply,1564526.322,TJ,8,2
+1646,EGY,2034,Fuel imports,572334.279,TJ,8,2
+1647,EGY,2034,Fuel exports,260915.8936,TJ,8,2
+1648,EGY,2034,Primary production,1306074.937,TJ,8,2
+1649,EGY,2034,Territorial fossil CO2,103.5166279,Mt CO2,8,2
+1650,EGY,2034,Fuel supply,1392796.51,TJ,9,2
+1651,EGY,2034,Fuel imports,573786.1645,TJ,9,2
+1652,EGY,2034,Fuel exports,228916.4679,TJ,9,2
+1653,EGY,2034,Primary production,1047926.814,TJ,9,2
+1654,EGY,2034,Territorial fossil CO2,76.12798478,Mt CO2,9,2
+1655,EGY,2034,Biofuels and waste production proxy,154612.4241,TJ,,2
+1656,EGY,2034,Modeled direct combustion CO2 by sector,26.67876013,Mt CO2,,2
+1657,EGY,2034,Modeled direct combustion CO2 by sector,16.84651687,Mt CO2,,2
+1658,EGY,2034,Modeled direct combustion CO2 by sector,71.13155839,Mt CO2,,2
+1659,EGY,2034,Modeled direct combustion CO2 by sector,1.602472769,Mt CO2,,2
+1660,EGY,2034,Modeled direct combustion CO2 by sector,1.002122526,Mt CO2,,2
+1661,EGY,2034,Modeled direct combustion CO2 by sector,7.885772099,Mt CO2,,2
+1662,EGY,2034,Modeled direct combustion CO2 by sector,56.56073044,Mt CO2,,2
+1663,EGY,2034,Unallocated fossil CO2 reconciliation,3.817089465,Mt CO2,,2
+1664,EGY,2034,Total primary energy supply,4137117.403,TJ,,2
+1665,EGY,2034,Fossil fuel supply,3022263.321,TJ,,2
+1666,EGY,2034,Fossil share of energy supply,73.05239439,%,,2
+1667,EGY,2034,Renewable share of energy supply,17.52317796,%,,2
+1668,EGY,2034,Renewable final energy consumption,514740.1687,TJ,,2
+1669,EGY,2034,Renewable final energy share,18.71983619,%,,2
+1670,EGY,2034,Fossil final energy consumption,1795695.789,TJ,,2
+1671,EGY,2034,Energy self-sufficiency,83.84716927,%,,2
+1672,EGY,2034,Net fuel import dependency,17.4331183,%,,2
+1673,EGY,2034,Fuel import cost,17264920415,constant 2023 USD,,2
+1674,EGY,2034,Fuel export value,6587187116,constant 2023 USD,,2
+1675,EGY,2034,Fuel trade balance,-10677733299,constant 2023 USD,,2
+1676,EGY,2034,Gross fuel import savings vs BAU,15253043082,constant 2023 USD,,2
+1677,EGY,2034,Territorial fossil CO2 total,185.5250227,Mt CO2,,2
+1678,EGY,2034,Avoided fossil CO2 vs BAU,59.70807068,Mt CO2,,2
+1679,EGY,2034,Direct electricity carbon intensity,173.4098399,g CO2/kWh,,2
+1680,EGY,2034,Territorial fossil CO2 per final energy,67.47089589,kg CO2/GJ,,2
+1681,EGY,2035,Electricity generation,38.4471144,TWh,1,2
+1682,EGY,2035,Electricity generation,119.1447865,TWh,2,2
+1683,EGY,2035,Electricity generation,14.615768,TWh,3,2
+1684,EGY,2035,Electricity generation,35.7408,TWh,6,2
+1685,EGY,2035,Electricity generation,10.88271134,TWh,8,2
+1686,EGY,2035,Electricity generation,117.7656235,TWh,9,2
+1687,EGY,2035,Electricity generation,0,TWh,7,2
+1688,EGY,2035,Electricity generation,0,TWh,4,2
+1689,EGY,2035,Installed capacity,17.55576,GW,1,2
+1690,EGY,2035,Installed capacity,28.00933333,GW,2,2
+1691,EGY,2035,Installed capacity,2.876666667,GW,3,2
+1692,EGY,2035,Installed capacity,4.8,GW,6,2
+1693,EGY,2035,Installed capacity,0.043333333,GW,4,2
+1694,EGY,2035,Electricity demand,334.6789513,TWh,,2
+1695,EGY,2035,Total electricity generation,336.5968037,TWh,,2
+1696,EGY,2035,Renewable electricity share,51.16140943,%,,2
+1697,EGY,2035,Renewable installed capacity,48.48509333,GW,,2
+1698,EGY,2035,Renewable installed capacity share,45.18995059,%,,2
+1699,EGY,2035,Fossil thermal capacity,50.74,GW,,2
+1700,EGY,2035,Unspecified capacity,3.266666667,GW,,2
+1701,EGY,2035,Total installed capacity,107.29176,GW,,2
+1702,EGY,2035,Total final energy consumption,2781084.081,TJ,,2
+1703,EGY,2035,Population,138993309,people,,2
+1704,EGY,2035,Real GDP,7.58E+11,constant 2015 USD,,2
+1705,EGY,2035,Final sector demand,983247.63,TJ,,2
+1706,EGY,2035,Final sector demand,702155.5759,TJ,,2
+1707,EGY,2035,Final sector demand,661223.0619,TJ,,2
+1708,EGY,2035,Final sector demand,253617.1581,TJ,,2
+1709,EGY,2035,Final sector demand,67772.62474,TJ,,2
+1710,EGY,2035,Final sector demand,113067.0292,TJ,,2
+1711,EGY,2035,Fuel supply,65033.04735,TJ,7,2
+1712,EGY,2035,Fuel imports,65033.04735,TJ,7,2
+1713,EGY,2035,Fuel exports,0,TJ,7,2
+1714,EGY,2035,Territorial fossil CO2,5.888791214,Mt CO2,7,2
+1715,EGY,2035,Fuel supply,1563300.714,TJ,8,2
+1716,EGY,2035,Fuel imports,579907.4014,TJ,8,2
+1717,EGY,2035,Fuel exports,261287.7719,TJ,8,2
+1718,EGY,2035,Primary production,1297648.085,TJ,8,2
+1719,EGY,2035,Territorial fossil CO2,103.4355358,Mt CO2,8,2
+1720,EGY,2035,Fuel supply,1376489.996,TJ,9,2
+1721,EGY,2035,Fuel imports,594483.3589,TJ,9,2
+1722,EGY,2035,Fuel exports,229242.738,TJ,9,2
+1723,EGY,2035,Primary production,1011249.375,TJ,9,2
+1724,EGY,2035,Territorial fossil CO2,75.23669731,Mt CO2,9,2
+1725,EGY,2035,Biofuels and waste production proxy,154832.7901,TJ,,2
+1726,EGY,2035,Modeled direct combustion CO2 by sector,26.71678484,Mt CO2,,2
+1727,EGY,2035,Modeled direct combustion CO2 by sector,16.87052787,Mt CO2,,2
+1728,EGY,2035,Modeled direct combustion CO2 by sector,71.23294079,Mt CO2,,2
+1729,EGY,2035,Modeled direct combustion CO2 by sector,1.604756742,Mt CO2,,2
+1730,EGY,2035,Modeled direct combustion CO2 by sector,1.003550831,Mt CO2,,2
+1731,EGY,2035,Modeled direct combustion CO2 by sector,7.897011533,Mt CO2,,2
+1732,EGY,2035,Modeled direct combustion CO2 by sector,55.12507451,Mt CO2,,2
+1733,EGY,2035,Unallocated fossil CO2 reconciliation,4.110377202,Mt CO2,,2
+1734,EGY,2035,Total primary energy supply,4169503.792,TJ,,2
+1735,EGY,2035,Fossil fuel supply,3004823.758,TJ,,2
+1736,EGY,2035,Fossil share of energy supply,72.06669924,%,,2
+1737,EGY,2035,Renewable share of energy supply,18.58207683,%,,2
+1738,EGY,2035,Renewable final energy consumption,552827.0562,TJ,,2
+1739,EGY,2035,Renewable final energy share,19.87811372,%,,2
+1740,EGY,2035,Fossil final energy consumption,1798255.158,TJ,,2
+1741,EGY,2035,Energy self-sufficiency,83.30913383,%,,2
+1742,EGY,2035,Net fuel import dependency,17.96120918,%,,2
+1743,EGY,2035,Fuel import cost,17669262399,constant 2023 USD,,2
+1744,EGY,2035,Fuel export value,6596575703,constant 2023 USD,,2
+1745,EGY,2035,Fuel trade balance,-11072686696,constant 2023 USD,,2
+1746,EGY,2035,Gross fuel import savings vs BAU,16530226453,constant 2023 USD,,2
+1747,EGY,2035,Territorial fossil CO2 total,184.5610243,Mt CO2,,2
+1748,EGY,2035,Avoided fossil CO2 vs BAU,64.69922432,Mt CO2,,2
+1749,EGY,2035,Direct electricity carbon intensity,163.77183,g CO2/kWh,,2
+1750,EGY,2035,Territorial fossil CO2 per final energy,66.36297895,kg CO2/GJ,,2
+1751,EGY,2036,Electricity generation,41.57629152,TWh,1,2
+1752,EGY,2036,Electricity generation,129.7712287,TWh,2,2
+1753,EGY,2036,Electricity generation,14.6394784,TWh,3,2
+1754,EGY,2036,Electricity generation,35.7408,TWh,6,2
+1755,EGY,2036,Electricity generation,10.62749381,TWh,8,2
+1756,EGY,2036,Electricity generation,115.0038254,TWh,9,2
+1757,EGY,2036,Electricity generation,0,TWh,7,2
+1758,EGY,2036,Electricity generation,0,TWh,4,2
+1759,EGY,2036,Installed capacity,18.984608,GW,1,2
+1760,EGY,2036,Installed capacity,30.50746667,GW,2,2
+1761,EGY,2036,Installed capacity,2.881333333,GW,3,2
+1762,EGY,2036,Installed capacity,4.8,GW,6,2
+1763,EGY,2036,Installed capacity,0.034666667,GW,4,2
+1764,EGY,2036,Electricity demand,345.3799442,TWh,,2
+1765,EGY,2036,Total electricity generation,347.3591179,TWh,,2
+1766,EGY,2036,Renewable electricity share,53.54314571,%,,2
+1767,EGY,2036,Renewable installed capacity,52.40807467,GW,,2
+1768,EGY,2036,Renewable installed capacity share,47.13235758,%,,2
+1769,EGY,2036,Fossil thermal capacity,50.392,GW,,2
+1770,EGY,2036,Unspecified capacity,3.593333333,GW,,2
+1771,EGY,2036,Total installed capacity,111.193408,GW,,2
+1772,EGY,2036,Total final energy consumption,2813386.456,TJ,,2
+1773,EGY,2036,Population,141244188.6,people,,2
+1774,EGY,2036,Real GDP,7.90E+11,constant 2015 USD,,2
+1775,EGY,2036,Final sector demand,984731.6485,TJ,,2
+1776,EGY,2036,Final sector demand,711699.4168,TJ,,2
+1777,EGY,2036,Final sector demand,673147.2879,TJ,,2
+1778,EGY,2036,Final sector demand,261057.488,TJ,,2
+1779,EGY,2036,Final sector demand,69521.33876,TJ,,2
+1780,EGY,2036,Final sector demand,113228.1814,TJ,,2
+1781,EGY,2036,Fuel supply,65125.73766,TJ,7,2
+1782,EGY,2036,Fuel imports,65125.73766,TJ,7,2
+1783,EGY,2036,Fuel exports,0,TJ,7,2
+1784,EGY,2036,Territorial fossil CO2,5.897184391,Mt CO2,7,2
+1785,EGY,2036,Fuel supply,1562403.643,TJ,8,2
+1786,EGY,2036,Fuel imports,587755.2199,TJ,8,2
+1787,EGY,2036,Fuel exports,261660.1801,TJ,8,2
+1788,EGY,2036,Primary production,1289275.603,TJ,8,2
+1789,EGY,2036,Territorial fossil CO2,103.3761812,Mt CO2,8,2
+1790,EGY,2036,Fuel supply,1361908.593,TJ,9,2
+1791,EGY,2036,Fuel imports,615622.4187,TJ,9,2
+1792,EGY,2036,Fuel exports,229569.4732,TJ,9,2
+1793,EGY,2036,Primary production,975855.6471,TJ,9,2
+1794,EGY,2036,Territorial fossil CO2,74.43970159,Mt CO2,9,2
+1795,EGY,2036,Biofuels and waste production proxy,155053.4702,TJ,,2
+1796,EGY,2036,Modeled direct combustion CO2 by sector,26.75486374,Mt CO2,,2
+1797,EGY,2036,Modeled direct combustion CO2 by sector,16.8945731,Mt CO2,,2
+1798,EGY,2036,Modeled direct combustion CO2 by sector,71.33446769,Mt CO2,,2
+1799,EGY,2036,Modeled direct combustion CO2 by sector,1.60704397,Mt CO2,,2
+1800,EGY,2036,Modeled direct combustion CO2 by sector,1.004981172,Mt CO2,,2
+1801,EGY,2036,Modeled direct combustion CO2 by sector,7.908266987,Mt CO2,,2
+1802,EGY,2036,Modeled direct combustion CO2 by sector,53.83230061,Mt CO2,,2
+1803,EGY,2036,Unallocated fossil CO2 reconciliation,4.376569924,Mt CO2,,2
+1804,EGY,2036,Total primary energy supply,4203944.275,TJ,,2
+1805,EGY,2036,Fossil fuel supply,2989437.973,TJ,,2
+1806,EGY,2036,Fossil share of energy supply,71.11031398,%,,2
+1807,EGY,2036,Renewable share of energy supply,19.61507126,%,,2
+1808,EGY,2036,Renewable final energy consumption,590914.1024,TJ,,2
+1809,EGY,2036,Renewable final energy share,21.00365917,%,,2
+1810,EGY,2036,Fossil final energy consumption,1800818.175,TJ,,2
+1811,EGY,2036,Energy self-sufficiency,82.77078202,%,,2
+1812,EGY,2036,Net fuel import dependency,18.48915381,%,,2
+1813,EGY,2036,Fuel import cost,18083821588,constant 2023 USD,,2
+1814,EGY,2036,Fuel export value,6605977671,constant 2023 USD,,2
+1815,EGY,2036,Fuel trade balance,-11477843917,constant 2023 USD,,2
+1816,EGY,2036,Gross fuel import savings vs BAU,17809028236,constant 2023 USD,,2
+1817,EGY,2036,Territorial fossil CO2 total,183.7130672,Mt CO2,,2
+1818,EGY,2036,Avoided fossil CO2 vs BAU,69.69624999,Mt CO2,,2
+1819,EGY,2036,Direct electricity carbon intensity,154.975925,g CO2/kWh,,2
+1820,EGY,2036,Territorial fossil CO2 per final energy,65.29962024,kg CO2/GJ,,2
+1821,EGY,2037,Electricity generation,44.70546864,TWh,1,2
+1822,EGY,2037,Electricity generation,140.3976709,TWh,2,2
+1823,EGY,2037,Electricity generation,14.6631888,TWh,3,2
+1824,EGY,2037,Electricity generation,35.7408,TWh,6,2
+1825,EGY,2037,Electricity generation,10.40138575,TWh,8,2
+1826,EGY,2037,Electricity generation,112.5570311,TWh,9,2
+1827,EGY,2037,Electricity generation,0,TWh,7,2
+1828,EGY,2037,Electricity generation,0,TWh,4,2
+1829,EGY,2037,Installed capacity,20.413456,GW,1,2
+1830,EGY,2037,Installed capacity,33.0056,GW,2,2
+1831,EGY,2037,Installed capacity,2.886,GW,3,2
+1832,EGY,2037,Installed capacity,4.8,GW,6,2
+1833,EGY,2037,Installed capacity,0.026,GW,4,2
+1834,EGY,2037,Electricity demand,356.4230896,TWh,,2
+1835,EGY,2037,Total electricity generation,358.4655452,TWh,,2
+1836,EGY,2037,Renewable electricity share,55.72818114,%,,2
+1837,EGY,2037,Renewable installed capacity,56.331056,GW,,2
+1838,EGY,2037,Renewable installed capacity share,48.94307189,%,,2
+1839,EGY,2037,Fossil thermal capacity,50.044,GW,,2
+1840,EGY,2037,Unspecified capacity,3.92,GW,,2
+1841,EGY,2037,Total installed capacity,115.095056,GW,,2
+1842,EGY,2037,Total final energy consumption,2846640.966,TJ,,2
+1843,EGY,2037,Population,143531519.4,people,,2
+1844,EGY,2037,Real GDP,8.23E+11,constant 2015 USD,,2
+1845,EGY,2037,Final sector demand,986220.4238,TJ,,2
+1846,EGY,2037,Final sector demand,721530.0157,TJ,,2
+1847,EGY,2037,Final sector demand,685439.6402,TJ,,2
+1848,EGY,2037,Final sector demand,268734.7611,TJ,,2
+1849,EGY,2037,Final sector demand,71325.36987,TJ,,2
+1850,EGY,2037,Final sector demand,113389.5633,TJ,,2
+1851,EGY,2037,Fuel supply,65218.56008,TJ,7,2
+1852,EGY,2037,Fuel imports,65218.56008,TJ,7,2
+1853,EGY,2037,Fuel exports,0,TJ,7,2
+1854,EGY,2037,Territorial fossil CO2,5.905589531,Mt CO2,7,2
+1855,EGY,2037,Fuel supply,1561845.524,TJ,8,2
+1856,EGY,2037,Fuel imports,595888.5016,TJ,8,2
+1857,EGY,2037,Fuel exports,262033.1192,TJ,8,2
+1858,EGY,2037,Primary production,1280957.141,TJ,8,2
+1859,EGY,2037,Territorial fossil CO2,103.3392533,Mt CO2,8,2
+1860,EGY,2037,Fuel supply,1349107.414,TJ,9,2
+1861,EGY,2037,Fuel imports,637303.3889,TJ,9,2
+1862,EGY,2037,Fuel exports,229896.674,TJ,9,2
+1863,EGY,2037,Primary production,941700.6994,TJ,9,2
+1864,EGY,2037,Territorial fossil CO2,73.74001008,Mt CO2,9,2
+1865,EGY,2037,Biofuels and waste production proxy,155274.4648,TJ,,2
+1866,EGY,2037,Modeled direct combustion CO2 by sector,26.79299692,Mt CO2,,2
+1867,EGY,2037,Modeled direct combustion CO2 by sector,16.9186526,Mt CO2,,2
+1868,EGY,2037,Modeled direct combustion CO2 by sector,71.43613929,Mt CO2,,2
+1869,EGY,2037,Modeled direct combustion CO2 by sector,1.609334458,Mt CO2,,2
+1870,EGY,2037,Modeled direct combustion CO2 by sector,1.006413552,Mt CO2,,2
+1871,EGY,2037,Modeled direct combustion CO2 by sector,7.919538483,Mt CO2,,2
+1872,EGY,2037,Modeled direct combustion CO2 by sector,52.68697726,Mt CO2,,2
+1873,EGY,2037,Unallocated fossil CO2 reconciliation,4.614800394,Mt CO2,,2
+1874,EGY,2037,Total primary energy supply,4240504.381,TJ,,2
+1875,EGY,2037,Fossil fuel supply,2976171.498,TJ,,2
+1876,EGY,2037,Fossil share of energy supply,70.18437503,%,,2
+1877,EGY,2037,Renewable share of energy supply,20.62097261,%,,2
+1878,EGY,2037,Renewable final energy consumption,629001.3075,TJ,,2
+1879,EGY,2037,Renewable final energy share,22.09626416,%,,2
+1880,EGY,2037,Fossil final energy consumption,1803384.846,TJ,,2
+1881,EGY,2037,Energy self-sufficiency,82.23056529,%,,2
+1882,EGY,2037,Net fuel import dependency,19.01850782,%,,2
+1883,EGY,2037,Fuel import cost,18510177724,constant 2023 USD,,2
+1884,EGY,2037,Fuel export value,6615393040,constant 2023 USD,,2
+1885,EGY,2037,Fuel trade balance,-11894784684,constant 2023 USD,,2
+1886,EGY,2037,Gross fuel import savings vs BAU,19089459275,constant 2023 USD,,2
+1887,EGY,2037,Territorial fossil CO2 total,182.9848529,Mt CO2,,2
+1888,EGY,2037,Avoided fossil CO2 vs BAU,74.69918703,Mt CO2,,2
+1889,EGY,2037,Direct electricity carbon intensity,146.979195,g CO2/kWh,,2
+1890,EGY,2037,Territorial fossil CO2 per final energy,64.28097366,kg CO2/GJ,,2
+1891,EGY,2038,Electricity generation,47.83464576,TWh,1,2
+1892,EGY,2038,Electricity generation,151.0241131,TWh,2,2
+1893,EGY,2038,Electricity generation,14.6868992,TWh,3,2
+1894,EGY,2038,Electricity generation,35.7408,TWh,6,2
+1895,EGY,2038,Electricity generation,10.20531791,TWh,8,2
+1896,EGY,2038,Electricity generation,110.4353124,TWh,9,2
+1897,EGY,2038,Electricity generation,0,TWh,7,2
+1898,EGY,2038,Electricity generation,0,TWh,4,2
+1899,EGY,2038,Installed capacity,21.842304,GW,1,2
+1900,EGY,2038,Installed capacity,35.50373333,GW,2,2
+1901,EGY,2038,Installed capacity,2.890666667,GW,3,2
+1902,EGY,2038,Installed capacity,4.8,GW,6,2
+1903,EGY,2038,Installed capacity,0.017333333,GW,4,2
+1904,EGY,2038,Electricity demand,367.8193276,TWh,,2
+1905,EGY,2038,Total electricity generation,369.9270885,TWh,,2
+1906,EGY,2038,Renewable electricity share,57.7264182,%,,2
+1907,EGY,2038,Renewable installed capacity,60.25403733,GW,,2
+1908,EGY,2038,Renewable installed capacity share,50.63504728,%,,2
+1909,EGY,2038,Fossil thermal capacity,49.696,GW,,2
+1910,EGY,2038,Unspecified capacity,4.246666667,GW,,2
+1911,EGY,2038,Total installed capacity,118.996704,GW,,2
+1912,EGY,2038,Total final energy consumption,2880877.938,TJ,,2
+1913,EGY,2038,Population,145855891.6,people,,2
+1914,EGY,2038,Real GDP,8.58E+11,constant 2015 USD,,2
+1915,EGY,2038,Final sector demand,987714.0469,TJ,,2
+1916,EGY,2038,Final sector demand,731656.5152,TJ,,2
+1917,EGY,2038,Final sector demand,698111.8705,TJ,,2
+1918,EGY,2038,Final sector demand,276656.552,TJ,,2
+1919,EGY,2038,Final sector demand,73186.48594,TJ,,2
+1920,EGY,2038,Final sector demand,113551.1752,TJ,,2
+1921,EGY,2038,Fuel supply,65311.5148,TJ,7,2
+1922,EGY,2038,Fuel imports,65311.5148,TJ,7,2
+1923,EGY,2038,Fuel exports,0,TJ,7,2
+1924,EGY,2038,Territorial fossil CO2,5.914006651,Mt CO2,7,2
+1925,EGY,2038,Fuel supply,1561637.105,TJ,8,2
+1926,EGY,2038,Fuel imports,604318.3442,TJ,8,2
+1927,EGY,2038,Fuel exports,262406.5898,TJ,8,2
+1928,EGY,2038,Primary production,1272692.35,TJ,8,2
+1929,EGY,2038,Territorial fossil CO2,103.3254633,Mt CO2,8,2
+1930,EGY,2038,Fuel supply,1338143.338,TJ,9,2
+1931,EGY,2038,Fuel imports,659626.5042,TJ,9,2
+1932,EGY,2038,Fuel exports,230224.3411,TJ,9,2
+1933,EGY,2038,Primary production,908741.1749,TJ,9,2
+1934,EGY,2038,Territorial fossil CO2,73.14073155,Mt CO2,9,2
+1935,EGY,2038,Biofuels and waste production proxy,155495.7745,TJ,,2
+1936,EGY,2038,Modeled direct combustion CO2 by sector,26.83118444,Mt CO2,,2
+1937,EGY,2038,Modeled direct combustion CO2 by sector,16.94276642,Mt CO2,,2
+1938,EGY,2038,Modeled direct combustion CO2 by sector,71.5379558,Mt CO2,,2
+1939,EGY,2038,Modeled direct combustion CO2 by sector,1.61162821,Mt CO2,,2
+1940,EGY,2038,Modeled direct combustion CO2 by sector,1.007847973,Mt CO2,,2
+1941,EGY,2038,Modeled direct combustion CO2 by sector,7.930826044,Mt CO2,,2
+1942,EGY,2038,Modeled direct combustion CO2 by sector,51.69381901,Mt CO2,,2
+1943,EGY,2038,Unallocated fossil CO2 reconciliation,4.824173645,Mt CO2,,2
+1944,EGY,2038,Total primary energy supply,4279251.738,TJ,,2
+1945,EGY,2038,Fossil fuel supply,2965091.958,TJ,,2
+1946,EGY,2038,Fossil share of energy supply,69.28996328,%,,2
+1947,EGY,2038,Renewable share of energy supply,21.59863921,%,,2
+1948,EGY,2038,Renewable final energy consumption,667088.6718,TJ,,2
+1949,EGY,2038,Renewable final energy share,23.15574231,%,,2
+1950,EGY,2038,Fossil final energy consumption,1805955.174,TJ,,2
+1951,EGY,2038,Energy self-sufficiency,81.68702193,%,,2
+1952,EGY,2038,Net fuel import dependency,19.5507412,%,,2
+1953,EGY,2038,Fuel import cost,18949917965,constant 2023 USD,,2
+1954,EGY,2038,Fuel export value,6624821828,constant 2023 USD,,2
+1955,EGY,2038,Fuel trade balance,-12325096137,constant 2023 USD,,2
+1956,EGY,2038,Gross fuel import savings vs BAU,20371530484,constant 2023 USD,,2
+1957,EGY,2038,Territorial fossil CO2 total,182.3802015,Mt CO2,,2
+1958,EGY,2038,Avoided fossil CO2 vs BAU,79.70807505,Mt CO2,,2
+1959,EGY,2038,Direct electricity carbon intensity,139.7405614,g CO2/kWh,,2
+1960,EGY,2038,Territorial fossil CO2 per final energy,63.30716033,kg CO2/GJ,,2
+1961,EGY,2039,Electricity generation,50.96382288,TWh,1,2
+1962,EGY,2039,Electricity generation,161.6505554,TWh,2,2
+1963,EGY,2039,Electricity generation,14.7106096,TWh,3,2
+1964,EGY,2039,Electricity generation,35.7408,TWh,6,2
+1965,EGY,2039,Electricity generation,10.04025078,TWh,8,2
+1966,EGY,2039,Electricity generation,108.6490633,TWh,9,2
+1967,EGY,2039,Electricity generation,0,TWh,7,2
+1968,EGY,2039,Electricity generation,0,TWh,4,2
+1969,EGY,2039,Installed capacity,23.271152,GW,1,2
+1970,EGY,2039,Installed capacity,38.00186667,GW,2,2
+1971,EGY,2039,Installed capacity,2.895333333,GW,3,2
+1972,EGY,2039,Installed capacity,4.8,GW,6,2
+1973,EGY,2039,Installed capacity,0.008666667,GW,4,2
+1974,EGY,2039,Electricity demand,379.5799478,TWh,,2
+1975,EGY,2039,Total electricity generation,381.755102,TWh,,2
+1976,EGY,2039,Renewable electricity share,59.54733458,%,,2
+1977,EGY,2039,Renewable installed capacity,64.17701867,GW,,2
+1978,EGY,2039,Renewable installed capacity share,52.21959255,%,,2
+1979,EGY,2039,Fossil thermal capacity,49.348,GW,,2
+1980,EGY,2039,Unspecified capacity,4.573333333,GW,,2
+1981,EGY,2039,Total installed capacity,122.898352,GW,,2
+1982,EGY,2039,Total final energy consumption,2916128.671,TJ,,2
+1983,EGY,2039,Population,148217905,people,,2
+1984,EGY,2039,Real GDP,8.93E+11,constant 2015 USD,,2
+1985,EGY,2039,Final sector demand,989212.612,TJ,,2
+1986,EGY,2039,Final sector demand,742088.3502,TJ,,2
+1987,EGY,2039,Final sector demand,711176.1063,TJ,,2
+1988,EGY,2039,Final sector demand,284830.6775,TJ,,2
+1989,EGY,2039,Final sector demand,75106.51135,TJ,,2
+1990,EGY,2039,Final sector demand,113713.0174,TJ,,2
+1991,EGY,2039,Fuel supply,65404.60201,TJ,7,2
+1992,EGY,2039,Fuel imports,65404.60201,TJ,7,2
+1993,EGY,2039,Fuel exports,0,TJ,7,2
+1994,EGY,2039,Territorial fossil CO2,5.922435767,Mt CO2,7,2
+1995,EGY,2039,Fuel supply,1561789.478,TJ,8,2
+1996,EGY,2039,Fuel imports,613056.1867,TJ,8,2
+1997,EGY,2039,Fuel exports,262780.5927,TJ,8,2
+1998,EGY,2039,Primary production,1264480.884,TJ,8,2
+1999,EGY,2039,Territorial fossil CO2,103.3355451,Mt CO2,8,2
+2000,EGY,2039,Fuel supply,1329075.059,TJ,9,2
+2001,EGY,2039,Fuel imports,682692.3001,TJ,9,2
+2002,EGY,2039,Fuel exports,230552.4753,TJ,9,2
+2003,EGY,2039,Primary production,876935.2338,TJ,9,2
+2004,EGY,2039,Territorial fossil CO2,72.6450742,Mt CO2,9,2
+2005,EGY,2039,Biofuels and waste production proxy,155717.3995,TJ,,2
+2006,EGY,2039,Modeled direct combustion CO2 by sector,26.8694264,Mt CO2,,2
+2007,EGY,2039,Modeled direct combustion CO2 by sector,16.96691461,Mt CO2,,2
+2008,EGY,2039,Modeled direct combustion CO2 by sector,71.63991743,Mt CO2,,2
+2009,EGY,2039,Modeled direct combustion CO2 by sector,1.613925232,Mt CO2,,2
+2010,EGY,2039,Modeled direct combustion CO2 by sector,1.009284439,Mt CO2,,2
+2011,EGY,2039,Modeled direct combustion CO2 by sector,7.942129693,Mt CO2,,2
+2012,EGY,2039,Modeled direct combustion CO2 by sector,50.85769118,Mt CO2,,2
+2013,EGY,2039,Unallocated fossil CO2 reconciliation,5.003766092,Mt CO2,,2
+2014,EGY,2039,Total primary energy supply,4320256.131,TJ,,2
+2015,EGY,2039,Fossil fuel supply,2956269.139,TJ,,2
+2016,EGY,2039,Fossil share of energy supply,68.42809892,%,,2
+2017,EGY,2039,Renewable share of energy supply,22.54698162,%,,2
+2018,EGY,2039,Renewable final energy consumption,705176.1954,TJ,,2
+2019,EGY,2039,Renewable final energy share,24.18193005,%,,2
+2020,EGY,2039,Fossil final energy consumption,1808529.167,TJ,,2
+2021,EGY,2039,Energy self-sufficiency,81.13877983,%,,2
+2022,EGY,2039,Net fuel import dependency,20.08723544,%,,2
+2023,EGY,2039,Fuel import cost,19404638627,constant 2023 USD,,2
+2024,EGY,2039,Fuel export value,6634264055,constant 2023 USD,,2
+2025,EGY,2039,Fuel trade balance,-12770374572,constant 2023 USD,,2
+2026,EGY,2039,Gross fuel import savings vs BAU,21655252851,constant 2023 USD,,2
+2027,EGY,2039,Territorial fossil CO2 total,181.9030551,Mt CO2,,2
+2028,EGY,2039,Avoided fossil CO2 vs BAU,84.7229539,Mt CO2,,2
+2029,EGY,2039,Direct electricity carbon intensity,133.2207243,g CO2/kWh,,2
+2030,EGY,2039,Territorial fossil CO2 per final energy,62.37826776,kg CO2/GJ,,2
+2031,EGY,2040,Electricity generation,54.093,TWh,1,2
+2032,EGY,2040,Electricity generation,172.2769976,TWh,2,2
+2033,EGY,2040,Electricity generation,14.73432,TWh,3,2
+2034,EGY,2040,Electricity generation,35.7408,TWh,6,2
+2035,EGY,2040,Electricity generation,9.907175581,TWh,8,2
+2036,EGY,2040,Electricity generation,107.2090101,TWh,9,2
+2037,EGY,2040,Electricity generation,0,TWh,7,2
+2038,EGY,2040,Electricity generation,0,TWh,4,2
+2039,EGY,2040,Installed capacity,24.7,GW,1,2
+2040,EGY,2040,Installed capacity,40.5,GW,2,2
+2041,EGY,2040,Installed capacity,2.9,GW,3,2
+2042,EGY,2040,Installed capacity,4.8,GW,6,2
+2043,EGY,2040,Installed capacity,0,GW,4,2
+2044,EGY,2040,Electricity demand,391.7166009,TWh,,2
+2045,EGY,2040,Total electricity generation,393.9613033,TWh,,2
+2046,EGY,2040,Renewable electricity share,61.2,%,,2
+2047,EGY,2040,Renewable installed capacity,68.1,GW,,2
+2048,EGY,2040,Renewable installed capacity share,53.70662461,%,,2
+2049,EGY,2040,Fossil thermal capacity,49,GW,,2
+2050,EGY,2040,Unspecified capacity,4.9,GW,,2
+2051,EGY,2040,Total installed capacity,126.8,GW,,2
+2052,EGY,2040,Total final energy consumption,2952425.463,TJ,,2
+2053,EGY,2040,Population,150618169.3,people,,2
+2054,EGY,2040,Real GDP,9.31E+11,constant 2015 USD,,2
+2055,EGY,2040,Final sector demand,990716.2161,TJ,,2
+2056,EGY,2040,Final sector demand,752835.257,TJ,,2
+2057,EGY,2040,Final sector demand,724644.8627,TJ,,2
+2058,EGY,2040,Final sector demand,293265.2044,TJ,,2
+2059,EGY,2040,Final sector demand,77087.32881,TJ,,2
+2060,EGY,2040,Final sector demand,113875.0903,TJ,,2
+2061,EGY,2040,Fuel supply,65497.82189,TJ,7,2
+2062,EGY,2040,Fuel imports,65497.82189,TJ,7,2
+2063,EGY,2040,Fuel exports,0,TJ,7,2
+2064,EGY,2040,Territorial fossil CO2,5.930876897,Mt CO2,7,2
+2065,EGY,2040,Fuel supply,1562314.09,TJ,8,2
+2066,EGY,2040,Fuel imports,622113.8204,TJ,8,2
+2067,EGY,2040,Fuel exports,263155.1287,TJ,8,2
+2068,EGY,2040,Primary production,1256322.399,TJ,8,2
+2069,EGY,2040,Territorial fossil CO2,103.370256,Mt CO2,8,2
+2070,EGY,2040,Fuel supply,1321963.148,TJ,9,2
+2071,EGY,2040,Fuel imports,706601.7245,TJ,9,2
+2072,EGY,2040,Fuel exports,230881.0772,TJ,9,2
+2073,EGY,2040,Primary production,846242.5006,TJ,9,2
+2074,EGY,2040,Territorial fossil CO2,72.25634876,Mt CO2,9,2
+2075,EGY,2040,Biofuels and waste production proxy,155939.3404,TJ,,2
+2076,EGY,2040,Modeled direct combustion CO2 by sector,26.90772286,Mt CO2,,2
+2077,EGY,2040,Modeled direct combustion CO2 by sector,16.99109722,Mt CO2,,2
+2078,EGY,2040,Modeled direct combustion CO2 by sector,71.74202438,Mt CO2,,2
+2079,EGY,2040,Modeled direct combustion CO2 by sector,1.616225527,Mt CO2,,2
+2080,EGY,2040,Modeled direct combustion CO2 by sector,1.010722952,Mt CO2,,2
+2081,EGY,2040,Modeled direct combustion CO2 by sector,7.953449452,Mt CO2,,2
+2082,EGY,2040,Modeled direct combustion CO2 by sector,50.18361465,Mt CO2,,2
+2083,EGY,2040,Unallocated fossil CO2 reconciliation,5.152624621,Mt CO2,,2
+2084,EGY,2040,Total primary energy supply,4363589.58,TJ,,2
+2085,EGY,2040,Fossil fuel supply,2949775.06,TJ,,2
+2086,EGY,2040,Fossil share of energy supply,67.59973655,%,,2
+2087,EGY,2040,Renewable share of energy supply,23.46496766,%,,2
+2088,EGY,2040,Renewable final energy consumption,743263.8786,TJ,,2
+2089,EGY,2040,Renewable final energy share,25.17468732,%,,2
+2090,EGY,2040,Fossil final energy consumption,1811106.827,TJ,,2
+2091,EGY,2040,Energy self-sufficiency,80.58455899,%,,2
+2092,EGY,2040,Net fuel import dependency,20.62928111,%,,2
+2093,EGY,2040,Fuel import cost,19875946926,constant 2023 USD,,2
+2094,EGY,2040,Fuel export value,6643719740,constant 2023 USD,,2
+2095,EGY,2040,Fuel trade balance,-13232227185,constant 2023 USD,,2
+2096,EGY,2040,Gross fuel import savings vs BAU,22940637433,constant 2023 USD,,2
+2097,EGY,2040,Territorial fossil CO2 total,181.5574817,Mt CO2,,2
+2098,EGY,2040,Avoided fossil CO2 vs BAU,89.74386371,Mt CO2,,2
+2099,EGY,2040,Direct electricity carbon intensity,127.3820912,g CO2/kWh,,2
+2100,EGY,2040,Territorial fossil CO2 per final energy,61.49434895,kg CO2/GJ,,2
+2101,EGY,2026,Electricity generation,11.54669032,TWh,1,3
+2102,EGY,2026,Electricity generation,27.41101355,TWh,2,3
+2103,EGY,2026,Electricity generation,14.4023744,TWh,3,3
+2104,EGY,2026,Electricity generation,0,TWh,6,3
+2105,EGY,2026,Electricity generation,16.99834346,TWh,8,3
+2106,EGY,2026,Electricity generation,183.9450164,TWh,9,3
+2107,EGY,2026,Electricity generation,0,TWh,7,3
+2108,EGY,2026,Electricity generation,0,TWh,4,3
+2109,EGY,2026,Installed capacity,5.272461333,GW,1,3
+2110,EGY,2026,Installed capacity,6.066133333,GW,2,3
+2111,EGY,2026,Installed capacity,2.834666667,GW,3,3
+2112,EGY,2026,Installed capacity,0,GW,6,3
+2113,EGY,2026,Installed capacity,0.121333333,GW,4,3
+2114,EGY,2026,Electricity demand,252.8544747,TWh,,3
+2115,EGY,2026,Total electricity generation,254.3034382,TWh,,3
+2116,EGY,2026,Renewable electricity share,20.98283793,%,,3
+2117,EGY,2026,Renewable installed capacity,14.29459467,GW,,3
+2118,EGY,2026,Renewable installed capacity share,20.9926715,%,,3
+2119,EGY,2026,Fossil thermal capacity,53.472,GW,,3
+2120,EGY,2026,Unspecified capacity,0.326666667,GW,,3
+2121,EGY,2026,Total installed capacity,68.09326133,GW,,3
+2122,EGY,2026,Total final energy consumption,2492330.537,TJ,,3
+2123,EGY,2026,Population,120282832.7,people,,3
+2124,EGY,2026,Real GDP,5.24E+11,constant 2015 USD,,3
+2125,EGY,2026,Final sector demand,949809.7745,TJ,,3
+2126,EGY,2026,Final sector demand,619660.7842,TJ,,3
+2127,EGY,2026,Final sector demand,563247.4518,TJ,,3
+2128,EGY,2026,Final sector demand,196231.917,TJ,,3
+2129,EGY,2026,Final sector demand,54092.75079,TJ,,3
+2130,EGY,2026,Final sector demand,109287.5318,TJ,,3
+2131,EGY,2026,Fuel supply,62859.18429,TJ,7,3
+2132,EGY,2026,Fuel imports,62859.18429,TJ,7,3
+2133,EGY,2026,Fuel exports,0,TJ,7,3
+2134,EGY,2026,Territorial fossil CO2,5.691946284,Mt CO2,7,3
+2135,EGY,2026,Fuel supply,1585840.653,TJ,8,3
+2136,EGY,2026,Fuel imports,515871.4024,TJ,8,3
+2137,EGY,2026,Fuel exports,252553.6919,TJ,8,3
+2138,EGY,2026,Primary production,1375489.942,TJ,8,3
+2139,EGY,2026,Territorial fossil CO2,104.9268871,Mt CO2,8,3
+2140,EGY,2026,Fuel supply,1726412.483,TJ,9,3
+2141,EGY,2026,Fuel imports,554474.7501,TJ,9,3
+2142,EGY,2026,Fuel exports,221579.8291,TJ,9,3
+2143,EGY,2026,Primary production,1393517.562,TJ,9,3
+2144,EGY,2026,Territorial fossil CO2,94.36288949,Mt CO2,9,3
+2145,EGY,2026,Biofuels and waste production proxy,149657.1864,TJ,,3
+2146,EGY,2026,Modeled direct combustion CO2 by sector,25.82372148,Mt CO2,,3
+2147,EGY,2026,Modeled direct combustion CO2 by sector,16.30659586,Mt CO2,,3
+2148,EGY,2026,Modeled direct combustion CO2 by sector,68.85183357,Mt CO2,,3
+2149,EGY,2026,Modeled direct combustion CO2 by sector,1.551114455,Mt CO2,,3
+2150,EGY,2026,Modeled direct combustion CO2 by sector,0.970005085,Mt CO2,,3
+2151,EGY,2026,Modeled direct combustion CO2 by sector,7.633037718,Mt CO2,,3
+2152,EGY,2026,Modeled direct combustion CO2 by sector,86.10307859,Mt CO2,,3
+2153,EGY,2026,Unallocated fossil CO2 reconciliation,-2.257663843,Mt CO2,,3
+2154,EGY,2026,Total primary energy supply,3716865.788,TJ,,3
+2155,EGY,2026,Fossil fuel supply,3375112.32,TJ,,3
+2156,EGY,2026,Fossil share of energy supply,90.80533203,%,,3
+2157,EGY,2026,Renewable share of energy supply,9.194667972,%,,3
+2158,EGY,2026,Renewable final energy consumption,222670.647,TJ,,3
+2159,EGY,2026,Renewable final energy share,8.934234192,%,,3
+2160,EGY,2026,Fossil final energy consumption,1738144.789,TJ,,3
+2161,EGY,2026,Energy self-sufficiency,83.69312075,%,,3
+2162,EGY,2026,Net fuel import dependency,17.73192398,%,,3
+2163,EGY,2026,Fuel import cost,16155008744,constant 2023 USD,,3
+2164,EGY,2026,Fuel export value,6376071623,constant 2023 USD,,3
+2165,EGY,2026,Fuel trade balance,-9778937120,constant 2023 USD,,3
+2166,EGY,2026,Gross fuel import savings vs BAU,3147054757,constant 2023 USD,,3
+2167,EGY,2026,Territorial fossil CO2 total,204.9817229,Mt CO2,,3
+2168,EGY,2026,Avoided fossil CO2 vs BAU,12.01042469,Mt CO2,,3
+2169,EGY,2026,Direct electricity carbon intensity,338.5840129,g CO2/kWh,,3
+2170,EGY,2026,Territorial fossil CO2 per final energy,82.24499917,kg CO2/GJ,,3
+2171,EGY,2027,Electricity generation,15.93803744,TWh,1,3
+2172,EGY,2027,Electricity generation,41.13941505,TWh,2,3
+2173,EGY,2027,Electricity generation,14.4260848,TWh,3,3
+2174,EGY,2027,Electricity generation,0,TWh,6,3
+2175,EGY,2027,Electricity generation,16.21590531,TWh,8,3
+2176,EGY,2027,Electricity generation,175.4779798,TWh,9,3
+2177,EGY,2027,Electricity generation,0,TWh,7,3
+2178,EGY,2027,Electricity generation,0,TWh,4,3
+2179,EGY,2027,Installed capacity,7.277642667,GW,1,3
+2180,EGY,2027,Installed capacity,9.104266667,GW,2,3
+2181,EGY,2027,Installed capacity,2.839333333,GW,3,3
+2182,EGY,2027,Installed capacity,0,GW,6,3
+2183,EGY,2027,Installed capacity,0.112666667,GW,4,3
+2184,EGY,2027,Electricity demand,261.697783,TWh,,3
+2185,EGY,2027,Total electricity generation,263.1974224,TWh,,3
+2186,EGY,2027,Renewable electricity share,27.16726351,%,,3
+2187,EGY,2027,Renewable installed capacity,19.33390933,GW,,3
+2188,EGY,2027,Renewable installed capacity share,26.58998612,%,,3
+2189,EGY,2027,Fossil thermal capacity,52.724,GW,,3
+2190,EGY,2027,Unspecified capacity,0.653333333,GW,,3
+2191,EGY,2027,Total installed capacity,72.71124267,GW,,3
+2192,EGY,2027,Total final energy consumption,2506774.222,TJ,,3
+2193,EGY,2027,Population,122230711.9,people,,3
+2194,EGY,2027,Real GDP,5.46E+11,constant 2015 USD,,3
+2195,EGY,2027,Final sector demand,944554.8581,TJ,,3
+2196,EGY,2027,Final sector demand,624755.1264,TJ,,3
+2197,EGY,2027,Final sector demand,571107.1825,TJ,,3
+2198,EGY,2027,Final sector demand,202235.9001,TJ,,3
+2199,EGY,2027,Final sector demand,55447.39288,TJ,,3
+2200,EGY,2027,Final sector demand,108673.3443,TJ,,3
+2201,EGY,2027,Fuel supply,62505.92053,TJ,7,3
+2202,EGY,2027,Fuel imports,62505.92053,TJ,7,3
+2203,EGY,2027,Fuel exports,0,TJ,7,3
+2204,EGY,2027,Territorial fossil CO2,5.659957985,Mt CO2,7,3
+2205,EGY,2027,Fuel supply,1568998.869,TJ,8,3
+2206,EGY,2027,Fuel imports,506485.0075,TJ,8,3
+2207,EGY,2027,Fuel exports,251134.3596,TJ,8,3
+2208,EGY,2027,Primary production,1366615.222,TJ,8,3
+2209,EGY,2027,Territorial fossil CO2,103.8125533,Mt CO2,8,3
+2210,EGY,2027,Fuel supply,1674735.537,TJ,9,3
+2211,EGY,2027,Fuel imports,550325.6572,TJ,9,3
+2212,EGY,2027,Fuel exports,220334.5676,TJ,9,3
+2213,EGY,2027,Primary production,1344744.447,TJ,9,3
+2214,EGY,2027,Territorial fossil CO2,91.53831194,Mt CO2,9,3
+2215,EGY,2027,Biofuels and waste production proxy,148816.1245,TJ,,3
+2216,EGY,2027,Modeled direct combustion CO2 by sector,25.67859416,Mt CO2,,3
+2217,EGY,2027,Modeled direct combustion CO2 by sector,16.21495405,Mt CO2,,3
+2218,EGY,2027,Modeled direct combustion CO2 by sector,68.46489158,Mt CO2,,3
+2219,EGY,2027,Modeled direct combustion CO2 by sector,1.542397311,Mt CO2,,3
+2220,EGY,2027,Modeled direct combustion CO2 by sector,0.964553732,Mt CO2,,3
+2221,EGY,2027,Modeled direct combustion CO2 by sector,7.590140635,Mt CO2,,3
+2222,EGY,2027,Modeled direct combustion CO2 by sector,82.13973163,Mt CO2,,3
+2223,EGY,2027,Unallocated fossil CO2 reconciliation,-1.58443987,Mt CO2,,3
+2224,EGY,2027,Total primary energy supply,3712469.185,TJ,,3
+2225,EGY,2027,Fossil fuel supply,3306240.327,TJ,,3
+2226,EGY,2027,Fossil share of energy supply,89.05771769,%,,3
+2227,EGY,2027,Renewable share of energy supply,10.94228231,%,,3
+2228,EGY,2027,Renewable final energy consumption,272248.7202,TJ,,3
+2229,EGY,2027,Renewable final energy share,10.86052018,%,,3
+2230,EGY,2027,Fossil final energy consumption,1728376.55,TJ,,3
+2231,EGY,2027,Energy self-sufficiency,83.97614557,%,,3
+2232,EGY,2027,Net fuel import dependency,17.45058681,%,,3
+2233,EGY,2027,Fuel import cost,15957010290,constant 2023 USD,,3
+2234,EGY,2027,Fuel export value,6340238593,constant 2023 USD,,3
+2235,EGY,2027,Fuel trade balance,-9616771698,constant 2023 USD,,3
+2236,EGY,2027,Gross fuel import savings vs BAU,4988831489,constant 2023 USD,,3
+2237,EGY,2027,Territorial fossil CO2 total,201.0108232,Mt CO2,,3
+2238,EGY,2027,Avoided fossil CO2 vs BAU,19.15477606,Mt CO2,,3
+2239,EGY,2027,Direct electricity carbon intensity,312.0841036,g CO2/kWh,,3
+2240,EGY,2027,Territorial fossil CO2 per final energy,80.18704734,kg CO2/GJ,,3
+2241,EGY,2028,Electricity generation,20.32938456,TWh,1,3
+2242,EGY,2028,Electricity generation,54.86781656,TWh,2,3
+2243,EGY,2028,Electricity generation,14.4497952,TWh,3,3
+2244,EGY,2028,Electricity generation,0,TWh,6,3
+2245,EGY,2028,Electricity generation,15.45978036,TWh,8,3
+2246,EGY,2028,Electricity generation,167.2956873,TWh,9,3
+2247,EGY,2028,Electricity generation,0,TWh,7,3
+2248,EGY,2028,Electricity generation,0,TWh,4,3
+2249,EGY,2028,Installed capacity,9.282824,GW,1,3
+2250,EGY,2028,Installed capacity,12.1424,GW,2,3
+2251,EGY,2028,Installed capacity,2.844,GW,3,3
+2252,EGY,2028,Installed capacity,0,GW,6,3
+2253,EGY,2028,Installed capacity,0.104,GW,4,3
+2254,EGY,2028,Electricity demand,270.8503764,TWh,,3
+2255,EGY,2028,Total electricity generation,272.402464,TWh,,3
+2256,EGY,2028,Renewable electricity share,32.9097597,%,,3
+2257,EGY,2028,Renewable installed capacity,24.373224,GW,,3
+2258,EGY,2028,Renewable installed capacity share,31.51877484,%,,3
+2259,EGY,2028,Fossil thermal capacity,51.976,GW,,3
+2260,EGY,2028,Unspecified capacity,0.98,GW,,3
+2261,EGY,2028,Total installed capacity,77.329224,GW,,3
+2262,EGY,2028,Total final energy consumption,2522131.757,TJ,,3
+2263,EGY,2028,Population,124210135.5,people,,3
+2264,EGY,2028,Real GDP,5.69E+11,constant 2015 USD,,3
+2265,EGY,2028,Final sector demand,939332.3747,TJ,,3
+2266,EGY,2028,Final sector demand,630120.8026,TJ,,3
+2267,EGY,2028,Final sector demand,579308.3342,TJ,,3
+2268,EGY,2028,Final sector demand,208454.6935,TJ,,3
+2269,EGY,2028,Final sector demand,56852.43108,TJ,,3
+2270,EGY,2028,Final sector demand,108062.6085,TJ,,3
+2271,EGY,2028,Fuel supply,62154.64208,TJ,7,3
+2272,EGY,2028,Fuel imports,62154.64208,TJ,7,3
+2273,EGY,2028,Fuel exports,0,TJ,7,3
+2274,EGY,2028,Territorial fossil CO2,5.628149458,Mt CO2,7,3
+2275,EGY,2028,Fuel supply,1552504.727,TJ,8,3
+2276,EGY,2028,Fuel imports,497396.9699,TJ,8,3
+2277,EGY,2028,Fuel exports,249723.0039,TJ,8,3
+2278,EGY,2028,Primary production,1357797.761,TJ,8,3
+2279,EGY,2028,Territorial fossil CO2,102.7212211,Mt CO2,8,3
+2280,EGY,2028,Fuel supply,1624688.219,TJ,9,3
+2281,EGY,2028,Fuel imports,546106.1322,TJ,9,3
+2282,EGY,2028,Fuel exports,219096.3043,TJ,9,3
+2283,EGY,2028,Primary production,1297678.391,TJ,9,3
+2284,EGY,2028,Territorial fossil CO2,88.80280723,Mt CO2,9,3
+2285,EGY,2028,Biofuels and waste production proxy,147979.7894,TJ,,3
+2286,EGY,2028,Modeled direct combustion CO2 by sector,25.53428244,Mt CO2,,3
+2287,EGY,2028,Modeled direct combustion CO2 by sector,16.12382726,Mt CO2,,3
+2288,EGY,2028,Modeled direct combustion CO2 by sector,68.08012417,Mt CO2,,3
+2289,EGY,2028,Modeled direct combustion CO2 by sector,1.533729157,Mt CO2,,3
+2290,EGY,2028,Modeled direct combustion CO2 by sector,0.959133014,Mt CO2,,3
+2291,EGY,2028,Modeled direct combustion CO2 by sector,7.54748463,Mt CO2,,3
+2292,EGY,2028,Modeled direct combustion CO2 by sector,78.30967097,Mt CO2,,3
+2293,EGY,2028,Unallocated fossil CO2 reconciliation,-0.936073881,Mt CO2,,3
+2294,EGY,2028,Total primary energy supply,3710056.565,TJ,,3
+2295,EGY,2028,Fossil fuel supply,3239347.588,TJ,,3
+2296,EGY,2028,Fossil share of energy supply,87.31261996,%,,3
+2297,EGY,2028,Renewable share of energy supply,12.68738004,%,,3
+2298,EGY,2028,Renewable final energy consumption,321829.1815,TJ,,3
+2299,EGY,2028,Renewable final energy share,12.76020496,%,,3
+2300,EGY,2028,Fossil final energy consumption,1718663.207,TJ,,3
+2301,EGY,2028,Energy self-sufficiency,84.26246539,%,,3
+2302,EGY,2028,Net fuel import dependency,17.16519479,%,,3
+2303,EGY,2028,Fuel import cost,15762289450,constant 2023 USD,,3
+2304,EGY,2028,Fuel export value,6304606941,constant 2023 USD,,3
+2305,EGY,2028,Fuel trade balance,-9457682509,constant 2023 USD,,3
+2306,EGY,2028,Gross fuel import savings vs BAU,6826501709,constant 2023 USD,,3
+2307,EGY,2028,Territorial fossil CO2 total,197.1521778,Mt CO2,,3
+2308,EGY,2028,Avoided fossil CO2 vs BAU,26.28271109,Mt CO2,,3
+2309,EGY,2028,Direct electricity carbon intensity,287.4778364,g CO2/kWh,,3
+2310,EGY,2028,Territorial fossil CO2 per final energy,78.16886539,kg CO2/GJ,,3
+2311,EGY,2029,Electricity generation,24.72073168,TWh,1,3
+2312,EGY,2029,Electricity generation,68.59621806,TWh,2,3
+2313,EGY,2029,Electricity generation,14.4735056,TWh,3,3
+2314,EGY,2029,Electricity generation,0,TWh,6,3
+2315,EGY,2029,Electricity generation,14.73088886,TWh,8,3
+2316,EGY,2029,Electricity generation,159.4080976,TWh,9,3
+2317,EGY,2029,Electricity generation,0,TWh,7,3
+2318,EGY,2029,Electricity generation,0,TWh,4,3
+2319,EGY,2029,Installed capacity,11.28800533,GW,1,3
+2320,EGY,2029,Installed capacity,15.18053333,GW,2,3
+2321,EGY,2029,Installed capacity,2.848666667,GW,3,3
+2322,EGY,2029,Installed capacity,0,GW,6,3
+2323,EGY,2029,Installed capacity,0.095333333,GW,4,3
+2324,EGY,2029,Electricity demand,280.3230717,TWh,,3
+2325,EGY,2029,Total electricity generation,281.9294418,TWh,,3
+2326,EGY,2029,Renewable electricity share,38.23313189,%,,3
+2327,EGY,2029,Renewable installed capacity,29.41253867,GW,,3
+2328,EGY,2029,Renewable installed capacity share,35.89205824,%,,3
+2329,EGY,2029,Fossil thermal capacity,51.228,GW,,3
+2330,EGY,2029,Unspecified capacity,1.306666667,GW,,3
+2331,EGY,2029,Total installed capacity,81.94720533,GW,,3
+2332,EGY,2029,Total final energy consumption,2538432.804,TJ,,3
+2333,EGY,2029,Population,126221614.1,people,,3
+2334,EGY,2029,Real GDP,5.93E+11,constant 2015 USD,,3
+2335,EGY,2029,Final sector demand,934142.2436,TJ,,3
+2336,EGY,2029,Final sector demand,635766.7788,TJ,,3
+2337,EGY,2029,Final sector demand,587862.4739,TJ,,3
+2338,EGY,2029,Final sector demand,214895.7829,TJ,,3
+2339,EGY,2029,Final sector demand,58309.61097,TJ,,3
+2340,EGY,2029,Final sector demand,107455.3049,TJ,,3
+2341,EGY,2029,Fuel supply,61805.33778,TJ,7,3
+2342,EGY,2029,Fuel imports,61805.33778,TJ,7,3
+2343,EGY,2029,Fuel exports,0,TJ,7,3
+2344,EGY,2029,Territorial fossil CO2,5.596519692,Mt CO2,7,3
+2345,EGY,2029,Fuel supply,1536368.603,TJ,8,3
+2346,EGY,2029,Fuel imports,488617.9912,TJ,8,3
+2347,EGY,2029,Fuel exports,248319.5799,TJ,8,3
+2348,EGY,2029,Primary production,1349037.191,TJ,8,3
+2349,EGY,2029,Territorial fossil CO2,101.653577,Mt CO2,8,3
+2350,EGY,2029,Fuel supply,1576326.643,TJ,9,3
+2351,EGY,2029,Fuel imports,541931.9957,TJ,9,3
+2352,EGY,2029,Fuel exports,217865,TJ,9,3
+2353,EGY,2029,Primary production,1252259.648,TJ,9,3
+2354,EGY,2029,Territorial fossil CO2,86.1594424,Mt CO2,9,3
+2355,EGY,2029,Biofuels and waste production proxy,147148.1544,TJ,,3
+2356,EGY,2029,Modeled direct combustion CO2 by sector,25.39078175,Mt CO2,,3
+2357,EGY,2029,Modeled direct combustion CO2 by sector,16.03321259,Mt CO2,,3
+2358,EGY,2029,Modeled direct combustion CO2 by sector,67.69751913,Mt CO2,,3
+2359,EGY,2029,Modeled direct combustion CO2 by sector,1.525109718,Mt CO2,,3
+2360,EGY,2029,Modeled direct combustion CO2 by sector,0.953742761,Mt CO2,,3
+2361,EGY,2029,Modeled direct combustion CO2 by sector,7.505068349,Mt CO2,,3
+2362,EGY,2029,Modeled direct combustion CO2 by sector,74.61755815,Mt CO2,,3
+2363,EGY,2029,Unallocated fossil CO2 reconciliation,-0.31345332,Mt CO2,,3
+2364,EGY,2029,Total primary energy supply,3709694.377,TJ,,3
+2365,EGY,2029,Fossil fuel supply,3174500.584,TJ,,3
+2366,EGY,2029,Fossil share of energy supply,85.57310282,%,,3
+2367,EGY,2029,Renewable share of energy supply,14.42689718,%,,3
+2368,EGY,2029,Renewable final energy consumption,371412.0174,TJ,,3
+2369,EGY,2029,Renewable final energy share,14.63154813,%,,3
+2370,EGY,2029,Fossil final energy consumption,1709004.452,TJ,,3
+2371,EGY,2029,Energy self-sufficiency,84.54849143,%,,3
+2372,EGY,2029,Net fuel import dependency,16.87930813,%,,3
+2373,EGY,2029,Fuel import cost,15572649764,constant 2023 USD,,3
+2374,EGY,2029,Fuel export value,6269175537,constant 2023 USD,,3
+2375,EGY,2029,Fuel trade balance,-9303474227,constant 2023 USD,,3
+2376,EGY,2029,Gross fuel import savings vs BAU,8659855490,constant 2023 USD,,3
+2377,EGY,2029,Territorial fossil CO2 total,193.4095391,Mt CO2,,3
+2378,EGY,2029,Avoided fossil CO2 vs BAU,33.39339232,Mt CO2,,3
+2379,EGY,2029,Direct electricity carbon intensity,264.6674915,g CO2/kWh,,3
+2380,EGY,2029,Territorial fossil CO2 per final energy,76.1924991,kg CO2/GJ,,3
+2381,EGY,2030,Electricity generation,29.1120788,TWh,1,3
+2382,EGY,2030,Electricity generation,82.32461956,TWh,2,3
+2383,EGY,2030,Electricity generation,14.497216,TWh,3,3
+2384,EGY,2030,Electricity generation,8.9352,TWh,6,3
+2385,EGY,2030,Electricity generation,13.2743305,TWh,8,3
+2386,EGY,2030,Electricity generation,143.6461704,TWh,9,3
+2387,EGY,2030,Electricity generation,0,TWh,7,3
+2388,EGY,2030,Electricity generation,0,TWh,4,3
+2389,EGY,2030,Installed capacity,13.29318667,GW,1,3
+2390,EGY,2030,Installed capacity,18.21866667,GW,2,3
+2391,EGY,2030,Installed capacity,2.853333333,GW,3,3
+2392,EGY,2030,Installed capacity,1.2,GW,6,3
+2393,EGY,2030,Installed capacity,0.086666667,GW,4,3
+2394,EGY,2030,Electricity demand,290.1270641,TWh,,3
+2395,EGY,2030,Total electricity generation,291.7896153,TWh,,3
+2396,EGY,2030,Renewable electricity share,43.15914884,%,,3
+2397,EGY,2030,Renewable installed capacity,34.45185333,GW,,3
+2398,EGY,2030,Renewable installed capacity share,39.25457763,%,,3
+2399,EGY,2030,Fossil thermal capacity,50.48,GW,,3
+2400,EGY,2030,Unspecified capacity,1.633333333,GW,,3
+2401,EGY,2030,Total installed capacity,87.76518667,GW,,3
+2402,EGY,2030,Total final energy consumption,2555708.078,TJ,,3
+2403,EGY,2030,Population,128265666.9,people,,3
+2404,EGY,2030,Real GDP,6.18E+11,constant 2015 USD,,3
+2405,EGY,2030,Final sector demand,928984.3877,TJ,,3
+2406,EGY,2030,Final sector demand,641702.3375,TJ,,3
+2407,EGY,2030,Final sector demand,596781.5751,TJ,,3
+2408,EGY,2030,Final sector demand,221566.9158,TJ,,3
+2409,EGY,2030,Final sector demand,59820.73927,TJ,,3
+2410,EGY,2030,Final sector demand,106851.4144,TJ,,3
+2411,EGY,2030,Fuel supply,61457.99656,TJ,7,3
+2412,EGY,2030,Fuel imports,61457.99656,TJ,7,3
+2413,EGY,2030,Fuel exports,0,TJ,7,3
+2414,EGY,2030,Territorial fossil CO2,5.565067683,Mt CO2,7,3
+2415,EGY,2030,Fuel supply,1511875.894,TJ,8,3
+2416,EGY,2030,Fuel imports,471433.7918,TJ,8,3
+2417,EGY,2030,Fuel exports,246924.043,TJ,8,3
+2418,EGY,2030,Primary production,1340333.145,TJ,8,3
+2419,EGY,2030,Territorial fossil CO2,100.033021,Mt CO2,8,3
+2420,EGY,2030,Fuel supply,1483521.315,TJ,9,3
+2421,EGY,2030,Fuel imports,491731.3704,TJ,9,3
+2422,EGY,2030,Fuel exports,216640.6155,TJ,9,3
+2423,EGY,2030,Primary production,1208430.56,TJ,9,3
+2424,EGY,2030,Territorial fossil CO2,81.08685457,Mt CO2,9,3
+2425,EGY,2030,Biofuels and waste production proxy,146321.1931,TJ,,3
+2426,EGY,2030,Modeled direct combustion CO2 by sector,25.24808751,Mt CO2,,3
+2427,EGY,2030,Modeled direct combustion CO2 by sector,15.94310718,Mt CO2,,3
+2428,EGY,2030,Modeled direct combustion CO2 by sector,67.31706429,Mt CO2,,3
+2429,EGY,2030,Modeled direct combustion CO2 by sector,1.516538719,Mt CO2,,3
+2430,EGY,2030,Modeled direct combustion CO2 by sector,0.9483828,Mt CO2,,3
+2431,EGY,2030,Modeled direct combustion CO2 by sector,7.462890444,Mt CO2,,3
+2432,EGY,2030,Modeled direct combustion CO2 by sector,67.23953572,Mt CO2,,3
+2433,EGY,2030,Unallocated fossil CO2 reconciliation,1.009336546,Mt CO2,,3
+2434,EGY,2030,Total primary energy supply,3754013.399,TJ,,3
+2435,EGY,2030,Fossil fuel supply,3056855.205,TJ,,3
+2436,EGY,2030,Fossil share of energy supply,81.42899026,%,,3
+2437,EGY,2030,Renewable share of energy supply,15.97445776,%,,3
+2438,EGY,2030,Renewable final energy consumption,420997.2147,TJ,,3
+2439,EGY,2030,Renewable final energy share,16.47282091,%,,3
+2440,EGY,2030,Fossil final energy consumption,1699399.979,TJ,,3
+2441,EGY,2030,Energy self-sufficiency,86.46537861,%,,3
+2442,EGY,2030,Net fuel import dependency,14.94556467,%,,3
+2443,EGY,2030,Fuel import cost,14607058008,constant 2023 USD,,3
+2444,EGY,2030,Fuel export value,6233943254,constant 2023 USD,,3
+2445,EGY,2030,Fuel trade balance,-8373114754,constant 2023 USD,,3
+2446,EGY,2030,Gross fuel import savings vs BAU,11271513110,constant 2023 USD,,3
+2447,EGY,2030,Territorial fossil CO2 total,186.6849432,Mt CO2,,3
+2448,EGY,2030,Avoided fossil CO2 vs BAU,43.58779119,Mt CO2,,3
+2449,EGY,2030,Direct electricity carbon intensity,230.4384125,g CO2/kWh,,3
+2450,EGY,2030,Territorial fossil CO2 per final energy,73.04627035,kg CO2/GJ,,3
+2451,EGY,2031,Electricity generation,33.50342592,TWh,1,3
+2452,EGY,2031,Electricity generation,96.05302107,TWh,2,3
+2453,EGY,2031,Electricity generation,14.5209264,TWh,3,3
+2454,EGY,2031,Electricity generation,17.8704,TWh,6,3
+2455,EGY,2031,Electricity generation,11.84694383,TWh,8,3
+2456,EGY,2031,Electricity generation,128.1999203,TWh,9,3
+2457,EGY,2031,Electricity generation,0,TWh,7,3
+2458,EGY,2031,Electricity generation,0,TWh,4,3
+2459,EGY,2031,Installed capacity,15.298368,GW,1,3
+2460,EGY,2031,Installed capacity,21.2568,GW,2,3
+2461,EGY,2031,Installed capacity,2.858,GW,3,3
+2462,EGY,2031,Installed capacity,2.4,GW,6,3
+2463,EGY,2031,Installed capacity,0.078,GW,4,3
+2464,EGY,2031,Electricity demand,300.2739404,TWh,,3
+2465,EGY,2031,Total electricity generation,301.9946375,TWh,,3
+2466,EGY,2031,Renewable electricity share,47.70858667,%,,3
+2467,EGY,2031,Renewable installed capacity,39.491168,GW,,3
+2468,EGY,2031,Renewable installed capacity share,42.19900741,%,,3
+2469,EGY,2031,Fossil thermal capacity,49.732,GW,,3
+2470,EGY,2031,Unspecified capacity,1.96,GW,,3
+2471,EGY,2031,Total installed capacity,93.583168,GW,,3
+2472,EGY,2031,Total final energy consumption,2573989.382,TJ,,3
+2473,EGY,2031,Population,130342821.5,people,,3
+2474,EGY,2031,Real GDP,6.44E+11,constant 2015 USD,,3
+2475,EGY,2031,Final sector demand,923858.7346,TJ,,3
+2476,EGY,2031,Final sector demand,647937.0888,TJ,,3
+2477,EGY,2031,Final sector demand,606078.0321,TJ,,3
+2478,EGY,2031,Final sector demand,228476.1109,TJ,,3
+2479,EGY,2031,Final sector demand,61387.68599,TJ,,3
+2480,EGY,2031,Final sector demand,106250.9177,TJ,,3
+2481,EGY,2031,Fuel supply,61112.60736,TJ,7,3
+2482,EGY,2031,Fuel imports,61112.60736,TJ,7,3
+2483,EGY,2031,Fuel exports,0,TJ,7,3
+2484,EGY,2031,Territorial fossil CO2,5.533792432,Mt CO2,7,3
+2485,EGY,2031,Fuel supply,1487763.088,TJ,8,3
+2486,EGY,2031,Fuel imports,454581.1794,TJ,8,3
+2487,EGY,2031,Fuel exports,245536.349,TJ,8,3
+2488,EGY,2031,Primary production,1331685.257,TJ,8,3
+2489,EGY,2031,Territorial fossil CO2,98.43760111,Mt CO2,8,3
+2490,EGY,2031,Fuel supply,1392519.924,TJ,9,3
+2491,EGY,2031,Fuel imports,441807.5461,TJ,9,3
+2492,EGY,2031,Fuel exports,215423.1119,TJ,9,3
+2493,EGY,2031,Primary production,1166135.49,TJ,9,3
+2494,EGY,2031,Territorial fossil CO2,76.11286705,Mt CO2,9,3
+2495,EGY,2031,Biofuels and waste production proxy,145498.8793,TJ,,3
+2496,EGY,2031,Modeled direct combustion CO2 by sector,25.10619521,Mt CO2,,3
+2497,EGY,2031,Modeled direct combustion CO2 by sector,15.85350814,Mt CO2,,3
+2498,EGY,2031,Modeled direct combustion CO2 by sector,66.93874759,Mt CO2,,3
+2499,EGY,2031,Modeled direct combustion CO2 by sector,1.508015888,Mt CO2,,3
+2500,EGY,2031,Modeled direct combustion CO2 by sector,0.943052962,Mt CO2,,3
+2501,EGY,2031,Modeled direct combustion CO2 by sector,7.420949575,Mt CO2,,3
+2502,EGY,2031,Modeled direct combustion CO2 by sector,60.00927902,Mt CO2,,3
+2503,EGY,2031,Unallocated fossil CO2 reconciliation,2.304512208,Mt CO2,,3
+2504,EGY,2031,Total primary energy supply,3800522.861,TJ,,3
+2505,EGY,2031,Fossil fuel supply,2941395.62,TJ,,3
+2506,EGY,2031,Fossil share of energy supply,77.39449878,%,,3
+2507,EGY,2031,Renewable share of energy supply,17.47594865,%,,3
+2508,EGY,2031,Renewable final energy consumption,470584.7599,TJ,,3
+2509,EGY,2031,Renewable final energy share,18.28231163,%,,3
+2510,EGY,2031,Fossil final energy consumption,1689849.482,TJ,,3
+2511,EGY,2031,Energy self-sufficiency,88.32858298,%,,3
+2512,EGY,2031,Net fuel import dependency,13.06509367,%,,3
+2513,EGY,2031,Fuel import cost,13650167275,constant 2023 USD,,3
+2514,EGY,2031,Fuel export value,6198908974,constant 2023 USD,,3
+2515,EGY,2031,Fuel trade balance,-7451258301,constant 2023 USD,,3
+2516,EGY,2031,Gross fuel import savings vs BAU,13878403759,constant 2023 USD,,3
+2517,EGY,2031,Territorial fossil CO2 total,180.0842606,Mt CO2,,3
+2518,EGY,2031,Avoided fossil CO2 vs BAU,53.7631397,Mt CO2,,3
+2519,EGY,2031,Direct electricity carbon intensity,198.7097503,g CO2/kWh,,3
+2520,EGY,2031,Territorial fossil CO2 per final energy,69.96309382,kg CO2/GJ,,3
+2521,EGY,2032,Electricity generation,37.89477304,TWh,1,3
+2522,EGY,2032,Electricity generation,109.7814226,TWh,2,3
+2523,EGY,2032,Electricity generation,14.5446368,TWh,3,3
+2524,EGY,2032,Electricity generation,26.8056,TWh,6,3
+2525,EGY,2032,Electricity generation,10.4497491,TWh,8,3
+2526,EGY,2032,Electricity generation,113.0803877,TWh,9,3
+2527,EGY,2032,Electricity generation,0,TWh,7,3
+2528,EGY,2032,Electricity generation,0,TWh,4,3
+2529,EGY,2032,Installed capacity,17.30354933,GW,1,3
+2530,EGY,2032,Installed capacity,24.29493333,GW,2,3
+2531,EGY,2032,Installed capacity,2.862666667,GW,3,3
+2532,EGY,2032,Installed capacity,3.6,GW,6,3
+2533,EGY,2032,Installed capacity,0.069333333,GW,4,3
+2534,EGY,2032,Electricity demand,310.7756926,TWh,,3
+2535,EGY,2032,Total electricity generation,312.5565693,TWh,,3
+2536,EGY,2032,Renewable electricity share,51.90127112,%,,3
+2537,EGY,2032,Renewable installed capacity,44.53048267,GW,,3
+2538,EGY,2032,Renewable installed capacity share,44.79876034,%,,3
+2539,EGY,2032,Fossil thermal capacity,48.984,GW,,3
+2540,EGY,2032,Unspecified capacity,2.286666667,GW,,3
+2541,EGY,2032,Total installed capacity,99.40114933,GW,,3
+2542,EGY,2032,Total final energy consumption,2593309.64,TJ,,3
+2543,EGY,2032,Population,132453613.8,people,,3
+2544,EGY,2032,Real GDP,6.71E+11,constant 2015 USD,,3
+2545,EGY,2032,Final sector demand,918765.2156,TJ,,3
+2546,EGY,2032,Final sector demand,654480.982,TJ,,3
+2547,EGY,2032,Final sector demand,615764.675,TJ,,3
+2548,EGY,2032,Final sector demand,235631.6676,TJ,,3
+2549,EGY,2032,Final sector demand,63012.38665,TJ,,3
+2550,EGY,2032,Final sector demand,105653.7958,TJ,,3
+2551,EGY,2032,Fuel supply,60769.15922,TJ,7,3
+2552,EGY,2032,Fuel imports,60769.15922,TJ,7,3
+2553,EGY,2032,Fuel exports,0,TJ,7,3
+2554,EGY,2032,Territorial fossil CO2,5.502692946,Mt CO2,7,3
+2555,EGY,2032,Fuel supply,1464041.72,TJ,8,3
+2556,EGY,2032,Fuel imports,438072.007,TJ,8,3
+2557,EGY,2032,Fuel exports,244156.4536,TJ,8,3
+2558,EGY,2032,Primary production,1323093.167,TJ,8,3
+2559,EGY,2032,Territorial fossil CO2,96.86808069,Mt CO2,8,3
+2560,EGY,2032,Fuel supply,1303384.696,TJ,9,3
+2561,EGY,2032,Fuel imports,392276.3986,TJ,9,3
+2562,EGY,2032,Fuel exports,214212.4507,TJ,9,3
+2563,EGY,2032,Primary production,1125320.748,TJ,9,3
+2564,EGY,2032,Territorial fossil CO2,71.24088089,Mt CO2,9,3
+2565,EGY,2032,Biofuels and waste production proxy,144681.1868,TJ,,3
+2566,EGY,2032,Modeled direct combustion CO2 by sector,24.96510033,Mt CO2,,3
+2567,EGY,2032,Modeled direct combustion CO2 by sector,15.76441265,Mt CO2,,3
+2568,EGY,2032,Modeled direct combustion CO2 by sector,66.56255699,Mt CO2,,3
+2569,EGY,2032,Modeled direct combustion CO2 by sector,1.499540955,Mt CO2,,3
+2570,EGY,2032,Modeled direct combustion CO2 by sector,0.937753077,Mt CO2,,3
+2571,EGY,2032,Modeled direct combustion CO2 by sector,7.379244412,Mt CO2,,3
+2572,EGY,2032,Modeled direct combustion CO2 by sector,52.93195599,Mt CO2,,3
+2573,EGY,2032,Unallocated fossil CO2 reconciliation,3.57109013,Mt CO2,,3
+2574,EGY,2032,Total primary energy supply,3849296.486,TJ,,3
+2575,EGY,2032,Fossil fuel supply,2828195.575,TJ,,3
+2576,EGY,2032,Fossil share of energy supply,73.47305113,%,,3
+2577,EGY,2032,Renewable share of energy supply,18.93011323,%,,3
+2578,EGY,2032,Renewable final energy consumption,520174.6401,TJ,,3
+2579,EGY,2032,Renewable final energy share,20.05833133,%,,3
+2580,EGY,2032,Fossil final energy consumption,1680352.659,TJ,,3
+2581,EGY,2032,Energy self-sufficiency,90.13373841,%,,3
+2582,EGY,2032,Net fuel import dependency,11.24227926,%,,3
+2583,EGY,2032,Fuel import cost,12703798318,constant 2023 USD,,3
+2584,EGY,2032,Fuel export value,6164071584,constant 2023 USD,,3
+2585,EGY,2032,Fuel trade balance,-6539726734,constant 2023 USD,,3
+2586,EGY,2032,Gross fuel import savings vs BAU,16480285967,constant 2023 USD,,3
+2587,EGY,2032,Territorial fossil CO2 total,173.6116545,Mt CO2,,3
+2588,EGY,2032,Avoided fossil CO2 vs BAU,63.91847537,Mt CO2,,3
+2589,EGY,2032,Direct electricity carbon intensity,169.3516029,g CO2/kWh,,3
+2590,EGY,2032,Territorial fossil CO2 per final energy,66.94597971,kg CO2/GJ,,3
+2591,EGY,2033,Electricity generation,42.28612016,TWh,1,3
+2592,EGY,2033,Electricity generation,123.5098241,TWh,2,3
+2593,EGY,2033,Electricity generation,14.5683472,TWh,3,3
+2594,EGY,2033,Electricity generation,35.7408,TWh,6,3
+2595,EGY,2033,Electricity generation,9.083802234,TWh,8,3
+2596,EGY,2033,Electricity generation,98.29899929,TWh,9,3
+2597,EGY,2033,Electricity generation,0,TWh,7,3
+2598,EGY,2033,Electricity generation,0,TWh,4,3
+2599,EGY,2033,Installed capacity,19.30873067,GW,1,3
+2600,EGY,2033,Installed capacity,27.33306667,GW,2,3
+2601,EGY,2033,Installed capacity,2.867333333,GW,3,3
+2602,EGY,2033,Installed capacity,4.8,GW,6,3
+2603,EGY,2033,Installed capacity,0.060666667,GW,4,3
+2604,EGY,2033,Electricity demand,321.6447321,TWh,,3
+2605,EGY,2033,Total electricity generation,323.487893,TWh,,3
+2606,EGY,2033,Renewable electricity share,55.75611804,%,,3
+2607,EGY,2033,Renewable installed capacity,49.56979733,GW,,3
+2608,EGY,2033,Renewable installed capacity share,47.11101206,%,,3
+2609,EGY,2033,Fossil thermal capacity,48.236,GW,,3
+2610,EGY,2033,Unspecified capacity,2.613333333,GW,,3
+2611,EGY,2033,Total installed capacity,105.2191307,GW,,3
+2612,EGY,2033,Total final energy consumption,2613702.944,TJ,,3
+2613,EGY,2033,Population,134598588.6,people,,3
+2614,EGY,2033,Real GDP,6.99E+11,constant 2015 USD,,3
+2615,EGY,2033,Final sector demand,913703.7665,TJ,,3
+2616,EGY,2033,Final sector demand,661344.3169,TJ,,3
+2617,EGY,2033,Final sector demand,625854.7845,TJ,,3
+2618,EGY,2033,Final sector demand,243042.1754,TJ,,3
+2619,EGY,2033,Final sector demand,64696.84453,TJ,,3
+2620,EGY,2033,Final sector demand,105060.0296,TJ,,3
+2621,EGY,2033,Fuel supply,60427.64123,TJ,7,3
+2622,EGY,2033,Fuel imports,60427.64123,TJ,7,3
+2623,EGY,2033,Fuel exports,0,TJ,7,3
+2624,EGY,2033,Territorial fossil CO2,5.471768236,Mt CO2,7,3
+2625,EGY,2033,Fuel supply,1440723.738,TJ,8,3
+2626,EGY,2033,Fuel imports,421918.5392,TJ,8,3
+2627,EGY,2033,Fuel exports,242784.3132,TJ,8,3
+2628,EGY,2033,Primary production,1314556.512,TJ,8,3
+2629,EGY,2033,Territorial fossil CO2,95.32525024,Mt CO2,8,3
+2630,EGY,2033,Fuel supply,1216180.034,TJ,9,3
+2631,EGY,2033,Fuel imports,343254.1057,TJ,9,3
+2632,EGY,2033,Fuel exports,213008.5932,TJ,9,3
+2633,EGY,2033,Primary production,1085934.522,TJ,9,3
+2634,EGY,2033,Territorial fossil CO2,66.47441637,Mt CO2,9,3
+2635,EGY,2033,Biofuels and waste production proxy,143868.0897,TJ,,3
+2636,EGY,2033,Modeled direct combustion CO2 by sector,24.82479839,Mt CO2,,3
+2637,EGY,2033,Modeled direct combustion CO2 by sector,15.67581787,Mt CO2,,3
+2638,EGY,2033,Modeled direct combustion CO2 by sector,66.18848056,Mt CO2,,3
+2639,EGY,2033,Modeled direct combustion CO2 by sector,1.491113651,Mt CO2,,3
+2640,EGY,2033,Modeled direct combustion CO2 by sector,0.932482977,Mt CO2,,3
+2641,EGY,2033,Modeled direct combustion CO2 by sector,7.337773627,Mt CO2,,3
+2642,EGY,2033,Modeled direct combustion CO2 by sector,46.0129153,Mt CO2,,3
+2643,EGY,2033,Unallocated fossil CO2 reconciliation,4.808052479,Mt CO2,,3
+2644,EGY,2033,Total primary energy supply,3900410.589,TJ,,3
+2645,EGY,2033,Fossil fuel supply,2717331.414,TJ,,3
+2646,EGY,2033,Fossil share of energy supply,69.66782988,%,,3
+2647,EGY,2033,Renewable share of energy supply,20.33579596,%,,3
+2648,EGY,2033,Renewable final energy consumption,569766.8419,TJ,,3
+2649,EGY,2033,Renewable final energy share,21.7992195,%,,3
+2650,EGY,2033,Fossil final energy consumption,1670909.206,TJ,,3
+2651,EGY,2033,Energy self-sufficiency,91.87674291,%,,3
+2652,EGY,2033,Net fuel import dependency,9.481242327,%,,3
+2653,EGY,2033,Fuel import cost,11769782058,constant 2023 USD,,3
+2654,EGY,2033,Fuel export value,6129429977,constant 2023 USD,,3
+2655,EGY,2033,Fuel trade balance,-5640352081,constant 2023 USD,,3
+2656,EGY,2033,Gross fuel import savings vs BAU,19076906859,constant 2023 USD,,3
+2657,EGY,2033,Territorial fossil CO2 total,167.2714349,Mt CO2,,3
+2658,EGY,2033,Avoided fossil CO2 vs BAU,74.0527905,Mt CO2,,3
+2659,EGY,2033,Direct electricity carbon intensity,142.239992,g CO2/kWh,,3
+2660,EGY,2033,Territorial fossil CO2 per final energy,63.99787521,kg CO2/GJ,,3
+2661,EGY,2034,Electricity generation,46.67746728,TWh,1,3
+2662,EGY,2034,Electricity generation,137.2382256,TWh,2,3
+2663,EGY,2034,Electricity generation,14.5920576,TWh,3,3
+2664,EGY,2034,Electricity generation,35.7408,TWh,6,3
+2665,EGY,2034,Electricity generation,8.50604889,TWh,8,3
+2666,EGY,2034,Electricity generation,92.04692839,TWh,9,3
+2667,EGY,2034,Electricity generation,0,TWh,7,3
+2668,EGY,2034,Electricity generation,0,TWh,4,3
+2669,EGY,2034,Installed capacity,21.313912,GW,1,3
+2670,EGY,2034,Installed capacity,30.3712,GW,2,3
+2671,EGY,2034,Installed capacity,2.872,GW,3,3
+2672,EGY,2034,Installed capacity,4.8,GW,6,3
+2673,EGY,2034,Installed capacity,0.052,GW,4,3
+2674,EGY,2034,Electricity demand,332.8939044,TWh,,3
+2675,EGY,2034,Total electricity generation,334.8015277,TWh,,3
+2676,EGY,2034,Renewable electricity share,59.29117224,%,,3
+2677,EGY,2034,Renewable installed capacity,54.609112,GW,,3
+2678,EGY,2034,Renewable installed capacity share,49.71827009,%,,3
+2679,EGY,2034,Fossil thermal capacity,47.488,GW,,3
+2680,EGY,2034,Unspecified capacity,2.94,GW,,3
+2681,EGY,2034,Total installed capacity,109.837112,GW,,3
+2682,EGY,2034,Total final energy consumption,2635204.59,TJ,,3
+2683,EGY,2034,Population,136778299.5,people,,3
+2684,EGY,2034,Real GDP,7.28E+11,constant 2015 USD,,3
+2685,EGY,2034,Final sector demand,908674.3277,TJ,,3
+2686,EGY,2034,Final sector demand,668537.7567,TJ,,3
+2687,EGY,2034,Final sector demand,636362.1078,TJ,,3
+2688,EGY,2034,Final sector demand,250716.5247,TJ,,3
+2689,EGY,2034,Final sector demand,66443.13308,TJ,,3
+2690,EGY,2034,Final sector demand,104469.6003,TJ,,3
+2691,EGY,2034,Fuel supply,60088.04255,TJ,7,3
+2692,EGY,2034,Fuel imports,60088.04255,TJ,7,3
+2693,EGY,2034,Fuel exports,0,TJ,7,3
+2694,EGY,2034,Territorial fossil CO2,5.441017321,Mt CO2,7,3
+2695,EGY,2034,Fuel supply,1426546.87,TJ,8,3
+2696,EGY,2034,Fuel imports,414858.8174,TJ,8,3
+2697,EGY,2034,Fuel exports,241419.8841,TJ,8,3
+2698,EGY,2034,Primary production,1306074.937,TJ,8,3
+2699,EGY,2034,Territorial fossil CO2,94.38724008,Mt CO2,8,3
+2700,EGY,2034,Fuel supply,1177160.176,TJ,9,3
+2701,EGY,2034,Fuel imports,341044.8637,TJ,9,3
+2702,EGY,2034,Fuel exports,211811.5014,TJ,9,3
+2703,EGY,2034,Primary production,1047926.814,TJ,9,3
+2704,EGY,2034,Territorial fossil CO2,64.34165458,Mt CO2,9,3
+2705,EGY,2034,Biofuels and waste production proxy,143059.5622,TJ,,3
+2706,EGY,2034,Modeled direct combustion CO2 by sector,24.68528494,Mt CO2,,3
+2707,EGY,2034,Modeled direct combustion CO2 by sector,15.58772098,Mt CO2,,3
+2708,EGY,2034,Modeled direct combustion CO2 by sector,65.8165064,Mt CO2,,3
+2709,EGY,2034,Modeled direct combustion CO2 by sector,1.482733707,Mt CO2,,3
+2710,EGY,2034,Modeled direct combustion CO2 by sector,0.927242494,Mt CO2,,3
+2711,EGY,2034,Modeled direct combustion CO2 by sector,7.296535906,Mt CO2,,3
+2712,EGY,2034,Modeled direct combustion CO2 by sector,43.08637474,Mt CO2,,3
+2713,EGY,2034,Unallocated fossil CO2 reconciliation,5.287512808,Mt CO2,,3
+2714,EGY,2034,Total primary energy supply,3911382.189,TJ,,3
+2715,EGY,2034,Fossil fuel supply,2663795.089,TJ,,3
+2716,EGY,2034,Fossil share of energy supply,68.10367691,%,,3
+2717,EGY,2034,Renewable share of energy supply,21.9279892,%,,3
+2718,EGY,2034,Renewable final energy consumption,619361.3524,TJ,,3
+2719,EGY,2034,Renewable final energy share,23.50334979,%,,3
+2720,EGY,2034,Fossil final energy consumption,1661518.826,TJ,,3
+2721,EGY,2034,Energy self-sufficiency,92.07969656,%,,3
+2722,EGY,2034,Net fuel import dependency,9.274479473,%,,3
+2723,EGY,2034,Fuel import cost,11632802108,constant 2023 USD,,3
+2724,EGY,2034,Fuel export value,6094983054,constant 2023 USD,,3
+2725,EGY,2034,Fuel trade balance,-5537819054,constant 2023 USD,,3
+2726,EGY,2034,Gross fuel import savings vs BAU,20885161388,constant 2023 USD,,3
+2727,EGY,2034,Territorial fossil CO2 total,164.169912,Mt CO2,,3
+2728,EGY,2034,Avoided fossil CO2 vs BAU,81.06318139,Mt CO2,,3
+2729,EGY,2034,Direct electricity carbon intensity,128.6922883,g CO2/kWh,,3
+2730,EGY,2034,Territorial fossil CO2 per final energy,62.29873484,kg CO2/GJ,,3
+2731,EGY,2035,Electricity generation,51.0688144,TWh,1,3
+2732,EGY,2035,Electricity generation,150.9666271,TWh,2,3
+2733,EGY,2035,Electricity generation,14.615768,TWh,3,3
+2734,EGY,2035,Electricity generation,35.7408,TWh,6,3
+2735,EGY,2035,Electricity generation,7.961767357,TWh,8,3
+2736,EGY,2035,Electricity generation,86.15706766,TWh,9,3
+2737,EGY,2035,Electricity generation,0,TWh,7,3
+2738,EGY,2035,Electricity generation,0,TWh,4,3
+2739,EGY,2035,Installed capacity,23.31909333,GW,1,3
+2740,EGY,2035,Installed capacity,33.40933333,GW,2,3
+2741,EGY,2035,Installed capacity,2.876666667,GW,3,3
+2742,EGY,2035,Installed capacity,4.8,GW,6,3
+2743,EGY,2035,Installed capacity,0.043333333,GW,4,3
+2744,EGY,2035,Electricity demand,344.5365041,TWh,,3
+2745,EGY,2035,Total electricity generation,346.5108445,TWh,,3
+2746,EGY,2035,Renewable electricity share,62.52364476,%,,3
+2747,EGY,2035,Renewable installed capacity,59.64842667,GW,,3
+2748,EGY,2035,Renewable installed capacity share,52.11513523,%,,3
+2749,EGY,2035,Fossil thermal capacity,46.74,GW,,3
+2750,EGY,2035,Unspecified capacity,3.266666667,GW,,3
+2751,EGY,2035,Total installed capacity,114.4550933,GW,,3
+2752,EGY,2035,Total final energy consumption,2657851.119,TJ,,3
+2753,EGY,2035,Population,138993309,people,,3
+2754,EGY,2035,Real GDP,7.58E+11,constant 2015 USD,,3
+2755,EGY,2035,Final sector demand,903676.8439,TJ,,3
+2756,EGY,2035,Final sector demand,676072.3402,TJ,,3
+2757,EGY,2035,Final sector demand,647300.875,TJ,,3
+2758,EGY,2035,Final sector demand,258663.9169,TJ,,3
+2759,EGY,2035,Final sector demand,68253.39836,TJ,,3
+2760,EGY,2035,Final sector demand,103882.4892,TJ,,3
+2761,EGY,2035,Fuel supply,59750.35239,TJ,7,3
+2762,EGY,2035,Fuel imports,59750.35239,TJ,7,3
+2763,EGY,2035,Fuel exports,0,TJ,7,3
+2764,EGY,2035,Territorial fossil CO2,5.410439223,Mt CO2,7,3
+2765,EGY,2035,Fuel supply,1412798.582,TJ,8,3
+2766,EGY,2035,Fuel imports,408180.6205,TJ,8,3
+2767,EGY,2035,Fuel exports,240063.123,TJ,8,3
+2768,EGY,2035,Primary production,1297648.085,TJ,8,3
+2769,EGY,2035,Territorial fossil CO2,93.47758688,Mt CO2,8,3
+2770,EGY,2035,Fuel supply,1140206.545,TJ,9,3
+2771,EGY,2035,Fuel imports,339578.3071,TJ,9,3
+2772,EGY,2035,Fuel exports,210621.1371,TJ,9,3
+2773,EGY,2035,Primary production,1011249.375,TJ,9,3
+2774,EGY,2035,Territorial fossil CO2,62.32182941,Mt CO2,9,3
+2775,EGY,2035,Biofuels and waste production proxy,142255.5785,TJ,,3
+2776,EGY,2035,Modeled direct combustion CO2 by sector,24.54655554,Mt CO2,,3
+2777,EGY,2035,Modeled direct combustion CO2 by sector,15.50011919,Mt CO2,,3
+2778,EGY,2035,Modeled direct combustion CO2 by sector,65.44662272,Mt CO2,,3
+2779,EGY,2035,Modeled direct combustion CO2 by sector,1.474400858,Mt CO2,,3
+2780,EGY,2035,Modeled direct combustion CO2 by sector,0.922031463,Mt CO2,,3
+2781,EGY,2035,Modeled direct combustion CO2 by sector,7.255529937,Mt CO2,,3
+2782,EGY,2035,Modeled direct combustion CO2 by sector,40.32938164,Mt CO2,,3
+2783,EGY,2035,Unallocated fossil CO2 reconciliation,5.735214158,Mt CO2,,3
+2784,EGY,2035,Total primary energy supply,3924855.049,TJ,,3
+2785,EGY,2035,Fossil fuel supply,2612755.48,TJ,,3
+2786,EGY,2035,Fossil share of energy supply,66.56947702,%,,3
+2787,EGY,2035,Renewable share of energy supply,23.49640741,%,,3
+2788,EGY,2035,Renewable final energy consumption,668958.1586,TJ,,3
+2789,EGY,2035,Renewable final energy share,25.16913584,%,,3
+2790,EGY,2035,Fossil final energy consumption,1652181.218,TJ,,3
+2791,EGY,2035,Energy self-sufficiency,92.25810849,%,,3
+2792,EGY,2035,Net fuel import dependency,9.09141906,%,,3
+2793,EGY,2035,Fuel import cost,11511876141,constant 2023 USD,,3
+2794,EGY,2035,Fuel export value,6060729719,constant 2023 USD,,3
+2795,EGY,2035,Fuel trade balance,-5451146421,constant 2023 USD,,3
+2796,EGY,2035,Gross fuel import savings vs BAU,22687612712,constant 2023 USD,,3
+2797,EGY,2035,Territorial fossil CO2 total,161.2098555,Mt CO2,,3
+2798,EGY,2035,Avoided fossil CO2 vs BAU,88.05039313,Mt CO2,,3
+2799,EGY,2035,Direct electricity carbon intensity,116.3870692,g CO2/kWh,,3
+2800,EGY,2035,Territorial fossil CO2 per final energy,60.65420834,kg CO2/GJ,,3
+2801,EGY,2036,Electricity generation,55.46016152,TWh,1,3
+2802,EGY,2036,Electricity generation,164.6950286,TWh,2,3
+2803,EGY,2036,Electricity generation,14.6394784,TWh,3,3
+2804,EGY,2036,Electricity generation,35.7408,TWh,6,3
+2805,EGY,2036,Electricity generation,7.452128276,TWh,8,3
+2806,EGY,2036,Electricity generation,80.64208502,TWh,9,3
+2807,EGY,2036,Electricity generation,0,TWh,7,3
+2808,EGY,2036,Electricity generation,0,TWh,4,3
+2809,EGY,2036,Installed capacity,25.32427467,GW,1,3
+2810,EGY,2036,Installed capacity,36.44746667,GW,2,3
+2811,EGY,2036,Installed capacity,2.881333333,GW,3,3
+2812,EGY,2036,Installed capacity,4.8,GW,6,3
+2813,EGY,2036,Installed capacity,0.034666667,GW,4,3
+2814,EGY,2036,Electricity demand,356.586291,TWh,,3
+2815,EGY,2036,Total electricity generation,358.6296818,TWh,,3
+2816,EGY,2036,Renewable electricity share,65.46994865,%,,3
+2817,EGY,2036,Renewable installed capacity,64.68774133,GW,,3
+2818,EGY,2036,Renewable installed capacity share,54.32608633,%,,3
+2819,EGY,2036,Fossil thermal capacity,45.992,GW,,3
+2820,EGY,2036,Unspecified capacity,3.593333333,GW,,3
+2821,EGY,2036,Total installed capacity,119.0730747,GW,,3
+2822,EGY,2036,Total final energy consumption,2681680.365,TJ,,3
+2823,EGY,2036,Population,141244188.6,people,,3
+2824,EGY,2036,Real GDP,7.90E+11,constant 2015 USD,,3
+2825,EGY,2036,Final sector demand,898711.2645,TJ,,3
+2826,EGY,2036,Final sector demand,683959.4953,TJ,,3
+2827,EGY,2036,Final sector demand,658685.816,TJ,,3
+2828,EGY,2036,Final sector demand,266893.8751,TJ,,3
+2829,EGY,2036,Final sector demand,70129.86157,TJ,,3
+2830,EGY,2036,Final sector demand,103298.6777,TJ,,3
+2831,EGY,2036,Fuel supply,59414.56002,TJ,7,3
+2832,EGY,2036,Fuel imports,59414.56002,TJ,7,3
+2833,EGY,2036,Fuel exports,0,TJ,7,3
+2834,EGY,2036,Territorial fossil CO2,5.380032972,Mt CO2,7,3
+2835,EGY,2036,Fuel supply,1399492.151,TJ,8,3
+2836,EGY,2036,Fuel imports,401897.535,TJ,8,3
+2837,EGY,2036,Fuel exports,238713.9868,TJ,8,3
+2838,EGY,2036,Primary production,1289275.603,TJ,8,3
+2839,EGY,2036,Territorial fossil CO2,92.59716906,Mt CO2,8,3
+2840,EGY,2036,Fuel supply,1105390.558,TJ,9,3
+2841,EGY,2036,Fuel imports,338972.3739,TJ,9,3
+2842,EGY,2036,Fuel exports,209437.4625,TJ,9,3
+2843,EGY,2036,Primary production,975855.6471,TJ,9,3
+2844,EGY,2036,Territorial fossil CO2,60.41884438,Mt CO2,9,3
+2845,EGY,2036,Biofuels and waste production proxy,141456.1131,TJ,,3
+2846,EGY,2036,Modeled direct combustion CO2 by sector,24.40860579,Mt CO2,,3
+2847,EGY,2036,Modeled direct combustion CO2 by sector,15.41300972,Mt CO2,,3
+2848,EGY,2036,Modeled direct combustion CO2 by sector,65.07881775,Mt CO2,,3
+2849,EGY,2036,Modeled direct combustion CO2 by sector,1.466114839,Mt CO2,,3
+2850,EGY,2036,Modeled direct combustion CO2 by sector,0.916849718,Mt CO2,,3
+2851,EGY,2036,Modeled direct combustion CO2 by sector,7.214754419,Mt CO2,,3
+2852,EGY,2036,Modeled direct combustion CO2 by sector,37.74786574,Mt CO2,,3
+2853,EGY,2036,Unallocated fossil CO2 reconciliation,6.150028429,Mt CO2,,3
+2854,EGY,2036,Total primary energy supply,3940913.826,TJ,,3
+2855,EGY,2036,Fossil fuel supply,2564297.27,TJ,,3
+2856,EGY,2036,Fossil share of energy supply,65.06859533,%,,3
+2857,EGY,2036,Renewable share of energy supply,25.03776949,%,,3
+2858,EGY,2036,Renewable final energy consumption,718557.2476,TJ,,3
+2859,EGY,2036,Renewable final energy share,26.79503706,%,,3
+2860,EGY,2036,Fossil final energy consumption,1642896.087,TJ,,3
+2861,EGY,2036,Energy self-sufficiency,92.4087145,%,,3
+2862,EGY,2036,Net fuel import dependency,8.93531387,%,,3
+2863,EGY,2036,Fuel import cost,11408879021,constant 2023 USD,,3
+2864,EGY,2036,Fuel export value,6026668886,constant 2023 USD,,3
+2865,EGY,2036,Fuel trade balance,-5382210135,constant 2023 USD,,3
+2866,EGY,2036,Gross fuel import savings vs BAU,24483970803,constant 2023 USD,,3
+2867,EGY,2036,Territorial fossil CO2 total,158.3960464,Mt CO2,,3
+2868,EGY,2036,Avoided fossil CO2 vs BAU,95.01327078,Mt CO2,,3
+2869,EGY,2036,Direct electricity carbon intensity,105.2558326,g CO2/kWh,,3
+2870,EGY,2036,Territorial fossil CO2 per final energy,59.06596791,kg CO2/GJ,,3
+2871,EGY,2037,Electricity generation,59.85150864,TWh,1,3
+2872,EGY,2037,Electricity generation,178.4234301,TWh,2,3
+2873,EGY,2037,Electricity generation,14.6631888,TWh,3,3
+2874,EGY,2037,Electricity generation,35.7408,TWh,6,3
+2875,EGY,2037,Electricity generation,6.978343228,TWh,8,3
+2876,EGY,2037,Electricity generation,75.5150914,TWh,9,3
+2877,EGY,2037,Electricity generation,0,TWh,7,3
+2878,EGY,2037,Electricity generation,0,TWh,4,3
+2879,EGY,2037,Installed capacity,27.329456,GW,1,3
+2880,EGY,2037,Installed capacity,39.4856,GW,2,3
+2881,EGY,2037,Installed capacity,2.886,GW,3,3
+2882,EGY,2037,Installed capacity,4.8,GW,6,3
+2883,EGY,2037,Installed capacity,0.026,GW,4,3
+2884,EGY,2037,Electricity demand,369.057506,TWh,,3
+2885,EGY,2037,Total electricity generation,371.1723621,TWh,,3
+2886,EGY,2037,Renewable electricity share,68.14573317,%,,3
+2887,EGY,2037,Renewable installed capacity,69.727056,GW,,3
+2888,EGY,2037,Renewable installed capacity share,56.37194657,%,,3
+2889,EGY,2037,Fossil thermal capacity,45.244,GW,,3
+2890,EGY,2037,Unspecified capacity,3.92,GW,,3
+2891,EGY,2037,Total installed capacity,123.691056,GW,,3
+2892,EGY,2037,Total final energy consumption,2706731.497,TJ,,3
+2893,EGY,2037,Population,143531519.4,people,,3
+2894,EGY,2037,Real GDP,8.23E+11,constant 2015 USD,,3
+2895,EGY,2037,Final sector demand,893777.5439,TJ,,3
+2896,EGY,2037,Final sector demand,692211.0523,TJ,,3
+2897,EGY,2037,Final sector demand,670532.1778,TJ,,3
+2898,EGY,2037,Final sector demand,275416.2559,TJ,,3
+2899,EGY,2037,Final sector demand,72074.82171,TJ,,3
+2900,EGY,2037,Final sector demand,102718.1471,TJ,,3
+2901,EGY,2037,Fuel supply,59080.65478,TJ,7,3
+2902,EGY,2037,Fuel imports,59080.65478,TJ,7,3
+2903,EGY,2037,Fuel exports,0,TJ,7,3
+2904,EGY,2037,Territorial fossil CO2,5.349797602,Mt CO2,7,3
+2905,EGY,2037,Fuel supply,1386641.328,TJ,8,3
+2906,EGY,2037,Fuel imports,396023.6192,TJ,8,3
+2907,EGY,2037,Fuel exports,237372.4326,TJ,8,3
+2908,EGY,2037,Primary production,1280957.141,TJ,8,3
+2909,EGY,2037,Territorial fossil CO2,91.74689641,Mt CO2,8,3
+2910,EGY,2037,Fuel supply,1072786.135,TJ,9,3
+2911,EGY,2037,Fuel imports,339345.8754,TJ,9,3
+2912,EGY,2037,Fuel exports,208260.4402,TJ,9,3
+2913,EGY,2037,Primary production,941700.6994,TJ,9,3
+2914,EGY,2037,Territorial fossil CO2,58.63673977,Mt CO2,9,3
+2915,EGY,2037,Biofuels and waste production proxy,140661.1407,TJ,,3
+2916,EGY,2037,Modeled direct combustion CO2 by sector,24.27143131,Mt CO2,,3
+2917,EGY,2037,Modeled direct combustion CO2 by sector,15.32638979,Mt CO2,,3
+2918,EGY,2037,Modeled direct combustion CO2 by sector,64.71307981,Mt CO2,,3
+2919,EGY,2037,Modeled direct combustion CO2 by sector,1.457875387,Mt CO2,,3
+2920,EGY,2037,Modeled direct combustion CO2 by sector,0.911697093,Mt CO2,,3
+2921,EGY,2037,Modeled direct combustion CO2 by sector,7.174208056,Mt CO2,,3
+2922,EGY,2037,Modeled direct combustion CO2 by sector,35.34796417,Mt CO2,,3
+2923,EGY,2037,Unallocated fossil CO2 reconciliation,6.530788165,Mt CO2,,3
+2924,EGY,2037,Total primary energy supply,3959646.153,TJ,,3
+2925,EGY,2037,Fossil fuel supply,2518508.117,TJ,,3
+2926,EGY,2037,Fossil share of energy supply,63.60437321,%,,3
+2927,EGY,2037,Renewable share of energy supply,26.54879651,%,,3
+2928,EGY,2037,Renewable final energy consumption,768158.6066,TJ,,3
+2929,EGY,2037,Renewable final energy share,28.37956433,%,,3
+2930,EGY,2037,Fossil final energy consumption,1633663.138,TJ,,3
+2931,EGY,2037,Energy self-sufficiency,92.52836579,%,,3
+2932,EGY,2037,Net fuel import dependency,8.809304245,%,,3
+2933,EGY,2037,Fuel import cost,11325704789,constant 2023 USD,,3
+2934,EGY,2037,Fuel export value,5992799472,constant 2023 USD,,3
+2935,EGY,2037,Fuel trade balance,-5332905317,constant 2023 USD,,3
+2936,EGY,2037,Gross fuel import savings vs BAU,26273932210,constant 2023 USD,,3
+2937,EGY,2037,Territorial fossil CO2 total,155.7334338,Mt CO2,,3
+2938,EGY,2037,Avoided fossil CO2 vs BAU,101.9506062,Mt CO2,,3
+2939,EGY,2037,Direct electricity carbon intensity,95.23328721,g CO2/kWh,,3
+2940,EGY,2037,Territorial fossil CO2 per final energy,57.53560482,kg CO2/GJ,,3
+2941,EGY,2038,Electricity generation,64.24285576,TWh,1,3
+2942,EGY,2038,Electricity generation,192.1518316,TWh,2,3
+2943,EGY,2038,Electricity generation,14.6868992,TWh,3,3
+2944,EGY,2038,Electricity generation,35.7408,TWh,6,3
+2945,EGY,2038,Electricity generation,6.541666169,TWh,8,3
+2946,EGY,2038,Electricity generation,70.7896563,TWh,9,3
+2947,EGY,2038,Electricity generation,0,TWh,7,3
+2948,EGY,2038,Electricity generation,0,TWh,4,3
+2949,EGY,2038,Installed capacity,29.33463733,GW,1,3
+2950,EGY,2038,Installed capacity,42.52373333,GW,2,3
+2951,EGY,2038,Installed capacity,2.890666667,GW,3,3
+2952,EGY,2038,Installed capacity,4.8,GW,6,3
+2953,EGY,2038,Installed capacity,0.017333333,GW,4,3
+2954,EGY,2038,Electricity demand,381.9648881,TWh,,3
+2955,EGY,2038,Total electricity generation,384.153709,TWh,,3
+2956,EGY,2038,Renewable electricity share,70.56591676,%,,3
+2957,EGY,2038,Renewable installed capacity,74.76637067,GW,,3
+2958,EGY,2038,Renewable installed capacity share,58.27054136,%,,3
+2959,EGY,2038,Fossil thermal capacity,44.496,GW,,3
+2960,EGY,2038,Unspecified capacity,4.246666667,GW,,3
+2961,EGY,2038,Total installed capacity,128.3090373,GW,,3
+2962,EGY,2038,Total final energy consumption,2733045.066,TJ,,3
+2963,EGY,2038,Population,145855891.6,people,,3
+2964,EGY,2038,Real GDP,8.58E+11,constant 2015 USD,,3
+2965,EGY,2038,Final sector demand,888875.6413,TJ,,3
+2966,EGY,2038,Final sector demand,700839.258,TJ,,3
+2967,EGY,2038,Final sector demand,682855.7425,TJ,,3
+2968,EGY,2038,Final sector demand,284241.2607,TJ,,3
+2969,EGY,2038,Final sector demand,74090.65823,TJ,,3
+2970,EGY,2038,Final sector demand,102140.879,TJ,,3
+2971,EGY,2038,Fuel supply,58748.62606,TJ,7,3
+2972,EGY,2038,Fuel imports,58748.62606,TJ,7,3
+2973,EGY,2038,Fuel exports,0,TJ,7,3
+2974,EGY,2038,Territorial fossil CO2,5.319732153,Mt CO2,7,3
+2975,EGY,2038,Fuel supply,1374260.352,TJ,8,3
+2976,EGY,2038,Fuel imports,390573.4198,TJ,8,3
+2977,EGY,2038,Fuel exports,236038.4178,TJ,8,3
+2978,EGY,2038,Primary production,1272692.35,TJ,8,3
+2979,EGY,2038,Territorial fossil CO2,90.92771119,Mt CO2,8,3
+2980,EGY,2038,Fuel supply,1042469.783,TJ,9,3
+2981,EGY,2038,Fuel imports,340818.6404,TJ,9,3
+2982,EGY,2038,Fuel exports,207090.0326,TJ,9,3
+2983,EGY,2038,Primary production,908741.1749,TJ,9,3
+2984,EGY,2038,Territorial fossil CO2,56.97969744,Mt CO2,9,3
+2985,EGY,2038,Biofuels and waste production proxy,139870.6359,TJ,,3
+2986,EGY,2038,Modeled direct combustion CO2 by sector,24.13502774,Mt CO2,,3
+2987,EGY,2038,Modeled direct combustion CO2 by sector,15.24025667,Mt CO2,,3
+2988,EGY,2038,Modeled direct combustion CO2 by sector,64.3493973,Mt CO2,,3
+2989,EGY,2038,Modeled direct combustion CO2 by sector,1.44968224,Mt CO2,,3
+2990,EGY,2038,Modeled direct combustion CO2 by sector,0.906573426,Mt CO2,,3
+2991,EGY,2038,Modeled direct combustion CO2 by sector,7.13388956,Mt CO2,,3
+2992,EGY,2038,Modeled direct combustion CO2 by sector,33.13602868,Mt CO2,,3
+2993,EGY,2038,Unallocated fossil CO2 reconciliation,6.876285178,Mt CO2,,3
+2994,EGY,2038,Total primary energy supply,3981142.745,TJ,,3
+2995,EGY,2038,Fossil fuel supply,2475478.761,TJ,,3
+2996,EGY,2038,Fossil share of energy supply,62.18010556,%,,3
+2997,EGY,2038,Renewable share of energy supply,28.02623314,%,,3
+2998,EGY,2038,Renewable final energy consumption,817762.2228,TJ,,3
+2999,EGY,2038,Renewable final energy share,29.92128571,%,,3
+3000,EGY,2038,Fossil final energy consumption,1624482.077,TJ,,3
+3001,EGY,2038,Energy self-sufficiency,92.61404941,%,,3
+3002,EGY,2038,Net fuel import dependency,8.716397731,%,,3
+3003,EGY,2038,Fuel import cost,11264268955,constant 2023 USD,,3
+3004,EGY,2038,Fuel export value,5959120401,constant 2023 USD,,3
+3005,EGY,2038,Fuel trade balance,-5305148554,constant 2023 USD,,3
+3006,EGY,2038,Gross fuel import savings vs BAU,28057179494,constant 2023 USD,,3
+3007,EGY,2038,Territorial fossil CO2 total,153.2271408,Mt CO2,,3
+3008,EGY,2038,Avoided fossil CO2 vs BAU,108.8611358,Mt CO2,,3
+3009,EGY,2038,Direct electricity carbon intensity,86.25721398,g CO2/kWh,,3
+3010,EGY,2038,Territorial fossil CO2 per final energy,56.06462283,kg CO2/GJ,,3
+3011,EGY,2039,Electricity generation,68.63420288,TWh,1,3
+3012,EGY,2039,Electricity generation,205.8802331,TWh,2,3
+3013,EGY,2039,Electricity generation,14.7106096,TWh,3,3
+3014,EGY,2039,Electricity generation,35.7408,TWh,6,3
+3015,EGY,2039,Electricity generation,6.14339491,TWh,8,3
+3016,EGY,2039,Electricity generation,66.47982379,TWh,9,3
+3017,EGY,2039,Electricity generation,0,TWh,7,3
+3018,EGY,2039,Electricity generation,0,TWh,4,3
+3019,EGY,2039,Installed capacity,31.33981867,GW,1,3
+3020,EGY,2039,Installed capacity,45.56186667,GW,2,3
+3021,EGY,2039,Installed capacity,2.895333333,GW,3,3
+3022,EGY,2039,Installed capacity,4.8,GW,6,3
+3023,EGY,2039,Installed capacity,0.008666667,GW,4,3
+3024,EGY,2039,Electricity demand,395.3236917,TWh,,3
+3025,EGY,2039,Total electricity generation,397.5890643,TWh,,3
+3026,EGY,2039,Renewable electricity share,72.74471849,%,,3
+3027,EGY,2039,Renewable installed capacity,79.80568533,GW,,3
+3028,EGY,2039,Renewable installed capacity share,60.03721902,%,,3
+3029,EGY,2039,Fossil thermal capacity,43.748,GW,,3
+3030,EGY,2039,Unspecified capacity,4.573333333,GW,,3
+3031,EGY,2039,Total installed capacity,132.9270187,GW,,3
+3032,EGY,2039,Total final energy consumption,2760663.052,TJ,,3
+3033,EGY,2039,Population,148217905,people,,3
+3034,EGY,2039,Real GDP,8.93E+11,constant 2015 USD,,3
+3035,EGY,2039,Final sector demand,884005.5208,TJ,,3
+3036,EGY,2039,Final sector demand,709856.7904,TJ,,3
+3037,EGY,2039,Final sector demand,695672.8465,TJ,,3
+3038,EGY,2039,Final sector demand,293379.4478,TJ,,3
+3039,EGY,2039,Final sector demand,76179.83394,TJ,,3
+3040,EGY,2039,Final sector demand,101566.8551,TJ,,3
+3041,EGY,2039,Fuel supply,58418.46331,TJ,7,3
+3042,EGY,2039,Fuel imports,58418.46331,TJ,7,3
+3043,EGY,2039,Fuel exports,0,TJ,7,3
+3044,EGY,2039,Territorial fossil CO2,5.289835668,Mt CO2,7,3
+3045,EGY,2039,Fuel supply,1362363.973,TJ,8,3
+3046,EGY,2039,Fuel imports,385561.9892,TJ,8,3
+3047,EGY,2039,Fuel exports,234711.9001,TJ,8,3
+3048,EGY,2039,Primary production,1264480.884,TJ,8,3
+3049,EGY,2039,Territorial fossil CO2,90.14058922,Mt CO2,8,3
+3050,EGY,2039,Fuel supply,1014520.692,TJ,9,3
+3051,EGY,2039,Fuel imports,343511.661,TJ,9,3
+3052,EGY,2039,Fuel exports,205926.2025,TJ,9,3
+3053,EGY,2039,Primary production,876935.2338,TJ,9,3
+3054,EGY,2039,Territorial fossil CO2,55.45204575,Mt CO2,9,3
+3055,EGY,2039,Biofuels and waste production proxy,139084.5737,TJ,,3
+3056,EGY,2039,Modeled direct combustion CO2 by sector,23.99939075,Mt CO2,,3
+3057,EGY,2039,Modeled direct combustion CO2 by sector,15.1546076,Mt CO2,,3
+3058,EGY,2039,Modeled direct combustion CO2 by sector,63.98775865,Mt CO2,,3
+3059,EGY,2039,Modeled direct combustion CO2 by sector,1.441535137,Mt CO2,,3
+3060,EGY,2039,Modeled direct combustion CO2 by sector,0.901478553,Mt CO2,,3
+3061,EGY,2039,Modeled direct combustion CO2 by sector,7.093797651,Mt CO2,,3
+3062,EGY,2039,Modeled direct combustion CO2 by sector,31.11863319,Mt CO2,,3
+3063,EGY,2039,Unallocated fossil CO2 reconciliation,7.18526912,Mt CO2,,3
+3064,EGY,2039,Total primary energy supply,4005497.503,TJ,,3
+3065,EGY,2039,Fossil fuel supply,2435303.129,TJ,,3
+3066,EGY,2039,Fossil share of energy supply,60.79901753,%,,3
+3067,EGY,2039,Renewable share of energy supply,29.46686989,%,,3
+3068,EGY,2039,Renewable final energy consumption,867368.0835,TJ,,3
+3069,EGY,2039,Renewable final energy share,31.41883189,%,,3
+3070,EGY,2039,Fossil final energy consumption,1615352.613,TJ,,3
+3071,EGY,2039,Energy self-sufficiency,92.66290865,%,,3
+3072,EGY,2039,Net fuel import dependency,8.659448934,%,,3
+3073,EGY,2039,Fuel import cost,11226510823,constant 2023 USD,,3
+3074,EGY,2039,Fuel export value,5925630604,constant 2023 USD,,3
+3075,EGY,2039,Fuel trade balance,-5300880219,constant 2023 USD,,3
+3076,EGY,2039,Gross fuel import savings vs BAU,29833380655,constant 2023 USD,,3
+3077,EGY,2039,Territorial fossil CO2 total,150.8824706,Mt CO2,,3
+3078,EGY,2039,Avoided fossil CO2 vs BAU,115.7435383,Mt CO2,,3
+3079,EGY,2039,Direct electricity carbon intensity,78.26833276,g CO2/kWh,,3
+3080,EGY,2039,Territorial fossil CO2 per final energy,54.65443185,kg CO2/GJ,,3
+3081,EGY,2040,Electricity generation,73.02555,TWh,1,3
+3082,EGY,2040,Electricity generation,219.6086346,TWh,2,3
+3083,EGY,2040,Electricity generation,14.73432,TWh,3,3
+3084,EGY,2040,Electricity generation,35.7408,TWh,6,3
+3085,EGY,2040,Electricity generation,5.784872652,TWh,8,3
+3086,EGY,2040,Electricity generation,62.60012912,TWh,9,3
+3087,EGY,2040,Electricity generation,0,TWh,7,3
+3088,EGY,2040,Electricity generation,0,TWh,4,3
+3089,EGY,2040,Installed capacity,33.345,GW,1,3
+3090,EGY,2040,Installed capacity,48.6,GW,2,3
+3091,EGY,2040,Installed capacity,2.9,GW,3,3
+3092,EGY,2040,Installed capacity,4.8,GW,6,3
+3093,EGY,2040,Installed capacity,0,GW,4,3
+3094,EGY,2040,Electricity demand,409.1497049,TWh,,3
+3095,EGY,2040,Total electricity generation,411.4943064,TWh,,3
+3096,EGY,2040,Renewable electricity share,74.69568833,%,,3
+3097,EGY,2040,Renewable installed capacity,84.845,GW,,3
+3098,EGY,2040,Renewable installed capacity share,61.68526664,%,,3
+3099,EGY,2040,Fossil thermal capacity,43,GW,,3
+3100,EGY,2040,Unspecified capacity,4.9,GW,,3
+3101,EGY,2040,Total installed capacity,137.545,GW,,3
+3102,EGY,2040,Total final energy consumption,2789628.918,TJ,,3
+3103,EGY,2040,Population,150618169.3,people,,3
+3104,EGY,2040,Real GDP,9.31E+11,constant 2015 USD,,3
+3105,EGY,2040,Final sector demand,879167.152,TJ,,3
+3106,EGY,2040,Final sector demand,719276.7737,TJ,,3
+3107,EGY,2040,Final sector demand,709000.3993,TJ,,3
+3108,EGY,2040,Final sector demand,302841.7449,TJ,,3
+3109,EGY,2040,Final sector demand,78344.89784,TJ,,3
+3110,EGY,2040,Final sector demand,100996.0572,TJ,,3
+3111,EGY,2040,Fuel supply,58090.15606,TJ,7,3
+3112,EGY,2040,Fuel imports,58090.15606,TJ,7,3
+3113,EGY,2040,Fuel exports,0,TJ,7,3
+3114,EGY,2040,Territorial fossil CO2,5.2601072,Mt CO2,7,3
+3115,EGY,2040,Fuel supply,1350967.464,TJ,8,3
+3116,EGY,2040,Fuel imports,381004.903,TJ,8,3
+3117,EGY,2040,Fuel exports,233392.8374,TJ,8,3
+3118,EGY,2040,Primary production,1256322.399,TJ,8,3
+3119,EGY,2040,Territorial fossil CO2,89.38654109,Mt CO2,8,3
+3120,EGY,2040,Fuel supply,989020.8267,TJ,9,3
+3121,EGY,2040,Fuel imports,347547.2392,TJ,9,3
+3122,EGY,2040,Fuel exports,204768.9132,TJ,9,3
+3123,EGY,2040,Primary production,846242.5006,TJ,9,3
+3124,EGY,2040,Territorial fossil CO2,54.05826471,Mt CO2,9,3
+3125,EGY,2040,Biofuels and waste production proxy,138302.9291,TJ,,3
+3126,EGY,2040,Modeled direct combustion CO2 by sector,23.86451602,Mt CO2,,3
+3127,EGY,2040,Modeled direct combustion CO2 by sector,15.06943987,Mt CO2,,3
+3128,EGY,2040,Modeled direct combustion CO2 by sector,63.62815238,Mt CO2,,3
+3129,EGY,2040,Modeled direct combustion CO2 by sector,1.433433821,Mt CO2,,3
+3130,EGY,2040,Modeled direct combustion CO2 by sector,0.896412313,Mt CO2,,3
+3131,EGY,2040,Modeled direct combustion CO2 by sector,7.053931056,Mt CO2,,3
+3132,EGY,2040,Modeled direct combustion CO2 by sector,29.30258151,Mt CO2,,3
+3133,EGY,2040,Unallocated fossil CO2 reconciliation,7.456446009,Mt CO2,,3
+3134,EGY,2040,Total primary energy supply,4032807.629,TJ,,3
+3135,EGY,2040,Fossil fuel supply,2398078.447,TJ,,3
+3136,EGY,2040,Fossil share of energy supply,59.46424099,%,,3
+3137,EGY,2040,Renewable share of energy supply,30.86756573,%,,3
+3138,EGY,2040,Renewable final energy consumption,916976.1761,TJ,,3
+3139,EGY,2040,Renewable final energy share,32.87090158,%,,3
+3140,EGY,2040,Fossil final energy consumption,1606274.456,TJ,,3
+3141,EGY,2040,Energy self-sufficiency,92.67226273,%,,3
+3142,EGY,2040,Net fuel import dependency,8.641139865,%,,3
+3143,EGY,2040,Fuel import cost,11214395833,constant 2023 USD,,3
+3144,EGY,2040,Fuel export value,5892329018,constant 2023 USD,,3
+3145,EGY,2040,Fuel trade balance,-5322066815,constant 2023 USD,,3
+3146,EGY,2040,Gross fuel import savings vs BAU,31602188526,constant 2023 USD,,3
+3147,EGY,2040,Territorial fossil CO2 total,148.704913,Mt CO2,,3
+3148,EGY,2040,Avoided fossil CO2 vs BAU,122.5964324,Mt CO2,,3
+3149,EGY,2040,Direct electricity carbon intensity,71.21017486,g CO2/kWh,,3
+3150,EGY,2040,Territorial fossil CO2 per final energy,53.30634194,kg CO2/GJ,,3

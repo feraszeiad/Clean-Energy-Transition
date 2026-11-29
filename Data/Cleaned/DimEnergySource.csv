@@ -1,0 +1,15 @@
+EnergySourceID,EnergySourceName,EnergyGroup,Primary or Secondary,DefaultUnit
+1,Solar Energy,Renewable,Primary,TJ
+2,Wind Energy,Renewable,Primary,TJ
+3,Hydropower,Renewable,Primary,TJ
+4,Bioenergy,Renewable,Primary,TJ
+5,Geothermal Energy,Renewable,Primary,TJ
+6,Nuclear Energy,Low-carbon non-renewable,Primary,TJ
+7,Coal,Fossil fuels,Primary,TJ
+8,Oil,Fossil fuels,Primary,TJ
+9,Natural Gas,Fossil fuels,Primary,TJ
+10,Total Renewable,Renewable,Primary,TJ
+11,Fossil fuels,Fossil fuels,Primary,TJ
+12,Electricity,none,Secondary,TJ
+13,Totol,none,Secondary,TJ
+14,Heat,none,Secondary,TJ
