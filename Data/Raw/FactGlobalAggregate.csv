@@ -1,0 +1,715 @@
+RecordID,CountryID,Year,Indicator,Value,Unit,EnergySourceID,SectorID,DataStatus,SourceID,EstimationMethod,ConfidenceLevel,OriginalValue,OriginalUnit,ReportingAreas,UnderlyingTable
+1,,2000,Primary production,96174039.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+2,,2000,Primary production,150707876.39999998,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+3,,2000,Primary production,86479095.60000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+4,,2001,Primary production,100249639.19999999,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+5,,2001,Primary production,150940418.39999998,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+6,,2001,Primary production,88532701.2,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+7,,2002,Primary production,101411218.80000001,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+8,,2002,Primary production,149020041.60000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+9,,2002,Primary production,90692694.0,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactPrimaryEnergyProduction
+10,,2003,Primary production,108868982.39999998,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+11,,2003,Primary production,155645028.0,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+12,,2003,Primary production,93944998.80000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+13,,2004,Primary production,118326556.80000001,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+14,,2004,Primary production,163562630.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+15,,2004,Primary production,97003702.80000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+16,,2005,Primary production,125679441.60000001,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+17,,2005,Primary production,164632330.8,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+18,,2005,Primary production,99442504.79999998,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactPrimaryEnergyProduction
+19,,2006,Primary production,131958673.19999999,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+20,,2006,Primary production,165962660.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+21,,2006,Primary production,102809613.6,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+22,,2007,Primary production,137993716.8,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+23,,2007,Primary production,165570411.59999996,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+24,,2007,Primary production,105478790.4,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+25,,2008,Primary production,142544901.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+26,,2008,Primary production,167335660.8,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+27,,2008,Primary production,109330020.0,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+28,,2009,Primary production,142496244.0,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+29,,2009,Primary production,163135987.20000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+30,,2009,Primary production,105982459.2,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+31,,2010,Primary production,150250215.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+32,,2010,Primary production,166371465.60000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+33,,2010,Primary production,113322693.60000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+34,,2011,Primary production,160858731.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+35,,2011,Primary production,167807206.8,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+36,,2011,Primary production,117669603.60000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactPrimaryEnergyProduction
+37,,2012,Primary production,162599310.0,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+38,,2012,Primary production,172430603.99999997,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+39,,2012,Primary production,120466764.0,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+40,,2013,Primary production,165097468.8,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+41,,2013,Primary production,172669266.0,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+42,,2013,Primary production,121553938.8,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+43,,2014,Primary production,164703567.60000002,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+44,,2014,Primary production,176770609.20000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+45,,2014,Primary production,124182921.6,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+46,,2015,Primary production,160081887.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+47,,2015,Primary production,182639725.2,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+48,,2015,Primary production,126752140.80000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+49,,2016,Primary production,151424546.4,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+50,,2016,Primary production,183409185.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+51,,2016,Primary production,128109747.6,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,215,FactPrimaryEnergyProduction
+52,,2017,Primary production,152952526.79999998,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+53,,2017,Primary production,181053842.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+54,,2017,Primary production,130164011.99999999,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+55,,2018,Primary production,159983071.20000002,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+56,,2018,Primary production,185524369.20000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+57,,2018,Primary production,136408856.4,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+58,,2019,Primary production,162399275.99999997,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+59,,2019,Primary production,185209376.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+60,,2019,Primary production,140559692.4,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+61,,2020,Primary production,154282143.59999996,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+62,,2020,Primary production,172943496.00000003,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+63,,2020,Primary production,136749016.79999998,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+64,,2021,Primary production,161029033.20000002,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+65,,2021,Primary production,175074530.39999998,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+66,,2021,Primary production,143308044.0,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+67,,2022,Primary production,172135144.8,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+68,,2022,Primary production,183114896.39999998,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+69,,2022,Primary production,143473950.0,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+70,,2023,Primary production,177567361.20000005,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+71,,2023,Primary production,186808399.20000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+72,,2023,Primary production,143938069.2,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+73,,2024,Primary production,179507480.4,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,34,FactPrimaryEnergyProduction
+74,,2024,Primary production,187769732.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,50,FactPrimaryEnergyProduction
+75,,2024,Primary production,146112019.20000002,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,49,FactPrimaryEnergyProduction
+76,,2000,Electricity generation,1020.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+77,,2000,Electricity generation,31150.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,192,FactElectricityGeneration
+78,,2000,Electricity generation,2629620.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+79,,2000,Electricity generation,154130.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+80,,2000,Electricity generation,2540460.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,204,FactElectricityGeneration
+81,,2000,Electricity generation,5805920.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+82,,2000,Electricity generation,1324300.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactElectricityGeneration
+83,,2000,Electricity generation,2745570.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+84,,2001,Electricity generation,1360.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+85,,2001,Electricity generation,38190.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,192,FactElectricityGeneration
+86,,2001,Electricity generation,2563670.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+87,,2001,Electricity generation,149550.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+88,,2001,Electricity generation,2613170.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,204,FactElectricityGeneration
+89,,2001,Electricity generation,5887010.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+90,,2001,Electricity generation,1285220.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactElectricityGeneration
+91,,2001,Electricity generation,2914780.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+92,,2002,Electricity generation,1720.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+93,,2002,Electricity generation,52220.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,194,FactElectricityGeneration
+94,,2002,Electricity generation,2611530.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+95,,2002,Electricity generation,162810.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+96,,2002,Electricity generation,2654780.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,204,FactElectricityGeneration
+97,,2002,Electricity generation,6140660.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+98,,2002,Electricity generation,1271820.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactElectricityGeneration
+99,,2002,Electricity generation,3104810.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+100,,2003,Electricity generation,2110.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+101,,2003,Electricity generation,63200.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactElectricityGeneration
+102,,2003,Electricity generation,2611920.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+103,,2003,Electricity generation,176370.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+104,,2003,Electricity generation,2601050.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+105,,2003,Electricity generation,6571400.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+106,,2003,Electricity generation,1296220.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+107,,2003,Electricity generation,3255500.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,204,FactElectricityGeneration
+108,,2004,Electricity generation,2780.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+109,,2004,Electricity generation,85480.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,202,FactElectricityGeneration
+110,,2004,Electricity generation,2802500.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+111,,2004,Electricity generation,192410.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+112,,2004,Electricity generation,2719410.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+113,,2004,Electricity generation,6793360.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+114,,2004,Electricity generation,1263630.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+115,,2004,Electricity generation,3503080.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,204,FactElectricityGeneration
+116,,2005,Electricity generation,3950.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+117,,2005,Electricity generation,104400.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+118,,2005,Electricity generation,2911660.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+119,,2005,Electricity generation,212760.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+120,,2005,Electricity generation,2726970.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+121,,2005,Electricity generation,7162890.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+122,,2005,Electricity generation,1277860.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+123,,2005,Electricity generation,3680540.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+124,,2006,Electricity generation,5420.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+125,,2006,Electricity generation,133200.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+126,,2006,Electricity generation,3017970.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+127,,2006,Electricity generation,226610.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+128,,2006,Electricity generation,2761590.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+129,,2006,Electricity generation,7562670.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+130,,2006,Electricity generation,1175750.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+131,,2006,Electricity generation,3900590.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+132,,2007,Electricity generation,7290.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+133,,2007,Electricity generation,171150.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+134,,2007,Electricity generation,3062690.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+135,,2007,Electricity generation,249290.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+136,,2007,Electricity generation,2703490.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+137,,2007,Electricity generation,8047120.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+138,,2007,Electricity generation,1196020.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+139,,2007,Electricity generation,4219270.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+140,,2008,Electricity generation,11850.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+141,,2008,Electricity generation,220850.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+142,,2008,Electricity generation,3245270.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+143,,2008,Electricity generation,266380.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+144,,2008,Electricity generation,2694720.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+145,,2008,Electricity generation,8069140.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+146,,2008,Electricity generation,1171690.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+147,,2008,Electricity generation,4360990.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+148,,2009,Electricity generation,19820.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+149,,2009,Electricity generation,276260.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+150,,2009,Electricity generation,3241150.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+151,,2009,Electricity generation,286460.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+152,,2009,Electricity generation,2656760.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+153,,2009,Electricity generation,7945930.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+154,,2009,Electricity generation,1071150.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+155,,2009,Electricity generation,4382350.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+156,,2010,Electricity generation,32210.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+157,,2010,Electricity generation,345990.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,202,FactElectricityGeneration
+158,,2010,Electricity generation,3428050.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+159,,2010,Electricity generation,327190.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+160,,2010,Electricity generation,2725910.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+161,,2010,Electricity generation,8453010.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+162,,2010,Electricity generation,1078550.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+163,,2010,Electricity generation,4807860.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+164,,2011,Electricity generation,63560.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+165,,2011,Electricity generation,439980.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,203,FactElectricityGeneration
+166,,2011,Electricity generation,3487970.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+167,,2011,Electricity generation,345270.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+168,,2011,Electricity generation,2610340.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+169,,2011,Electricity generation,8905360.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+170,,2011,Electricity generation,1186650.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+171,,2011,Electricity generation,4865930.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+172,,2012,Electricity generation,96920.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+173,,2012,Electricity generation,529260.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+174,,2012,Electricity generation,3660070.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+175,,2012,Electricity generation,374020.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactElectricityGeneration
+176,,2012,Electricity generation,2432220.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+177,,2012,Electricity generation,8954450.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+178,,2012,Electricity generation,1238500.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+179,,2012,Electricity generation,5161350.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+180,,2013,Electricity generation,131750.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+181,,2013,Electricity generation,634140.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+182,,2013,Electricity generation,3790650.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+183,,2013,Electricity generation,406470.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactElectricityGeneration
+184,,2013,Electricity generation,2448520.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+185,,2013,Electricity generation,9417480.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+186,,2013,Electricity generation,1196730.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+187,,2013,Electricity generation,5058360.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+188,,2014,Electricity generation,197740.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+189,,2014,Electricity generation,706100.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+190,,2014,Electricity generation,3870520.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+191,,2014,Electricity generation,442680.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+192,,2014,Electricity generation,2498730.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+193,,2014,Electricity generation,9598570.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+194,,2014,Electricity generation,1143560.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+195,,2014,Electricity generation,5214120.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+196,,2015,Electricity generation,256010.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+197,,2015,Electricity generation,829630.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+198,,2015,Electricity generation,3881990.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+199,,2015,Electricity generation,471790.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+200,,2015,Electricity generation,2532930.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+201,,2015,Electricity generation,9277650.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+202,,2015,Electricity generation,1133190.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+203,,2015,Electricity generation,5539880.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+204,,2016,Electricity generation,327470.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+205,,2016,Electricity generation,960300.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,208,FactElectricityGeneration
+206,,2016,Electricity generation,4014500.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+207,,2016,Electricity generation,482080.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+208,,2016,Electricity generation,2571050.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+209,,2016,Electricity generation,9322240.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+210,,2016,Electricity generation,1085010.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+211,,2016,Electricity generation,5849920.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+212,,2017,Electricity generation,444650.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+213,,2017,Electricity generation,1139440.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+214,,2017,Electricity generation,4053850.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+215,,2017,Electricity generation,507390.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+216,,2017,Electricity generation,2594230.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+217,,2017,Electricity generation,9649320.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+218,,2017,Electricity generation,993730.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+219,,2017,Electricity generation,5973600.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+220,,2018,Electricity generation,575160.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+221,,2018,Electricity generation,1268110.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+222,,2018,Electricity generation,4176570.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+223,,2018,Electricity generation,537740.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+224,,2018,Electricity generation,2658700.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+225,,2018,Electricity generation,10027430.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+226,,2018,Electricity generation,908500.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+227,,2018,Electricity generation,6224560.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+228,,2019,Electricity generation,697930.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+229,,2019,Electricity generation,1420870.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+230,,2019,Electricity generation,4227550.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+231,,2019,Electricity generation,566000.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+232,,2019,Electricity generation,2754080.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+233,,2019,Electricity generation,9820370.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+234,,2019,Electricity generation,854920.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+235,,2019,Electricity generation,6401310.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+236,,2020,Electricity generation,853380.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+237,,2020,Electricity generation,1591380.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+238,,2020,Electricity generation,4346760.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+239,,2020,Electricity generation,601170.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+240,,2020,Electricity generation,2648330.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+241,,2020,Electricity generation,9430720.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+242,,2020,Electricity generation,775780.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+243,,2020,Electricity generation,6382940.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+244,,2021,Electricity generation,1053970.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+245,,2021,Electricity generation,1856810.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+246,,2021,Electricity generation,4288400.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+247,,2021,Electricity generation,655300.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+248,,2021,Electricity generation,2762440.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+249,,2021,Electricity generation,10150050.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+250,,2021,Electricity generation,842140.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+251,,2021,Electricity generation,6556630.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+252,,2022,Electricity generation,1333100.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+253,,2022,Electricity generation,2107530.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+254,,2022,Electricity generation,4323770.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+255,,2022,Electricity generation,669200.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+256,,2022,Electricity generation,2639640.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,207,FactElectricityGeneration
+257,,2022,Electricity generation,10234000.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,210,FactElectricityGeneration
+258,,2022,Electricity generation,887310.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactElectricityGeneration
+259,,2022,Electricity generation,6628270.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+260,,2023,Electricity generation,1658420.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+261,,2023,Electricity generation,2317840.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+262,,2023,Electricity generation,4226990.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+263,,2023,Electricity generation,682570.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+264,,2023,Electricity generation,2645640.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,206,FactElectricityGeneration
+265,,2023,Electricity generation,10367930.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,209,FactElectricityGeneration
+266,,2023,Electricity generation,875840.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactElectricityGeneration
+267,,2023,Electricity generation,6691340.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,205,FactElectricityGeneration
+268,,2024,Electricity generation,2135970.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactElectricityGeneration
+269,,2024,Electricity generation,2508630.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,194,FactElectricityGeneration
+270,,2024,Electricity generation,4419370.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,193,FactElectricityGeneration
+271,,2024,Electricity generation,701050.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactElectricityGeneration
+272,,2024,Electricity generation,2724110.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,194,FactElectricityGeneration
+273,,2024,Electricity generation,10512550.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,195,FactElectricityGeneration
+274,,2024,Electricity generation,848330.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactElectricityGeneration
+275,,2024,Electricity generation,6874630.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,193,FactElectricityGeneration
+276,,2025,Electricity generation,2718400.0,GWh,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,90,FactElectricityGeneration
+277,,2025,Electricity generation,2703350.0,GWh,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,88,FactElectricityGeneration
+278,,2025,Electricity generation,4078050.0,GWh,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,89,FactElectricityGeneration
+279,,2025,Electricity generation,677840.0,GWh,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,90,FactElectricityGeneration
+280,,2025,Electricity generation,2718060.0,GWh,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,81,FactElectricityGeneration
+281,,2025,Electricity generation,10160020.0,GWh,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,89,FactElectricityGeneration
+282,,2025,Electricity generation,491360.0,GWh,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,90,FactElectricityGeneration
+283,,2025,Electricity generation,5993100.0,GWh,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,87,FactElectricityGeneration
+284,,2000,Territorial fossil CO2,9152.758,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,134,FactCO2Emissions
+285,,2000,Territorial fossil CO2,9421.767,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+286,,2000,Territorial fossil CO2,4722.62,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,117,FactCO2Emissions
+287,,2001,Territorial fossil CO2,9205.309000000001,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,134,FactCO2Emissions
+288,,2001,Territorial fossil CO2,9495.489,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+289,,2001,Territorial fossil CO2,4767.370000000001,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,119,FactCO2Emissions
+290,,2002,Territorial fossil CO2,9624.244999999999,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,137,FactCO2Emissions
+291,,2002,Territorial fossil CO2,9460.393,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,219,FactCO2Emissions
+292,,2002,Territorial fossil CO2,4907.9619999999995,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,120,FactCO2Emissions
+293,,2003,Territorial fossil CO2,10460.298999999999,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,136,FactCO2Emissions
+294,,2003,Territorial fossil CO2,9705.793000000001,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,219,FactCO2Emissions
+295,,2003,Territorial fossil CO2,5090.013,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,121,FactCO2Emissions
+296,,2004,Territorial fossil CO2,10808.054,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,136,FactCO2Emissions
+297,,2004,Territorial fossil CO2,10029.079000000002,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,219,FactCO2Emissions
+298,,2004,Territorial fossil CO2,5253.274,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,121,FactCO2Emissions
+299,,2005,Territorial fossil CO2,11492.983,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,136,FactCO2Emissions
+300,,2005,Territorial fossil CO2,10131.493999999999,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,219,FactCO2Emissions
+301,,2005,Territorial fossil CO2,5372.4580000000005,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,121,FactCO2Emissions
+302,,2006,Territorial fossil CO2,12131.328,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,136,FactCO2Emissions
+303,,2006,Territorial fossil CO2,10169.118000000002,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,219,FactCO2Emissions
+304,,2006,Territorial fossil CO2,5497.087,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,122,FactCO2Emissions
+305,,2007,Territorial fossil CO2,12717.23,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,137,FactCO2Emissions
+306,,2007,Territorial fossil CO2,10199.942,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,219,FactCO2Emissions
+307,,2007,Territorial fossil CO2,5701.152,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,122,FactCO2Emissions
+308,,2008,Territorial fossil CO2,13140.741999999998,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,141,FactCO2Emissions
+309,,2008,Territorial fossil CO2,10132.148000000001,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+310,,2008,Territorial fossil CO2,5870.647,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,124,FactCO2Emissions
+311,,2009,Territorial fossil CO2,12994.778999999999,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,142,FactCO2Emissions
+312,,2009,Territorial fossil CO2,9917.736,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+313,,2009,Territorial fossil CO2,5738.2029999999995,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,127,FactCO2Emissions
+314,,2010,Territorial fossil CO2,13908.259000000002,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,144,FactCO2Emissions
+315,,2010,Territorial fossil CO2,10237.439000000002,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+316,,2010,Territorial fossil CO2,6165.664,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,129,FactCO2Emissions
+317,,2011,Territorial fossil CO2,14684.241999999998,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,145,FactCO2Emissions
+318,,2011,Territorial fossil CO2,10305.376,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+319,,2011,Territorial fossil CO2,6329.082,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,130,FactCO2Emissions
+320,,2012,Territorial fossil CO2,14838.355000000001,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,140,FactCO2Emissions
+321,,2012,Territorial fossil CO2,10376.157,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+322,,2012,Territorial fossil CO2,6469.688,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,124,FactCO2Emissions
+323,,2013,Territorial fossil CO2,14920.346999999998,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+324,,2013,Territorial fossil CO2,10465.345000000001,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+325,,2013,Territorial fossil CO2,6522.311000000001,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,125,FactCO2Emissions
+326,,2014,Territorial fossil CO2,15000.914,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,140,FactCO2Emissions
+327,,2014,Territorial fossil CO2,10544.623,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+328,,2014,Territorial fossil CO2,6552.753,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,126,FactCO2Emissions
+329,,2015,Territorial fossil CO2,14652.847,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,141,FactCO2Emissions
+330,,2015,Territorial fossil CO2,10699.688,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+331,,2015,Territorial fossil CO2,6708.640000000001,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,127,FactCO2Emissions
+332,,2016,Territorial fossil CO2,14323.872,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,141,FactCO2Emissions
+333,,2016,Territorial fossil CO2,10802.422,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+334,,2016,Territorial fossil CO2,6899.588,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,126,FactCO2Emissions
+335,,2017,Territorial fossil CO2,14492.305,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,140,FactCO2Emissions
+336,,2017,Territorial fossil CO2,10976.055,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+337,,2017,Territorial fossil CO2,7069.176000000001,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,127,FactCO2Emissions
+338,,2018,Territorial fossil CO2,14773.118999999999,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+339,,2018,Territorial fossil CO2,11013.777000000002,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+340,,2018,Territorial fossil CO2,7411.679,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,129,FactCO2Emissions
+341,,2019,Territorial fossil CO2,14523.69,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+342,,2019,Territorial fossil CO2,11218.845999999998,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+343,,2019,Territorial fossil CO2,7568.5,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,131,FactCO2Emissions
+344,,2020,Territorial fossil CO2,14087.92,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+345,,2020,Territorial fossil CO2,10214.101999999999,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+346,,2020,Territorial fossil CO2,7511.82,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,130,FactCO2Emissions
+347,,2021,Territorial fossil CO2,14840.373,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+348,,2021,Territorial fossil CO2,10812.675000000003,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+349,,2021,Territorial fossil CO2,7856.358,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,130,FactCO2Emissions
+350,,2022,Territorial fossil CO2,15243.274000000001,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+351,,2022,Territorial fossil CO2,11075.400000000001,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+352,,2022,Territorial fossil CO2,7720.72,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,130,FactCO2Emissions
+353,,2023,Territorial fossil CO2,15565.101,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+354,,2023,Territorial fossil CO2,11314.502999999999,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+355,,2023,Territorial fossil CO2,7777.234999999999,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,131,FactCO2Emissions
+356,,2024,Territorial fossil CO2,15702.956,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+357,,2024,Territorial fossil CO2,11438.698,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+358,,2024,Territorial fossil CO2,7963.358,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,131,FactCO2Emissions
+359,,2025,Territorial fossil CO2,15716.116,Mt CO2,7.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,139,FactCO2Emissions
+360,,2025,Territorial fossil CO2,11595.894999999999,Mt CO2,8.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,218,FactCO2Emissions
+361,,2025,Territorial fossil CO2,8088.147000000001,Mt CO2,9.0,,Calculated,co2.csv,Sum of available country and territory records,Source-dependent,,,130,FactCO2Emissions
+362,,2000,Primary energy consumption,10540.8,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+363,,2000,Primary energy consumption,311526.0,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+364,,2000,Primary energy consumption,24240186.0,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+365,,2000,Primary energy consumption,439484.4,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,100,FactEnergyConsumption
+366,,2000,Primary energy consumption,25786620.0,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+367,,2000,Primary energy consumption,97281039.59999998,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+368,,2000,Primary energy consumption,148029879.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+369,,2000,Primary energy consumption,84802258.8,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+370,,2001,Primary energy consumption,14068.8,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+371,,2001,Primary energy consumption,379000.80000000005,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+372,,2001,Primary energy consumption,23468583.599999998,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+373,,2001,Primary energy consumption,437223.6,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,100,FactEnergyConsumption
+374,,2001,Primary energy consumption,26369002.8,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+375,,2001,Primary energy consumption,98787052.79999998,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+376,,2001,Primary energy consumption,149050123.20000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+377,,2001,Primary energy consumption,85822084.8,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+378,,2002,Primary energy consumption,17650.8,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+379,,2002,Primary energy consumption,513043.20000000007,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+380,,2002,Primary energy consumption,23651208.000000004,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+381,,2002,Primary energy consumption,503438.4,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,100,FactEnergyConsumption
+382,,2002,Primary energy consumption,26567625.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+383,,2002,Primary energy consumption,102732739.19999999,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+384,,2002,Primary energy consumption,150009933.60000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+385,,2002,Primary energy consumption,88384878.0,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+386,,2003,Primary energy consumption,21985.199999999997,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+387,,2003,Primary energy consumption,617356.8,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+388,,2003,Primary energy consumption,23420984.400000002,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+389,,2003,Primary energy consumption,573541.2,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,101,FactEnergyConsumption
+390,,2003,Primary energy consumption,25889810.4,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+391,,2003,Primary energy consumption,111820737.60000001,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+392,,2003,Primary energy consumption,153119995.2,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+393,,2003,Primary energy consumption,90708595.2,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+394,,2004,Primary energy consumption,28821.600000000002,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+395,,2004,Primary energy consumption,831110.4,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+396,,2004,Primary energy consumption,25087248.0,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+397,,2004,Primary energy consumption,690588.0,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,101,FactEnergyConsumption
+398,,2004,Primary energy consumption,26918622.0,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+399,,2004,Primary energy consumption,119648995.20000002,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+400,,2004,Primary energy consumption,159326254.8,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+401,,2004,Primary energy consumption,94180780.8,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+402,,2005,Primary energy consumption,40248.0,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+403,,2005,Primary energy consumption,1008694.7999999999,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+404,,2005,Primary energy consumption,25744251.599999994,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+405,,2005,Primary energy consumption,811648.7999999999,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,101,FactEnergyConsumption
+406,,2005,Primary energy consumption,26766673.200000003,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+407,,2005,Primary energy consumption,128615821.19999997,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+408,,2005,Primary energy consumption,161116016.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+409,,2005,Primary energy consumption,96665050.79999998,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+410,,2006,Primary energy consumption,55090.8,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+411,,2006,Primary energy consumption,1280250.0,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+412,,2006,Primary energy consumption,26654306.4,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+413,,2006,Primary energy consumption,1038045.6,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,101,FactEnergyConsumption
+414,,2006,Primary energy consumption,26956393.200000003,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+415,,2006,Primary energy consumption,135374911.20000005,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+416,,2006,Primary energy consumption,162419097.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+417,,2006,Primary energy consumption,99255157.20000002,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+418,,2007,Primary energy consumption,74336.4,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+419,,2007,Primary energy consumption,1637305.2000000002,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+420,,2007,Primary energy consumption,26947832.400000002,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+421,,2007,Primary energy consumption,1397480.4,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,102,FactEnergyConsumption
+422,,2007,Primary energy consumption,26266737.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+423,,2007,Primary energy consumption,143281782.0,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+424,,2007,Primary energy consumption,164659539.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+425,,2007,Primary energy consumption,103256265.6,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+426,,2008,Primary energy consumption,119750.4,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+427,,2008,Primary energy consumption,2098612.8,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+428,,2008,Primary energy consumption,28419829.2,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+429,,2008,Primary energy consumption,1916755.2000000002,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,103,FactEnergyConsumption
+430,,2008,Primary energy consumption,25978827.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+431,,2008,Primary energy consumption,145172930.4,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+432,,2008,Primary energy consumption,163102676.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+433,,2008,Primary energy consumption,105714442.79999998,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+434,,2009,Primary energy consumption,197971.2,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+435,,2009,Primary energy consumption,2607145.2,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+436,,2009,Primary energy consumption,28184893.2,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+437,,2009,Primary energy consumption,2149009.2,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,103,FactEnergyConsumption
+438,,2009,Primary energy consumption,25476141.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+439,,2009,Primary energy consumption,143089988.4,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+440,,2009,Primary energy consumption,159193782.0,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+441,,2009,Primary energy consumption,103553956.80000001,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+442,,2010,Primary energy consumption,315784.79999999993,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+443,,2010,Primary energy consumption,3236767.2,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+444,,2010,Primary energy consumption,29389345.200000003,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+445,,2010,Primary energy consumption,2428498.8,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,103,FactEnergyConsumption
+446,,2010,Primary energy consumption,25929144.0,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+447,,2010,Primary energy consumption,149532386.4,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+448,,2010,Primary energy consumption,164662621.2,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+449,,2010,Primary energy consumption,111201289.19999999,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+450,,2011,Primary energy consumption,609040.8,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+451,,2011,Primary energy consumption,4098690.0,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+452,,2011,Primary energy consumption,29824145.999999996,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+453,,2011,Primary energy consumption,2565190.8000000003,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,102,FactEnergyConsumption
+454,,2011,Primary energy consumption,24713884.8,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+455,,2011,Primary energy consumption,156644409.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+456,,2011,Primary energy consumption,166089423.59999996,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+457,,2011,Primary energy consumption,113908075.20000002,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+458,,2012,Primary energy consumption,935150.3999999999,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+459,,2012,Primary energy consumption,4903754.399999999,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+460,,2012,Primary energy consumption,30978885.599999998,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+461,,2012,Primary energy consumption,2670228.0,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+462,,2012,Primary energy consumption,22901119.2,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+463,,2012,Primary energy consumption,157122507.59999996,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+464,,2012,Primary energy consumption,168685628.4,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+465,,2012,Primary energy consumption,117034527.6,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+466,,2013,Primary energy consumption,1267668.0,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+467,,2013,Primary energy consumption,5823460.799999999,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+468,,2013,Primary energy consumption,31875094.8,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+469,,2013,Primary energy consumption,2928402.0,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+470,,2013,Primary energy consumption,22906612.799999997,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+471,,2013,Primary energy consumption,159499781.99999997,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+472,,2013,Primary energy consumption,170541309.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+473,,2013,Primary energy consumption,118710230.39999999,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+474,,2014,Primary energy consumption,1795406.3999999997,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+475,,2014,Primary energy consumption,6422338.799999999,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+476,,2014,Primary energy consumption,32691837.6,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+477,,2014,Primary energy consumption,3097267.2,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+478,,2014,Primary energy consumption,23254905.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+479,,2014,Primary energy consumption,160010607.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+480,,2014,Primary energy consumption,171792561.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+481,,2014,Primary energy consumption,119426659.2,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+482,,2015,Primary energy consumption,2315746.8000000003,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+483,,2015,Primary energy consumption,7506259.199999999,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+484,,2015,Primary energy consumption,32524408.799999997,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+485,,2015,Primary energy consumption,3212200.8,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+486,,2015,Primary energy consumption,23446047.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+487,,2015,Primary energy consumption,155623363.20000005,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+488,,2015,Primary energy consumption,175066113.60000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+489,,2015,Primary energy consumption,121887684.00000003,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+490,,2016,Primary energy consumption,2927753.9999999995,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+491,,2016,Primary energy consumption,8619879.6,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+492,,2016,Primary energy consumption,33327435.600000005,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+493,,2016,Primary energy consumption,3355286.4000000004,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,105,FactEnergyConsumption
+494,,2016,Primary energy consumption,23619578.4,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+495,,2016,Primary energy consumption,152179128.0,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+496,,2016,Primary energy consumption,178728004.79999995,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+497,,2016,Primary energy consumption,124731593.99999999,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+498,,2017,Primary energy consumption,3962656.8000000003,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+499,,2017,Primary energy consumption,10186448.4,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+500,,2017,Primary energy consumption,33564844.8,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+501,,2017,Primary energy consumption,3424687.1999999997,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+502,,2017,Primary energy consumption,23709441.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+503,,2017,Primary energy consumption,153318978.0,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+504,,2017,Primary energy consumption,181799495.99999997,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+505,,2017,Primary energy consumption,128281244.4,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+506,,2018,Primary energy consumption,5083257.600000001,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+507,,2018,Primary energy consumption,11259403.2,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+508,,2018,Primary energy consumption,34260854.400000006,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+509,,2018,Primary energy consumption,3715722.0000000005,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,106,FactEnergyConsumption
+510,,2018,Primary energy consumption,24162530.4,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+511,,2018,Primary energy consumption,155717607.60000002,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+512,,2018,Primary energy consumption,183254277.6,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+513,,2018,Primary energy consumption,134376764.39999998,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+514,,2019,Primary energy consumption,6198231.600000001,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+515,,2019,Primary energy consumption,12520814.399999999,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+516,,2019,Primary energy consumption,34753870.8,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+517,,2019,Primary energy consumption,4033296.0,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+518,,2019,Primary energy consumption,24893107.2,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+519,,2019,Primary energy consumption,154630994.40000004,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+520,,2019,Primary energy consumption,183756855.60000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+521,,2019,Primary energy consumption,136898031.59999996,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+522,,2020,Primary energy consumption,7502472.0,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+523,,2020,Primary energy consumption,14025452.4,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+524,,2020,Primary energy consumption,35599406.4,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+525,,2020,Primary energy consumption,3822130.8,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+526,,2020,Primary energy consumption,23877770.4,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+527,,2020,Primary energy consumption,149923353.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+528,,2020,Primary energy consumption,167016610.8,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+529,,2020,Primary energy consumption,135640267.2,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+530,,2021,Primary energy consumption,9190332.000000002,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+531,,2021,Primary energy consumption,16325913.6,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+532,,2021,Primary energy consumption,34700994.0,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+533,,2021,Primary energy consumption,4037043.5999999996,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+534,,2021,Primary energy consumption,24834254.4,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+535,,2021,Primary energy consumption,158383051.2,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+536,,2021,Primary energy consumption,176293148.39999998,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+537,,2021,Primary energy consumption,140561722.8,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+538,,2022,Primary energy consumption,11524773.6,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+539,,2022,Primary energy consumption,18492130.8,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+540,,2022,Primary energy consumption,34837390.8,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+541,,2022,Primary energy consumption,4272937.2,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+542,,2022,Primary energy consumption,23674820.4,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+543,,2022,Primary energy consumption,159362452.79999998,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+544,,2022,Primary energy consumption,182040872.39999998,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+545,,2022,Primary energy consumption,140056084.79999998,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+546,,2023,Primary energy consumption,14288623.200000001,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+547,,2023,Primary energy consumption,20213517.599999998,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+548,,2023,Primary energy consumption,33807081.60000001,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+549,,2023,Primary energy consumption,4726569.6,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+550,,2023,Primary energy consumption,24013879.200000003,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+551,,2023,Primary energy consumption,160601115.6,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+552,,2023,Primary energy consumption,186554217.60000002,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+553,,2023,Primary energy consumption,140376031.20000002,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+554,,2024,Primary energy consumption,18302158.8,TJ,1.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+555,,2024,Primary energy consumption,21870838.799999997,TJ,2.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+556,,2024,Primary energy consumption,35444682.0,TJ,3.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+557,,2024,Primary energy consumption,4896068.4,TJ,4.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+558,,2024,Primary energy consumption,24713751.6,TJ,6.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,107,FactEnergyConsumption
+559,,2024,Primary energy consumption,162526219.2,TJ,7.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+560,,2024,Primary energy consumption,187858994.39999995,TJ,8.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+561,,2024,Primary energy consumption,144318502.8,TJ,9.0,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactEnergyConsumption
+562,,2000,electricity_demand,15286.68,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+563,,2000,electricity_generation,15275.819999999996,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+564,,2000,fossil_fuel_consumption,91698.10099999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+565,,2000,primary_energy_consumption,109977.338,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+566,,2000,renewables_consumption,7503.347,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+567,,2000,renewables_electricity,2859.5699999999997,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+568,,2001,electricity_demand,15506.529999999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+569,,2001,electricity_generation,15497.099999999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+570,,2001,fossil_fuel_consumption,92683.13100000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+571,,2001,primary_energy_consumption,111012.61300000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+572,,2001,renewables_consumption,7329.345,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+573,,2001,renewables_electricity,2796.9200000000005,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+574,,2002,electricity_demand,16055.55,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+575,,2002,electricity_generation,16046.18,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+576,,2002,fossil_fuel_consumption,94757.667,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+577,,2002,primary_energy_consumption,113418.147,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+578,,2002,renewables_consumption,7482.262,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+579,,2002,renewables_electricity,2874.1099999999997,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,211,FactNationalIndicators
+580,,2003,electricity_demand,16627.13,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+581,,2003,electricity_generation,16624.379999999997,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+582,,2003,fossil_fuel_consumption,98791.482,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+583,,2003,primary_energy_consumption,117344.47399999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactNationalIndicators
+584,,2003,renewables_consumption,7502.997000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+585,,2003,renewables_electricity,2900.21,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+586,,2004,electricity_demand,17413.260000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+587,,2004,electricity_generation,17410.91,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+588,,2004,fossil_fuel_consumption,103654.458,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+589,,2004,primary_energy_consumption,123241.52900000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactNationalIndicators
+590,,2004,renewables_consumption,8112.676,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+591,,2004,renewables_electricity,3131.4300000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+592,,2005,electricity_demand,18130.09,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+593,,2005,electricity_generation,18129.620000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+594,,2005,fossil_fuel_consumption,107332.47600000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+595,,2005,primary_energy_consumption,127427.494,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,214,FactNationalIndicators
+596,,2005,renewables_consumption,8441.679,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+597,,2005,renewables_electricity,3281.3599999999997,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+598,,2006,electricity_demand,18839.309999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+599,,2006,electricity_generation,18834.559999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+600,,2006,fossil_fuel_consumption,110291.43300000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+601,,2006,primary_energy_consumption,131121.76299999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,216,FactNationalIndicators
+602,,2006,renewables_consumption,8885.203,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+603,,2006,renewables_electricity,3433.96,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+604,,2007,electricity_demand,19713.950000000004,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+605,,2007,electricity_generation,19709.13,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+606,,2007,fossil_fuel_consumption,114221.546,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+607,,2007,primary_energy_consumption,135237.08000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,216,FactNationalIndicators
+608,,2007,renewables_consumption,9243.175,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+609,,2007,renewables_electricity,3543.2300000000005,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+610,,2008,electricity_demand,20100.739999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+611,,2008,electricity_generation,20097.479999999996,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+612,,2008,fossil_fuel_consumption,114997.23899999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+613,,2008,primary_energy_consumption,136895.027,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,216,FactNationalIndicators
+614,,2008,renewables_consumption,9997.589,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+615,,2008,renewables_electricity,3800.94,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+616,,2009,electricity_demand,19948.870000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+617,,2009,electricity_generation,19938.54,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+618,,2009,fossil_fuel_consumption,112732.71400000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+619,,2009,primary_energy_consumption,134576.392,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,216,FactNationalIndicators
+620,,2009,renewables_consumption,10226.832,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+621,,2009,renewables_electricity,3882.35,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+622,,2010,electricity_demand,21265.21,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+623,,2010,electricity_generation,21258.49,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+624,,2010,fossil_fuel_consumption,118165.63400000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+625,,2010,primary_energy_consumption,141111.974,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,216,FactNationalIndicators
+626,,2010,renewables_consumption,10969.521000000004,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+627,,2010,renewables_electricity,4193.16,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+628,,2011,electricity_demand,21970.599999999995,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+629,,2011,electricity_generation,21966.14,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+630,,2011,fossil_fuel_consumption,121289.42199999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+631,,2011,primary_energy_consumption,144405.051,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,216,FactNationalIndicators
+632,,2011,renewables_consumption,11506.295,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+633,,2011,renewables_electricity,4397.860000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+634,,2012,electricity_demand,22517.019999999997,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+635,,2012,electricity_generation,22509.629999999997,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+636,,2012,fossil_fuel_consumption,123011.852,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+637,,2012,primary_energy_consumption,146521.91600000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+638,,2012,renewables_consumption,12265.332000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+639,,2012,renewables_electricity,4723.11,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+640,,2013,electricity_demand,23167.89,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+641,,2013,electricity_generation,23148.42,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+642,,2013,fossil_fuel_consumption,124653.138,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+643,,2013,primary_energy_consumption,149149.07999999996,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+644,,2013,renewables_consumption,13032.067000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+645,,2013,renewables_electricity,5027.330000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+646,,2014,electricity_demand,23759.83,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+647,,2014,electricity_generation,23741.55,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+648,,2014,fossil_fuel_consumption,125341.62000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+649,,2014,primary_energy_consumption,150777.879,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+650,,2014,renewables_consumption,13739.967,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+651,,2014,renewables_electricity,5286.57,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+652,,2015,electricity_demand,24019.989999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+653,,2015,electricity_generation,23996.15,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+654,,2015,fossil_fuel_consumption,125715.87699999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+655,,2015,primary_energy_consumption,151762.109,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+656,,2015,renewables_consumption,14263.987000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+657,,2015,renewables_electricity,5512.5,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+658,,2016,electricity_demand,24699.21,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+659,,2016,electricity_generation,24688.440000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+660,,2016,fossil_fuel_consumption,126566.316,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+661,,2016,primary_energy_consumption,153636.184,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+662,,2016,renewables_consumption,15043.905,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+663,,2016,renewables_electricity,5860.219999999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+664,,2017,electricity_demand,25428.6,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+665,,2017,electricity_generation,25435.029999999995,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+666,,2017,fossil_fuel_consumption,128722.13899999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+667,,2017,primary_energy_consumption,157064.995,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+668,,2017,renewables_consumption,15942.214,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+669,,2017,renewables_electricity,6224.150000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+670,,2018,electricity_demand,26455.239999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+671,,2018,electricity_generation,26458.489999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+672,,2018,fossil_fuel_consumption,131485.732,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+673,,2018,primary_energy_consumption,161086.05299999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+674,,2018,renewables_consumption,16973.502,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+675,,2018,renewables_electricity,6639.299999999999,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+676,,2019,electricity_demand,26815.14,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+677,,2019,electricity_generation,26825.980000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+678,,2019,fossil_fuel_consumption,132023.856,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+679,,2019,primary_energy_consumption,162984.25699999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+680,,2019,renewables_consumption,17939.445000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+681,,2019,renewables_electricity,6995.300000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+682,,2020,electricity_demand,26717.03,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+683,,2020,electricity_generation,26716.579999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+684,,2020,fossil_fuel_consumption,125716.73000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+685,,2020,primary_energy_consumption,157149.867,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+686,,2020,renewables_consumption,19010.873000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+687,,2020,renewables_electricity,7478.8099999999995,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+688,,2021,electricity_demand,28258.080000000005,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+689,,2021,electricity_generation,28252.070000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+690,,2021,fossil_fuel_consumption,132010.535,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+691,,2021,primary_energy_consumption,165056.004,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+692,,2021,renewables_consumption,20091.555000000004,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+693,,2021,renewables_electricity,7940.810000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+694,,2022,electricity_demand,28904.850000000006,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+695,,2022,electricity_generation,28910.760000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+696,,2022,fossil_fuel_consumption,133738.72300000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+697,,2022,primary_energy_consumption,168107.24,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+698,,2022,renewables_consumption,21508.286,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+699,,2022,renewables_electricity,8521.54,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,213,FactNationalIndicators
+700,,2023,electricity_demand,29546.790000000005,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+701,,2023,electricity_generation,29554.97,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+702,,2023,fossil_fuel_consumption,135425.377,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+703,,2023,primary_energy_consumption,171246.17700000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,217,FactNationalIndicators
+704,,2023,renewables_consumption,22620.142000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+705,,2023,renewables_electricity,8974.220000000001,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,212,FactNationalIndicators
+706,,2024,electricity_demand,30819.440000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactNationalIndicators
+707,,2024,electricity_generation,30812.959999999995,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactNationalIndicators
+708,,2024,fossil_fuel_consumption,137417.697,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+709,,2024,primary_energy_consumption,170439.85300000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+710,,2024,renewables_consumption,24755.920000000002,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,79,FactNationalIndicators
+711,,2024,renewables_electricity,9853.34,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,196,FactNationalIndicators
+712,,2025,electricity_demand,29627.200000000004,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,90,FactNationalIndicators
+713,,2025,electricity_generation,29605.710000000003,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,90,FactNationalIndicators
+714,,2025,renewables_electricity,10243.169999999998,TWh,,,Calculated,owid.csv,Sum of available country and territory records,Source-dependent,,,90,FactNationalIndicators

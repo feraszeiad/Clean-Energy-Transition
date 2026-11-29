@@ -1,0 +1,248 @@
+RecordID,CountryID,Year,Indicator,Value,Unit,EnergySourceID,SectorID,DataStatus,SourceID,EstimationMethod,ConfidenceLevel,OriginalValue,OriginalUnit,PartnerID,TradeFlow,HSCode,HSVersion,TradeQuantity_kg,WeightEstimated,PartnerScope
+1,EGY,2021,Customs trade value,163543791.581,USD,7.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,163543791.581,USD,842,M,2701,H4,1409402227.977,1,Bilateral
+2,EGY,2021,Customs trade value,2042950422.299,USD,8.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,2042950422.299,USD,682,M,2709,H4,4025280475.507,1,Bilateral
+3,EGY,2021,Customs trade value,72106028.862,USD,8.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,72106028.862,USD,300,M,2710,H4,96227598.826,1,Bilateral
+4,EGY,2021,Customs trade value,166832.77,USD,8.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,166832.77,USD,376,M,2710,H4,98982.083,1,Bilateral
+5,EGY,2021,Customs trade value,242922087.575,USD,8.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,242922087.575,USD,380,M,2710,H4,258518558.839,1,Bilateral
+6,EGY,2021,Customs trade value,1975867140.383,USD,8.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,1975867140.383,USD,682,M,2710,H4,2678873605.034,1,Bilateral
+7,EGY,2021,Customs trade value,63283371.502,USD,8.0,,Published,bilateral_2021_M.json,Published series,Source-dependent,63283371.502,USD,842,M,2710,H4,249704335.323,1,Bilateral
+8,EGY,2021,Customs trade value,2780000.0,USD,,,Published,bilateral_2021_M.json,Published series,Source-dependent,2780000.0,USD,380,M,2711,H4,4007919.651,1,Bilateral
+9,EGY,2021,Customs trade value,335959540.061,USD,,,Published,bilateral_2021_M.json,Published series,Source-dependent,335959540.061,USD,682,M,2711,H4,484352101.63,1,Bilateral
+10,EGY,2021,Customs trade value,717071867.971,USD,,,Published,bilateral_2021_M.json,Published series,Source-dependent,717071867.971,USD,842,M,2711,H4,1033800874.383,1,Bilateral
+11,EGY,2023,Customs trade value,750895000.0,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,750895000.0,USD,300,X,2709,H6,1382152693.617,1,Bilateral
+12,EGY,2023,Customs trade value,1990360.47,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,1990360.47,USD,300,X,2710,H6,2014534.189,1,Bilateral
+13,EGY,2023,Customs trade value,271020000.0,USD,,,Published,bilateral_2023_X.json,Published series,Source-dependent,271020000.0,USD,300,X,2711,H6,389820881.385,1,Bilateral
+14,EGY,2023,Customs trade value,514640.0,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,514640.0,USD,376,X,2710,H6,263760.604,1,Bilateral
+15,EGY,2023,Customs trade value,745910000.0,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,745910000.0,USD,380,X,2709,H6,1372976935.119,1,Bilateral
+16,EGY,2023,Customs trade value,127785852.142,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,127785852.142,USD,380,X,2710,H6,,1,Bilateral
+17,EGY,2023,Customs trade value,216060000.0,USD,,,Published,bilateral_2023_X.json,Published series,Source-dependent,216060000.0,USD,380,X,2711,H6,321205690.476,1,Bilateral
+18,EGY,2023,Customs trade value,17253778.09,USD,7.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,17253778.09,USD,682,X,2701,H6,40886308.501,1,Bilateral
+19,EGY,2023,Customs trade value,311440380.2,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,311440380.2,USD,682,X,2710,H6,,1,Bilateral
+20,EGY,2023,Customs trade value,121977.0,USD,8.0,,Published,bilateral_2023_X.json,Published series,Source-dependent,121977.0,USD,842,X,2710,H6,63422.688,1,Bilateral
+21,EGY,2024,Customs trade value,639022000.0,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,639022000.0,USD,300,X,2709,H6,1151448962.863,1,Bilateral
+22,EGY,2024,Customs trade value,6247273.378,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,6247273.378,USD,300,X,2710,H6,6307245.741,1,Bilateral
+23,EGY,2024,Customs trade value,2720.0,USD,7.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,2720.0,USD,376,X,2701,H6,6835.298,1,Bilateral
+24,EGY,2024,Customs trade value,844703.5,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,844703.5,USD,376,X,2710,H6,478410.481,1,Bilateral
+25,EGY,2024,Customs trade value,603645000.0,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,603645000.0,USD,380,X,2709,H6,1087703411.131,1,Bilateral
+26,EGY,2024,Customs trade value,730955277.419,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,730955277.419,USD,380,X,2710,H6,782898668.794,1,Bilateral
+27,EGY,2024,Customs trade value,32295000.0,USD,,,Published,bilateral_2024_X.json,Published series,Source-dependent,32295000.0,USD,380,X,2711,H6,53678826.171,1,Bilateral
+28,EGY,2024,Customs trade value,4487535.22,USD,7.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,4487535.22,USD,682,X,2701,H6,11277073.381,1,Bilateral
+29,EGY,2024,Customs trade value,297148392.8,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,297148392.8,USD,682,X,2710,H6,212471808.905,1,Bilateral
+30,EGY,2024,Customs trade value,301898.0,USD,8.0,,Published,bilateral_2024_X.json,Published series,Source-dependent,301898.0,USD,842,X,2710,H6,178352.625,1,Bilateral
+31,EGY,2024,Customs trade value,34180000.0,USD,,,Published,bilateral_2024_X.json,Published series,Source-dependent,34180000.0,USD,842,X,2711,H6,57241815.612,1,Bilateral
+32,EGY,2002,Customs trade value,32376997.816,USD,7.0,,Published,trade_2002_M.json,Published series,Source-dependent,32376997.816,USD,0,M,2701,H0,785490998.174,1,All partners
+33,EGY,2002,Customs trade value,2766.851,USD,8.0,,Published,trade_2002_M.json,Published series,Source-dependent,2766.851,USD,0,M,2709,H0,15214.9,1,All partners
+34,EGY,2002,Customs trade value,140270160.457,USD,8.0,,Published,trade_2002_M.json,Published series,Source-dependent,140270160.457,USD,0,M,2710,H0,,0,All partners
+35,EGY,2002,Customs trade value,289780954.485,USD,,,Published,trade_2002_M.json,Published series,Source-dependent,289780954.485,USD,0,M,2711,H0,1161454804.477,1,All partners
+36,EGY,2003,Customs trade value,39446527.055,USD,7.0,,Published,trade_2003_M.json,Published series,Source-dependent,39446527.055,USD,0,M,2701,H0,1256756691.02,1,All partners
+37,EGY,2003,Customs trade value,1228.268,USD,8.0,,Published,trade_2003_M.json,Published series,Source-dependent,1228.268,USD,0,M,2709,H0,5680.933,1,All partners
+38,EGY,2003,Customs trade value,142904473.345,USD,8.0,,Published,trade_2003_M.json,Published series,Source-dependent,142904473.345,USD,0,M,2710,H0,,0,All partners
+39,EGY,2003,Customs trade value,375411033.452,USD,,,Published,trade_2003_M.json,Published series,Source-dependent,375411033.452,USD,0,M,2711,H0,,0,All partners
+40,EGY,2008,Customs trade value,15890633.701,USD,7.0,,Published,trade_2008_X.json,Published series,Source-dependent,15890633.701,USD,0,X,2701,H3,113648555.208,1,All partners
+41,EGY,2008,Customs trade value,2203387424.326,USD,8.0,,Published,trade_2008_X.json,Published series,Source-dependent,2203387424.326,USD,0,X,2709,H3,3048861401.506,1,All partners
+42,EGY,2008,Customs trade value,4964914915.328,USD,8.0,,Published,trade_2008_X.json,Published series,Source-dependent,4964914915.328,USD,0,X,2710,H3,4244542528.435,1,All partners
+43,EGY,2008,Customs trade value,4005078348.04,USD,,,Published,trade_2008_X.json,Published series,Source-dependent,4005078348.04,USD,0,X,2711,H3,6981023249.439,1,All partners
+44,EGY,2018,Customs trade value,348687464.266,USD,7.0,,Published,trade_2018_M.json,Published series,Source-dependent,348687464.266,USD,0,M,2701,H4,,0,All partners
+45,EGY,2018,Customs trade value,3544088106.03,USD,8.0,,Published,trade_2018_M.json,Published series,Source-dependent,3544088106.03,USD,0,M,2709,H4,6729182044.777,1,All partners
+46,EGY,2018,Customs trade value,7058047611.097,USD,8.0,,Published,trade_2018_M.json,Published series,Source-dependent,7058047611.097,USD,0,M,2710,H4,9139311265.831,1,All partners
+47,EGY,2018,Customs trade value,2407870533.926,USD,,,Published,trade_2018_M.json,Published series,Source-dependent,2407870533.926,USD,0,M,2711,H4,,0,All partners
+48,EGY,2020,Customs trade value,14403378.348,USD,7.0,,Published,trade_2020_X.json,Published series,Source-dependent,14403378.348,USD,0,X,2701,H4,69182170.377,1,All partners
+49,EGY,2020,Customs trade value,1191878164.579,USD,8.0,,Published,trade_2020_X.json,Published series,Source-dependent,1191878164.579,USD,0,X,2709,H4,3930226228.592,1,All partners
+50,EGY,2020,Customs trade value,4212686929.077,USD,8.0,,Published,trade_2020_X.json,Published series,Source-dependent,4212686929.077,USD,0,X,2710,H4,5283229348.703,1,All partners
+51,EGY,2020,Customs trade value,497716149.96,USD,,,Published,trade_2020_X.json,Published series,Source-dependent,497716149.96,USD,0,X,2711,H4,1789072121.819,1,All partners
+52,EGY,2021,Customs trade value,206006415.065,USD,7.0,,Published,trade_2021_M.json,Published series,Source-dependent,206006415.065,USD,0,M,2701,H4,1757080420.989,1,All partners
+53,EGY,2021,Customs trade value,3738263416.375,USD,8.0,,Published,trade_2021_M.json,Published series,Source-dependent,3738263416.375,USD,0,M,2709,H4,7365601523.165,1,All partners
+54,EGY,2021,Customs trade value,4141496348.913,USD,8.0,,Published,trade_2021_M.json,Published series,Source-dependent,4141496348.913,USD,0,M,2710,H4,5702102462.808,1,All partners
+55,EGY,2021,Customs trade value,2322036259.9,USD,,,Published,trade_2021_M.json,Published series,Source-dependent,2322036259.9,USD,0,M,2711,H4,4097527142.491,1,All partners
+56,CHN,2023,Customs trade value,41390469307.0,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,41390469307.0,USD,0,M,2701,H6,202760861487.354,1,All partners
+57,CHN,2023,Customs trade value,1483876319.0,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,1483876319.0,USD,842,M,2701,H6,6825828328.0,0,Bilateral
+58,DEU,2023,Customs trade value,7118308930.145,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,7118308930.145,USD,0,M,2701,H6,30568539600.51,1,All partners
+59,DEU,2023,Customs trade value,17351563.492,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,17351563.492,USD,156,M,2701,H6,36325388.0,0,Bilateral
+60,DEU,2023,Customs trade value,853162.923,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,853162.923,USD,380,M,2701,H6,1961100.0,0,Bilateral
+61,DEU,2023,Customs trade value,2253718610.666,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,2253718610.666,USD,842,M,2701,H6,9263768444.0,0,Bilateral
+62,SAU,2023,Customs trade value,58624421.201,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,58624421.201,USD,0,M,2701,H6,148503987.169,1,All partners
+63,SAU,2023,Customs trade value,3769383.106,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,3769383.106,USD,156,M,2701,H6,10161388.378,1,Bilateral
+64,SAU,2023,Customs trade value,173033.862,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,173033.862,USD,380,M,2701,H6,931277.048,1,Bilateral
+65,SAU,2023,Customs trade value,101034.131,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,101034.131,USD,842,M,2701,H6,231402.743,1,Bilateral
+66,EGY,2023,Customs trade value,587049368.745,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,587049368.745,USD,0,M,2701,H6,2398949519.029,1,All partners
+67,USA,2023,Customs trade value,592891476.0,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,592891476.0,USD,0,M,2701,H6,3580396000.0,0,All partners
+68,EGY,2023,Customs trade value,101535.835,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,101535.835,USD,156,M,2701,H6,334666.955,1,Bilateral
+69,USA,2023,Customs trade value,20936467.0,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,20936467.0,USD,156,M,2701,H6,159287000.0,0,Bilateral
+70,EGY,2023,Customs trade value,38.117,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,38.117,USD,276,M,2701,H6,205.149,1,Bilateral
+71,USA,2023,Customs trade value,6240.0,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,6240.0,USD,276,M,2701,H6,61000.0,0,Bilateral
+72,EGY,2023,Customs trade value,429814377.309,USD,7.0,,Published,trade_multi_2023_M_2701.json,Published series,Source-dependent,429814377.309,USD,842,M,2701,H6,1810543450.582,1,Bilateral
+73,CHN,2023,Customs trade value,337644667180.0,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,337644667180.0,USD,0,M,2709,H6,553991815980.023,1,All partners
+74,CHN,2023,Customs trade value,2377.0,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,2377.0,USD,156,M,2709,H6,757.0,0,Bilateral
+75,CHN,2023,Customs trade value,9087793856.0,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,9087793856.0,USD,842,M,2709,H6,14247728936.046,1,Bilateral
+76,DEU,2023,Customs trade value,46164915121.143,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,46164915121.143,USD,0,M,2709,H6,72957539510.0,0,All partners
+77,DEU,2023,Customs trade value,38209212.336,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,38209212.336,USD,380,M,2709,H6,85677154.0,0,Bilateral
+78,DEU,2023,Customs trade value,8790287523.402,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,8790287523.402,USD,842,M,2709,H6,13387175901.0,0,Bilateral
+79,EGY,2023,Customs trade value,1736648110.0,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,1736648110.0,USD,0,M,2709,H6,2793536264.639,1,All partners
+80,USA,2023,Customs trade value,172426221223.0,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,172426221223.0,USD,0,M,2709,H6,370391660223.0,0,All partners
+81,USA,2023,Customs trade value,3581.0,USD,8.0,,Published,trade_multi_2023_M_2709.json,Published series,Source-dependent,3581.0,USD,276,M,2709,H6,4293.0,0,Bilateral
+82,CHN,2023,Customs trade value,27953524124.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,27953524124.0,USD,0,M,2710,H6,47691470321.538,1,All partners
+83,CHN,2023,Customs trade value,64328177.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,64328177.0,USD,156,M,2710,H6,78602812.0,0,Bilateral
+84,CHN,2023,Customs trade value,144407634.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,144407634.0,USD,276,M,2710,H6,30224771.0,0,Bilateral
+85,CHN,2023,Customs trade value,238724907.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,238724907.0,USD,380,M,2710,H6,515333507.722,1,Bilateral
+86,CHN,2023,Customs trade value,165588224.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,165588224.0,USD,842,M,2710,H6,111309235.0,0,Bilateral
+87,DEU,2023,Customs trade value,32587469357.747,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,32587469357.747,USD,0,M,2710,H6,38024240945.756,1,All partners
+88,DEU,2023,Customs trade value,69037344.818,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,69037344.818,USD,156,M,2710,H6,68180884.934,1,Bilateral
+89,DEU,2023,Customs trade value,210462027.551,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,210462027.551,USD,380,M,2710,H6,114435878.551,1,Bilateral
+90,DEU,2023,Customs trade value,1646316304.729,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,1646316304.729,USD,842,M,2710,H6,2082662443.708,1,Bilateral
+91,SAU,2023,Customs trade value,14776736280.182,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,14776736280.182,USD,0,M,2710,H6,15384685607.36,1,All partners
+92,SAU,2023,Customs trade value,34595149.002,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,34595149.002,USD,156,M,2710,H6,34640936.969,1,Bilateral
+93,SAU,2023,Customs trade value,17695125.158,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,17695125.158,USD,276,M,2710,H6,9025601.101,1,Bilateral
+94,SAU,2023,Customs trade value,19980861.367,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,19980861.367,USD,380,M,2710,H6,10380433.338,1,Bilateral
+95,SAU,2023,Customs trade value,56756774.314,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,56756774.314,USD,842,M,2710,H6,29019811.651,1,Bilateral
+96,EGY,2023,Customs trade value,6534846150.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,6534846150.0,USD,0,M,2710,H6,6771981379.567,1,All partners
+97,USA,2023,Customs trade value,69024978147.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,69024978147.0,USD,0,M,2710,H6,105421388390.733,1,All partners
+98,USA,2023,Customs trade value,135897445.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,135897445.0,USD,156,M,2710,H6,162893612.0,0,Bilateral
+99,USA,2023,Customs trade value,372771430.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,372771430.0,USD,276,M,2710,H6,341269477.822,1,Bilateral
+100,EGY,2023,Customs trade value,502713088.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,502713088.0,USD,380,M,2710,H6,533028179.231,1,Bilateral
+101,USA,2023,Customs trade value,2130277292.0,USD,8.0,,Published,trade_multi_2023_M_2710.json,Published series,Source-dependent,2130277292.0,USD,380,M,2710,H6,3117134236.0,0,Bilateral
+102,CHN,2023,Customs trade value,19440506399.0,USD,9.0,,Published,trade_multi_2023_M_271121.json,Published series,Source-dependent,19440506399.0,USD,0,M,271121,H6,28946215663.047,1,All partners
+103,CHN,2023,Customs trade value,52400.0,USD,9.0,,Published,trade_multi_2023_M_271121.json,Published series,Source-dependent,52400.0,USD,842,M,271121,H6,78021.718,1,Bilateral
+104,DEU,2023,Customs trade value,26363357295.245,USD,9.0,,Published,trade_multi_2023_M_271121.json,Published series,Source-dependent,26363357295.245,USD,0,M,271121,H6,39318248600.0,0,All partners
+105,SAU,2023,Customs trade value,72570.665,USD,9.0,,Published,trade_multi_2023_M_271121.json,Published series,Source-dependent,72570.665,USD,0,M,271121,H6,106830.714,1,All partners
+106,SAU,2023,Customs trade value,71170.132,USD,9.0,,Published,trade_multi_2023_M_271121.json,Published series,Source-dependent,71170.132,USD,156,M,271121,H6,104769.0,1,Bilateral
+107,USA,2023,Customs trade value,12202989577.0,USD,9.0,,Published,trade_multi_2023_M_271121.json,Published series,Source-dependent,12202989577.0,USD,0,M,271121,H6,18169813109.803,1,All partners
+108,CHN,2023,Customs trade value,843802125.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,843802125.0,USD,0,X,2709,H6,1420845300.0,0,All partners
+109,DEU,2023,Customs trade value,1229428.075,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,1229428.075,USD,0,X,2709,H6,2640400.0,0,All partners
+110,SAU,2023,Customs trade value,175993253253.989,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,175993253253.989,USD,0,X,2709,H6,323946156311.474,1,All partners
+111,EGY,2023,Customs trade value,2638393000.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,2638393000.0,USD,0,X,2709,H6,4856420660.374,1,All partners
+112,EGY,2023,Customs trade value,396818000.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,396818000.0,USD,156,X,2709,H6,730412464.56,1,Bilateral
+113,USA,2023,Customs trade value,117160520564.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,117160520564.0,USD,0,X,2709,H6,235677354408.0,0,All partners
+114,USA,2023,Customs trade value,13107151437.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,13107151437.0,USD,156,X,2709,H6,26672288319.0,0,Bilateral
+115,USA,2023,Customs trade value,3167318055.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,3167318055.0,USD,276,X,2709,H6,6161639073.0,0,Bilateral
+116,USA,2023,Customs trade value,4433046618.0,USD,8.0,,Published,trade_multi_2023_X_2709.json,Published series,Source-dependent,4433046618.0,USD,380,X,2709,H6,10274282670.0,0,Bilateral
+117,CHN,2023,Customs trade value,48255582041.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,48255582041.0,USD,0,X,2710,H6,62693784912.683,1,All partners
+118,CHN,2023,Customs trade value,241348772.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,241348772.0,USD,276,X,2710,H6,288178248.513,1,Bilateral
+119,CHN,2023,Customs trade value,24880538.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,24880538.0,USD,380,X,2710,H6,36762963.0,0,Bilateral
+120,CHN,2023,Customs trade value,838668299.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,838668299.0,USD,842,X,2710,H6,958276552.822,1,Bilateral
+121,DEU,2023,Customs trade value,20261817517.799,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,20261817517.799,USD,0,X,2710,H6,20167579674.978,1,All partners
+122,DEU,2023,Customs trade value,146355480.28,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,146355480.28,USD,156,X,2710,H6,37081131.981,1,Bilateral
+123,DEU,2023,Customs trade value,166427600.398,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,166427600.398,USD,380,X,2710,H6,77533364.333,1,Bilateral
+124,DEU,2023,Customs trade value,142706924.098,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,142706924.098,USD,842,X,2710,H6,32002076.109,1,Bilateral
+125,SAU,2023,Customs trade value,60961930352.523,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,60961930352.523,USD,0,X,2710,H6,66804881416.885,1,All partners
+126,EGY,2023,Customs trade value,1968454713.859,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,1968454713.859,USD,0,X,2710,H6,,0,All partners
+127,EGY,2023,Customs trade value,609150.7,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,609150.7,USD,156,X,2710,H6,339647.102,1,Bilateral
+128,EGY,2023,Customs trade value,1134907.32,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,1134907.32,USD,276,X,2710,H6,581656.77,1,Bilateral
+129,USA,2023,Customs trade value,112880226329.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,112880226329.0,USD,0,X,2710,H6,169113676778.0,0,All partners
+130,USA,2023,Customs trade value,173944934.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,173944934.0,USD,156,X,2710,H6,229438133.0,0,Bilateral
+131,USA,2023,Customs trade value,136292408.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,136292408.0,USD,276,X,2710,H6,215909877.0,0,Bilateral
+132,USA,2023,Customs trade value,89301507.0,USD,8.0,,Published,trade_multi_2023_X_2710.json,Published series,Source-dependent,89301507.0,USD,380,X,2710,H6,166369172.0,0,Bilateral
+133,CHN,2023,Customs trade value,1014406284.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,1014406284.0,USD,0,X,271111,H6,1151810809.0,0,All partners
+134,CHN,2023,Customs trade value,5759194.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,5759194.0,USD,276,X,271111,H6,8287400.0,0,Bilateral
+135,CHN,2023,Customs trade value,921010.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,921010.0,USD,842,X,271111,H6,759668.0,0,Bilateral
+136,DEU,2023,Customs trade value,3866807.506,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,3866807.506,USD,0,X,271111,H6,3303836.0,0,All partners
+137,EGY,2023,Customs trade value,2565664000.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,2565664000.0,USD,0,X,271111,H6,3687826451.084,1,All partners
+138,EGY,2023,Customs trade value,182550000.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,182550000.0,USD,156,X,271111,H6,262393173.325,1,Bilateral
+139,EGY,2023,Customs trade value,136710000.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,136710000.0,USD,380,X,271111,H6,196503811.149,1,Bilateral
+140,USA,2023,Customs trade value,34267727567.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,34267727567.0,USD,0,X,271111,H6,48909823412.981,1,All partners
+141,USA,2023,Customs trade value,1716629881.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,1716629881.0,USD,156,X,271111,H6,2450120574.263,1,Bilateral
+142,USA,2023,Customs trade value,1928871499.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,1928871499.0,USD,276,X,271111,H6,2753049913.157,1,Bilateral
+143,USA,2023,Customs trade value,1539626188.0,USD,9.0,,Published,trade_multi_2023_X_271111.json,Published series,Source-dependent,1539626188.0,USD,380,X,271111,H6,2197485807.305,1,Bilateral
+144,CHN,2023,Customs trade value,2042482526.0,USD,9.0,,Published,trade_multi_2023_X_271121.json,Published series,Source-dependent,2042482526.0,USD,0,X,271121,H6,3513096780.0,0,All partners
+145,DEU,2023,Customs trade value,3133298000.328,USD,9.0,,Published,trade_multi_2023_X_271121.json,Published series,Source-dependent,3133298000.328,USD,0,X,271121,H6,6356246855.0,0,All partners
+146,USA,2023,Customs trade value,7701647248.0,USD,9.0,,Published,trade_multi_2023_X_271121.json,Published series,Source-dependent,7701647248.0,USD,0,X,271121,H6,12838282943.424,1,All partners
+147,CHN,2024,Customs trade value,40485070365.0,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,40485070365.0,USD,0,M,2701,H6,352228430343.264,1,All partners
+148,CHN,2024,Customs trade value,1968134731.0,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,1968134731.0,USD,842,M,2701,H6,12131531064.0,0,Bilateral
+149,DEU,2024,Customs trade value,5096661246.9,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,5096661246.9,USD,0,M,2701,H6,24984062681.257,1,All partners
+150,DEU,2024,Customs trade value,8749094.201,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,8749094.201,USD,156,M,2701,H6,20961408.0,0,Bilateral
+151,DEU,2024,Customs trade value,425201.769,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,425201.769,USD,380,M,2701,H6,1073254.0,0,Bilateral
+152,DEU,2024,Customs trade value,1635991900.615,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,1635991900.615,USD,842,M,2701,H6,7590071642.543,1,Bilateral
+153,SAU,2024,Customs trade value,52028064.033,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,52028064.033,USD,0,M,2701,H6,143109722.129,1,All partners
+154,SAU,2024,Customs trade value,1568562.627,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,1568562.627,USD,156,M,2701,H6,1979746.0,0,Bilateral
+155,SAU,2024,Customs trade value,244813.594,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,244813.594,USD,380,M,2701,H6,404009.737,1,Bilateral
+156,SAU,2024,Customs trade value,236632.527,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,236632.527,USD,842,M,2701,H6,93340.248,1,Bilateral
+157,EGY,2024,Customs trade value,611531860.473,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,611531860.473,USD,0,M,2701,H6,2703105810.355,1,All partners
+158,EGY,2024,Customs trade value,27881.833,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,27881.833,USD,156,M,2701,H6,76184.851,1,Bilateral
+159,EGY,2024,Customs trade value,5.295,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,5.295,USD,276,M,2701,H6,32.315,1,Bilateral
+160,EGY,2024,Customs trade value,167394.087,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,167394.087,USD,380,M,2701,H6,738729.445,1,Bilateral
+161,EGY,2024,Customs trade value,501433617.434,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,501433617.434,USD,842,M,2701,H6,2264070131.708,1,Bilateral
+162,USA,2024,Customs trade value,367068877.0,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,367068877.0,USD,0,M,2701,H6,1748809000.0,0,All partners
+163,USA,2024,Customs trade value,10892337.0,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,10892337.0,USD,156,M,2701,H6,68124000.0,0,Bilateral
+164,USA,2024,Customs trade value,100971.0,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,100971.0,USD,276,M,2701,H6,359000.0,0,Bilateral
+165,USA,2024,Customs trade value,6723.0,USD,7.0,,Published,trade_multi_2024_M_2701.json,Published series,Source-dependent,6723.0,USD,380,M,2701,H6,11000.0,0,Bilateral
+166,CHN,2024,Customs trade value,325186599333.0,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,325186599333.0,USD,0,M,2709,H6,553231901236.0,0,All partners
+167,CHN,2024,Customs trade value,6019333900.0,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,6019333900.0,USD,842,M,2709,H6,9639382000.0,0,Bilateral
+168,DEU,2024,Customs trade value,48432788491.345,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,48432788491.345,USD,0,M,2709,H6,78536959203.0,0,All partners
+169,DEU,2024,Customs trade value,49380292.332,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,49380292.332,USD,380,M,2709,H6,115053445.0,0,Bilateral
+170,DEU,2024,Customs trade value,9157987201.503,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,9157987201.503,USD,842,M,2709,H6,14277135915.0,0,Bilateral
+171,EGY,2024,Customs trade value,825180000.0,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,825180000.0,USD,0,M,2709,H6,1313685867.625,1,All partners
+172,USA,2024,Customs trade value,174423623898.0,USD,8.0,,Published,trade_multi_2024_M_2709.json,Published series,Source-dependent,174423623898.0,USD,0,M,2709,H6,375657066222.0,0,All partners
+173,CHN,2024,Customs trade value,29339995075.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,29339995075.0,USD,0,M,2710,H6,48228717459.942,1,All partners
+174,CHN,2024,Customs trade value,9990474.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,9990474.0,USD,156,M,2710,H6,10526930.404,1,Bilateral
+175,CHN,2024,Customs trade value,144299812.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,144299812.0,USD,276,M,2710,H6,30930168.0,0,Bilateral
+176,CHN,2024,Customs trade value,49925894.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,49925894.0,USD,380,M,2710,H6,81820886.663,1,Bilateral
+177,CHN,2024,Customs trade value,426441774.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,426441774.0,USD,842,M,2710,H6,461576203.0,0,Bilateral
+178,DEU,2024,Customs trade value,26650595354.952,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,26650595354.952,USD,0,M,2710,H6,32625164613.465,1,All partners
+179,DEU,2024,Customs trade value,64038003.353,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,64038003.353,USD,156,M,2710,H6,78744821.128,1,Bilateral
+180,DEU,2024,Customs trade value,193338851.42,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,193338851.42,USD,380,M,2710,H6,166553230.39,1,Bilateral
+181,DEU,2024,Customs trade value,2220871839.984,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,2220871839.984,USD,842,M,2710,H6,2920461409.294,1,Bilateral
+182,SAU,2024,Customs trade value,12691409847.781,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,12691409847.781,USD,0,M,2710,H6,20301429848.113,1,All partners
+183,SAU,2024,Customs trade value,8003693.133,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,8003693.133,USD,156,M,2710,H6,2576252.667,1,Bilateral
+184,SAU,2024,Customs trade value,16244002.794,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,16244002.794,USD,276,M,2710,H6,2788167.485,1,Bilateral
+185,SAU,2024,Customs trade value,172587283.419,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,172587283.419,USD,380,M,2710,H6,215138249.0,0,Bilateral
+186,SAU,2024,Customs trade value,68600807.085,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,68600807.085,USD,842,M,2710,H6,37355105.177,1,Bilateral
+187,EGY,2024,Customs trade value,9248473831.424,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,9248473831.424,USD,0,M,2710,H6,8734650239.541,1,All partners
+188,EGY,2024,Customs trade value,5163094.392,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,5163094.392,USD,156,M,2710,H6,3188972.997,1,Bilateral
+189,EGY,2024,Customs trade value,10094722.794,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,10094722.794,USD,276,M,2710,H6,5594009.038,1,Bilateral
+190,EGY,2024,Customs trade value,801656549.113,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,801656549.113,USD,380,M,2710,H6,719353063.471,1,Bilateral
+191,EGY,2024,Customs trade value,37093977.71,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,37093977.71,USD,842,M,2710,H6,19360140.217,1,Bilateral
+192,USA,2024,Customs trade value,58719008261.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,58719008261.0,USD,0,M,2710,H6,92595662858.392,1,All partners
+193,USA,2024,Customs trade value,349828531.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,349828531.0,USD,156,M,2710,H6,468288436.533,1,Bilateral
+194,USA,2024,Customs trade value,459056032.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,459056032.0,USD,276,M,2710,H6,499047700.164,1,Bilateral
+195,USA,2024,Customs trade value,1011734893.0,USD,8.0,,Published,trade_multi_2024_M_2710.json,Published series,Source-dependent,1011734893.0,USD,380,M,2710,H6,1541412898.251,1,Bilateral
+196,CHN,2024,Customs trade value,44057222716.0,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,44057222716.0,USD,0,M,271111,H6,76572092210.0,0,All partners
+197,CHN,2024,Customs trade value,2411971641.0,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,2411971641.0,USD,842,M,271111,H6,4153286000.0,0,Bilateral
+198,DEU,2024,Customs trade value,2936565953.098,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,2936565953.098,USD,0,M,271111,H6,4789712121.0,0,All partners
+199,SAU,2024,Customs trade value,207270.128,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,207270.128,USD,0,M,271111,H6,130543.0,0,All partners
+200,SAU,2024,Customs trade value,185291.462,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,185291.462,USD,156,M,271111,H6,123073.0,0,Bilateral
+201,EGY,2024,Customs trade value,4900650000.0,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,4900650000.0,USD,0,M,271111,H6,9286657898.641,1,All partners
+202,EGY,2024,Customs trade value,1692900000.0,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,1692900000.0,USD,842,M,271111,H6,3208019988.493,1,Bilateral
+203,USA,2024,Customs trade value,988426376.0,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,988426376.0,USD,0,M,271111,H6,1873053087.224,1,All partners
+204,USA,2024,Customs trade value,701964.0,USD,9.0,,Published,trade_multi_2024_M_271111.json,Published series,Source-dependent,701964.0,USD,156,M,271111,H6,1330211.202,1,Bilateral
+205,CHN,2024,Customs trade value,21160543901.0,USD,9.0,,Published,trade_multi_2024_M_271121.json,Published series,Source-dependent,21160543901.0,USD,0,M,271121,H6,41940230773.724,1,All partners
+206,DEU,2024,Customs trade value,18824370032.156,USD,9.0,,Published,trade_multi_2024_M_271121.json,Published series,Source-dependent,18824370032.156,USD,0,M,271121,H6,33711831175.0,0,All partners
+207,SAU,2024,Customs trade value,72144.532,USD,9.0,,Published,trade_multi_2024_M_271121.json,Published series,Source-dependent,72144.532,USD,0,M,271121,H6,94715.0,0,All partners
+208,SAU,2024,Customs trade value,72144.532,USD,9.0,,Published,trade_multi_2024_M_271121.json,Published series,Source-dependent,72144.532,USD,156,M,271121,H6,94715.0,0,Bilateral
+209,USA,2024,Customs trade value,6199296140.0,USD,9.0,,Published,trade_multi_2024_M_271121.json,Published series,Source-dependent,6199296140.0,USD,0,M,271121,H6,12287014547.578,1,All partners
+210,CHN,2024,Customs trade value,1272124160.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,1272124160.0,USD,0,X,2701,H6,,0,All partners
+211,CHN,2024,Customs trade value,56800.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,56800.0,USD,276,X,2701,H6,180000.0,0,Bilateral
+212,CHN,2024,Customs trade value,5090668.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,5090668.0,USD,380,X,2701,H6,24886100.0,0,Bilateral
+213,CHN,2024,Customs trade value,11935.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,11935.0,USD,842,X,2701,H6,15475.0,0,Bilateral
+214,DEU,2024,Customs trade value,206577492.877,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,206577492.877,USD,0,X,2701,H6,1028229348.818,1,All partners
+215,DEU,2024,Customs trade value,377327.276,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,377327.276,USD,380,X,2701,H6,705326.829,1,Bilateral
+216,DEU,2024,Customs trade value,5418.405,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,5418.405,USD,842,X,2701,H6,2975.0,0,Bilateral
+217,SAU,2024,Customs trade value,3688682.041,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,3688682.041,USD,0,X,2701,H6,15439240.0,0,All partners
+218,EGY,2024,Customs trade value,21500630.09,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,21500630.09,USD,0,X,2701,H6,54032528.604,1,All partners
+219,USA,2024,Customs trade value,14215235275.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,14215235275.0,USD,0,X,2701,H6,100913165674.486,1,All partners
+220,USA,2024,Customs trade value,1524544277.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,1524544277.0,USD,156,X,2701,H6,10786946919.941,1,Bilateral
+221,USA,2024,Customs trade value,309911477.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,309911477.0,USD,276,X,2701,H6,1880427061.04,1,Bilateral
+222,USA,2024,Customs trade value,298295382.0,USD,7.0,,Published,trade_multi_2024_X_2701.json,Published series,Source-dependent,298295382.0,USD,380,X,2701,H6,1776110749.294,1,Bilateral
+223,CHN,2024,Customs trade value,1178947474.0,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,1178947474.0,USD,0,X,2709,H6,2089129800.0,0,All partners
+224,DEU,2024,Customs trade value,1173458.548,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,1173458.548,USD,0,X,2709,H6,2751071.942,1,All partners
+225,SAU,2024,Customs trade value,179494074921.181,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,179494074921.181,USD,0,X,2709,H6,300558000000.0,0,All partners
+226,EGY,2024,Customs trade value,1408882000.0,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,1408882000.0,USD,0,X,2709,H6,2538653939.452,1,All partners
+227,USA,2024,Customs trade value,118499361483.0,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,118499361483.0,USD,0,X,2709,H6,238788419322.0,0,All partners
+228,USA,2024,Customs trade value,6159562800.0,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,6159562800.0,USD,156,X,2709,H6,12605074323.0,0,Bilateral
+229,USA,2024,Customs trade value,3891127704.0,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,3891127704.0,USD,276,X,2709,H6,7632746982.0,0,Bilateral
+230,USA,2024,Customs trade value,3733700150.0,USD,8.0,,Published,trade_multi_2024_X_2709.json,Published series,Source-dependent,3733700150.0,USD,380,X,2709,H6,7511889810.0,0,Bilateral
+231,CHN,2024,Customs trade value,482123906.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,482123906.0,USD,0,X,271111,H6,753320605.0,0,All partners
+232,CHN,2024,Customs trade value,4008547.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,4008547.0,USD,276,X,271111,H6,6321110.0,0,Bilateral
+233,CHN,2024,Customs trade value,8316698.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,8316698.0,USD,842,X,271111,H6,9262130.0,0,Bilateral
+234,DEU,2024,Customs trade value,12013683.103,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,12013683.103,USD,0,X,271111,H6,16750392.0,0,All partners
+235,SAU,2024,Customs trade value,1711038550.557,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,1711038550.557,USD,0,X,271111,H6,2810021875.027,1,All partners
+236,EGY,2024,Customs trade value,313820000.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,313820000.0,USD,0,X,271111,H6,525559583.832,1,All partners
+237,EGY,2024,Customs trade value,24971000.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,24971000.0,USD,380,X,271111,H6,41819349.843,1,Bilateral
+238,EGY,2024,Customs trade value,34180000.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,34180000.0,USD,842,X,271111,H6,57241815.612,1,Bilateral
+239,USA,2024,Customs trade value,28900889054.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,28900889054.0,USD,0,X,271111,H6,48400800534.045,1,All partners
+240,USA,2024,Customs trade value,1693027494.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,1693027494.0,USD,156,X,271111,H6,2835341358.622,1,Bilateral
+241,USA,2024,Customs trade value,1913706991.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,1913706991.0,USD,276,X,271111,H6,3204916989.887,1,Bilateral
+242,USA,2024,Customs trade value,1145215540.0,USD,9.0,,Published,trade_multi_2024_X_271111.json,Published series,Source-dependent,1145215540.0,USD,380,X,271111,H6,1917911549.934,1,Bilateral
+243,CHN,2024,Customs trade value,2023630043.0,USD,9.0,,Published,trade_multi_2024_X_271121.json,Published series,Source-dependent,2023630043.0,USD,0,X,271121,H6,,0,All partners
+244,DEU,2024,Customs trade value,2713288707.857,USD,9.0,,Published,trade_multi_2024_X_271121.json,Published series,Source-dependent,2713288707.857,USD,0,X,271121,H6,6667645308.0,0,All partners
+245,SAU,2024,Customs trade value,311825320.471,USD,9.0,,Published,trade_multi_2024_X_271121.json,Published series,Source-dependent,311825320.471,USD,0,X,271121,H6,649377840.417,1,All partners
+246,USA,2024,Customs trade value,5314549641.0,USD,9.0,,Published,trade_multi_2024_X_271121.json,Published series,Source-dependent,5314549641.0,USD,0,X,271121,H6,11067577076.323,1,All partners
+247,USA,2024,Customs trade value,32500.0,USD,9.0,,Published,trade_multi_2024_X_271121.json,Published series,Source-dependent,32500.0,USD,276,X,271121,H6,67681.418,1,Bilateral

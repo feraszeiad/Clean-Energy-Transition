@@ -1,0 +1,4 @@
+ScenarioID,DemandGrowth,RealGDPGrowth,PopulationGrowth,HistoricalIntensityGrowth,AnnualEfficiencyGain,FinalDemandGrowth,WindCF,SolarCF,HydroCF,NuclearCF,BalanceBaseYear,Basis
+1,0.031973904820273194,0.041832121179011604,0.016194158530945846,-0.03395417791340018,0.0,0.006457567980604262,0.35,0.25,0.58,0.85,2023,"Net imports and combustion are conditional on demand, domestic production and fuel displacement."
+2,0.031973904820273194,0.041832121179011604,0.016194158530945846,-0.03395417791340018,0.005,0.0014252801407013127,0.48558824511854676,0.25,0.58,0.85,2023,"Net imports and combustion are conditional on demand, domestic production and fuel displacement."
+3,0.0349739048202732,0.041832121179011604,0.016194158530945846,-0.03395417791340018,0.012,-0.005619922835162994,0.5158328978349177,0.25,0.58,0.85,2023,"Net imports and combustion are conditional on demand, domestic production and fuel displacement."
