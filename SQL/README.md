@@ -7,11 +7,6 @@ GO
 USE CleanEnergyTransition;
 GO
 
-create database energy_project;
-
-use energy_project;
-go
-
 select * from dbo.dimcountry;
 select * from dbo.dimenergysource;
 select * from dbo.dimregion;
