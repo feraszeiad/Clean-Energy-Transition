@@ -7,7 +7,6 @@ GO
 USE CleanEnergyTransition;
 GO
 
--- هنا يكون الكود بدون أي comments
 create database energy_project;
 
 use energy_project;
@@ -63,13 +62,13 @@ alter table dbo.dimsector
 add constraint pk_dimsector primary key (sectorid);
 
 -----------------------------------------------
--- DimRegion -> DimCountry
+
 ALTER TABLE dbo.dimcountry
 ADD CONSTRAINT fk_dimcountry_dimregion
 FOREIGN KEY (regionid)
 REFERENCES dbo.dimregion(regionid);
 
--- DimEnergySource Foreign Keys
+
 ALTER TABLE dbo.[FactGenerationCost$]
 ADD CONSTRAINT fk_factgenerationcost_energy_source
 FOREIGN KEY (EnergySourceID)
