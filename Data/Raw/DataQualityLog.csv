@@ -1,0 +1,11 @@
+IssueID,PracticeTable,PracticeRow,ColumnName,BeforeValue,AfterValue,Issue
+1,PracticeGeneration,1,Value,30.0,None,Missing quantity
+2,PracticeGeneration,2,CountryName,Egypt,Arab Rep. of Egypt,Country alias
+3,PracticeGeneration,3,EnergySourceName,Solar Energy,PV,Technology alias
+4,PracticeGeneration,4,Unit,GWh,TWh,Mixed unit
+5,PracticeGeneration,5,Year,2014,30/06/2014,Mixed date and period basis
+6,PracticeGeneration,6,CountryName,Egypt, Egypt ,Whitespace
+7,PracticeGeneration,7,EnergySourceName,Solar Energy,sOLar EnErGy,Capitalization
+8,PracticeGeneration,4,Value,30.0,0.03,Quantity converted with mixed unit
+9,PracticeGeneration,127,Value,195650.0,19565000.0,Extreme outlier
+10,PracticeGeneration,11,entire row,one occurrence,two occurrences,Duplicate row
