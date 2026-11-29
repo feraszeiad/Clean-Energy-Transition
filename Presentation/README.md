@@ -1,3 +1,7 @@
 # Project Presentation
 
-This folder contains the presentation summarizing the Clean Energy Transition project, its objectives, methodology, analysis, and key findings.
+This presentation provides an overview of the Clean Energy Transition project in Egypt, highlighting its objectives, data analysis, methodology, and key insights.
+
+## View Presentation
+
+[View the presentation on Canva](https://www.canva.com/design/DAHbx2EcLgk/LCEcHaCvrglTs81Uw79pXA/edit)
