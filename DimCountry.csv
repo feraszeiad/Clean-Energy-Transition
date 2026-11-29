@@ -1,0 +1,250 @@
+CountryID,CountryName,RegionID,M49
+AFG,Afghanistan,Southern Asia,4
+ALA,Åland Islands,Northern Europe,248
+ALB,Albania,Southern Europe,8
+DZA,Algeria,Northern Africa,12
+ASM,American Samoa,Polynesia,16
+AND,Andorra,Southern Europe,20
+AGO,Angola,Sub-Saharan Africa,24
+AIA,Anguilla,Latin America and the Caribbean,660
+ATA,Antarctica,Antarctica,10
+ATG,Antigua and Barbuda,Latin America and the Caribbean,28
+ARG,Argentina,Latin America and the Caribbean,32
+ARM,Armenia,Western Asia,51
+ABW,Aruba,Latin America and the Caribbean,533
+AUS,Australia,Australia and New Zealand,36
+AUT,Austria,Western Europe,40
+AZE,Azerbaijan,Western Asia,31
+BHS,Bahamas,Latin America and the Caribbean,44
+BHR,Bahrain,Western Asia,48
+BGD,Bangladesh,Southern Asia,50
+BRB,Barbados,Latin America and the Caribbean,52
+BLR,Belarus,Eastern Europe,112
+BEL,Belgium,Western Europe,56
+BLZ,Belize,Latin America and the Caribbean,84
+BEN,Benin,Sub-Saharan Africa,204
+BMU,Bermuda,Northern America,60
+BTN,Bhutan,Southern Asia,64
+BOL,"Bolivia, Plurinational State of",Latin America and the Caribbean,68
+BES,"Bonaire, Sint Eustatius and Saba",Latin America and the Caribbean,535
+BIH,Bosnia and Herzegovina,Southern Europe,70
+BWA,Botswana,Sub-Saharan Africa,72
+BVT,Bouvet Island,Latin America and the Caribbean,74
+BRA,Brazil,Latin America and the Caribbean,76
+IOT,British Indian Ocean Territory,Sub-Saharan Africa,86
+BRN,Brunei Darussalam,South-eastern Asia,96
+BGR,Bulgaria,Eastern Europe,100
+BFA,Burkina Faso,Sub-Saharan Africa,854
+BDI,Burundi,Sub-Saharan Africa,108
+CPV,Cabo Verde,Sub-Saharan Africa,132
+KHM,Cambodia,South-eastern Asia,116
+CMR,Cameroon,Sub-Saharan Africa,120
+CAN,Canada,Northern America,124
+CYM,Cayman Islands,Latin America and the Caribbean,136
+CAF,Central African Republic,Sub-Saharan Africa,140
+TCD,Chad,Sub-Saharan Africa,148
+CHL,Chile,Latin America and the Caribbean,152
+CHN,China,Eastern Asia,156
+CXR,Christmas Island,Australia and New Zealand,162
+CCK,Cocos (Keeling) Islands,Australia and New Zealand,166
+COL,Colombia,Latin America and the Caribbean,170
+COM,Comoros,Sub-Saharan Africa,174
+COG,Congo,Sub-Saharan Africa,178
+COD,"Congo, Democratic Republic of the",Sub-Saharan Africa,180
+COK,Cook Islands,Polynesia,184
+CRI,Costa Rica,Latin America and the Caribbean,188
+CIV,Côte d'Ivoire,Sub-Saharan Africa,384
+HRV,Croatia,Southern Europe,191
+CUB,Cuba,Latin America and the Caribbean,192
+CUW,Curaçao,Latin America and the Caribbean,531
+CYP,Cyprus,Western Asia,196
+CZE,Czechia,Eastern Europe,203
+DNK,Denmark,Northern Europe,208
+DJI,Djibouti,Sub-Saharan Africa,262
+DMA,Dominica,Latin America and the Caribbean,212
+DOM,Dominican Republic,Latin America and the Caribbean,214
+ECU,Ecuador,Latin America and the Caribbean,218
+EGY,Egypt,Northern Africa,818
+SLV,El Salvador,Latin America and the Caribbean,222
+GNQ,Equatorial Guinea,Sub-Saharan Africa,226
+ERI,Eritrea,Sub-Saharan Africa,232
+EST,Estonia,Northern Europe,233
+SWZ,Eswatini,Sub-Saharan Africa,748
+ETH,Ethiopia,Sub-Saharan Africa,231
+FLK,Falkland Islands (Malvinas),Latin America and the Caribbean,238
+FRO,Faroe Islands,Northern Europe,234
+FJI,Fiji,Melanesia,242
+FIN,Finland,Northern Europe,246
+FRA,France,Western Europe,250
+GUF,French Guiana,Latin America and the Caribbean,254
+PYF,French Polynesia,Polynesia,258
+ATF,French Southern Territories,Sub-Saharan Africa,260
+GAB,Gabon,Sub-Saharan Africa,266
+GMB,Gambia,Sub-Saharan Africa,270
+GEO,Georgia,Western Asia,268
+DEU,Germany,Western Europe,276
+GHA,Ghana,Sub-Saharan Africa,288
+GIB,Gibraltar,Southern Europe,292
+GRC,Greece,Southern Europe,300
+GRL,Greenland,Northern America,304
+GRD,Grenada,Latin America and the Caribbean,308
+GLP,Guadeloupe,Latin America and the Caribbean,312
+GUM,Guam,Micronesia,316
+GTM,Guatemala,Latin America and the Caribbean,320
+GGY,Guernsey,Northern Europe,831
+GIN,Guinea,Sub-Saharan Africa,324
+GNB,Guinea-Bissau,Sub-Saharan Africa,624
+GUY,Guyana,Latin America and the Caribbean,328
+HTI,Haiti,Latin America and the Caribbean,332
+HMD,Heard Island and McDonald Islands,Australia and New Zealand,334
+VAT,Holy See,Southern Europe,336
+HND,Honduras,Latin America and the Caribbean,340
+HKG,Hong Kong,Eastern Asia,344
+HUN,Hungary,Eastern Europe,348
+ISL,Iceland,Northern Europe,352
+IND,India,Southern Asia,356
+IDN,Indonesia,South-eastern Asia,360
+IRN,"Iran, Islamic Republic of",Southern Asia,364
+IRQ,Iraq,Western Asia,368
+IRL,Ireland,Northern Europe,372
+IMN,Isle of Man,Northern Europe,833
+ISR,Israel,Western Asia,376
+ITA,Italy,Southern Europe,380
+JAM,Jamaica,Latin America and the Caribbean,388
+JPN,Japan,Eastern Asia,392
+JEY,Jersey,Northern Europe,832
+JOR,Jordan,Western Asia,400
+KAZ,Kazakhstan,Central Asia,398
+KEN,Kenya,Sub-Saharan Africa,404
+KIR,Kiribati,Micronesia,296
+PRK,"Korea, Democratic People's Republic of",Eastern Asia,408
+KOR,"Korea, Republic of",Eastern Asia,410
+KWT,Kuwait,Western Asia,414
+KGZ,Kyrgyzstan,Central Asia,417
+LAO,Lao People's Democratic Republic,South-eastern Asia,418
+LVA,Latvia,Northern Europe,428
+LBN,Lebanon,Western Asia,422
+LSO,Lesotho,Sub-Saharan Africa,426
+LBR,Liberia,Sub-Saharan Africa,430
+LBY,Libya,Northern Africa,434
+LIE,Liechtenstein,Western Europe,438
+LTU,Lithuania,Northern Europe,440
+LUX,Luxembourg,Western Europe,442
+MAC,Macao,Eastern Asia,446
+MDG,Madagascar,Sub-Saharan Africa,450
+MWI,Malawi,Sub-Saharan Africa,454
+MYS,Malaysia,South-eastern Asia,458
+MDV,Maldives,Southern Asia,462
+MLI,Mali,Sub-Saharan Africa,466
+MLT,Malta,Southern Europe,470
+MHL,Marshall Islands,Micronesia,584
+MTQ,Martinique,Latin America and the Caribbean,474
+MRT,Mauritania,Sub-Saharan Africa,478
+MUS,Mauritius,Sub-Saharan Africa,480
+MYT,Mayotte,Sub-Saharan Africa,175
+MEX,Mexico,Latin America and the Caribbean,484
+FSM,"Micronesia, Federated States of",Micronesia,583
+MDA,"Moldova, Republic of",Eastern Europe,498
+MCO,Monaco,Western Europe,492
+MNG,Mongolia,Eastern Asia,496
+MNE,Montenegro,Southern Europe,499
+MSR,Montserrat,Latin America and the Caribbean,500
+MAR,Morocco,Northern Africa,504
+MOZ,Mozambique,Sub-Saharan Africa,508
+MMR,Myanmar,South-eastern Asia,104
+NAM,Namibia,Sub-Saharan Africa,516
+NRU,Nauru,Micronesia,520
+NPL,Nepal,Southern Asia,524
+NLD,"Netherlands, Kingdom of the",Western Europe,528
+NCL,New Caledonia,Melanesia,540
+NZL,New Zealand,Australia and New Zealand,554
+NIC,Nicaragua,Latin America and the Caribbean,558
+NER,Niger,Sub-Saharan Africa,562
+NGA,Nigeria,Sub-Saharan Africa,566
+NIU,Niue,Polynesia,570
+NFK,Norfolk Island,Australia and New Zealand,574
+MKD,North Macedonia,Southern Europe,807
+MNP,Northern Mariana Islands,Micronesia,580
+NOR,Norway,Northern Europe,578
+OMN,Oman,Western Asia,512
+PAK,Pakistan,Southern Asia,586
+PLW,Palau,Micronesia,585
+PSE,"Palestine, State of",Western Asia,275
+PAN,Panama,Latin America and the Caribbean,591
+PNG,Papua New Guinea,Melanesia,598
+PRY,Paraguay,Latin America and the Caribbean,600
+PER,Peru,Latin America and the Caribbean,604
+PHL,Philippines,South-eastern Asia,608
+PCN,Pitcairn,Polynesia,612
+POL,Poland,Eastern Europe,616
+PRT,Portugal,Southern Europe,620
+PRI,Puerto Rico,Latin America and the Caribbean,630
+QAT,Qatar,Western Asia,634
+REU,Réunion,Sub-Saharan Africa,638
+ROU,Romania,Eastern Europe,642
+RUS,Russian Federation,Eastern Europe,643
+RWA,Rwanda,Sub-Saharan Africa,646
+BLM,Saint Barthélemy,Latin America and the Caribbean,652
+SHN,"Saint Helena, Ascension and Tristan da Cunha",Sub-Saharan Africa,654
+KNA,Saint Kitts and Nevis,Latin America and the Caribbean,659
+LCA,Saint Lucia,Latin America and the Caribbean,662
+MAF,Saint Martin (French part),Latin America and the Caribbean,663
+SPM,Saint Pierre and Miquelon,Northern America,666
+VCT,Saint Vincent and the Grenadines,Latin America and the Caribbean,670
+WSM,Samoa,Polynesia,882
+SMR,San Marino,Southern Europe,674
+STP,Sao Tome and Principe,Sub-Saharan Africa,678
+SAU,Saudi Arabia,Western Asia,682
+SEN,Senegal,Sub-Saharan Africa,686
+SRB,Serbia,Southern Europe,688
+SYC,Seychelles,Sub-Saharan Africa,690
+SLE,Sierra Leone,Sub-Saharan Africa,694
+SGP,Singapore,South-eastern Asia,702
+SXM,Sint Maarten (Dutch part),Latin America and the Caribbean,534
+SVK,Slovakia,Eastern Europe,703
+SVN,Slovenia,Southern Europe,705
+SLB,Solomon Islands,Melanesia,90
+SOM,Somalia,Sub-Saharan Africa,706
+ZAF,South Africa,Sub-Saharan Africa,710
+SGS,South Georgia and the South Sandwich Islands,Latin America and the Caribbean,239
+SSD,South Sudan,Sub-Saharan Africa,728
+ESP,Spain,Southern Europe,724
+LKA,Sri Lanka,Southern Asia,144
+SDN,Sudan,Northern Africa,729
+SUR,Suriname,Latin America and the Caribbean,740
+SJM,Svalbard and Jan Mayen,Northern Europe,744
+SWE,Sweden,Northern Europe,752
+CHE,Switzerland,Western Europe,756
+SYR,Syrian Arab Republic,Western Asia,760
+TWN,"Taiwan, Province of China",Antarctica,158
+TJK,Tajikistan,Central Asia,762
+TZA,"Tanzania, United Republic of",Sub-Saharan Africa,834
+THA,Thailand,South-eastern Asia,764
+TLS,Timor-Leste,South-eastern Asia,626
+TGO,Togo,Sub-Saharan Africa,768
+TKL,Tokelau,Polynesia,772
+TON,Tonga,Polynesia,776
+TTO,Trinidad and Tobago,Latin America and the Caribbean,780
+TUN,Tunisia,Northern Africa,788
+TUR,Türkiye,Western Asia,792
+TKM,Turkmenistan,Central Asia,795
+TCA,Turks and Caicos Islands,Latin America and the Caribbean,796
+TUV,Tuvalu,Polynesia,798
+UGA,Uganda,Sub-Saharan Africa,800
+UKR,Ukraine,Eastern Europe,804
+ARE,United Arab Emirates,Western Asia,784
+GBR,United Kingdom of Great Britain and Northern Ireland,Northern Europe,826
+USA,United States of America,Northern America,840
+UMI,United States Minor Outlying Islands,Micronesia,581
+URY,Uruguay,Latin America and the Caribbean,858
+UZB,Uzbekistan,Central Asia,860
+VUT,Vanuatu,Melanesia,548
+VEN,"Venezuela, Bolivarian Republic of",Latin America and the Caribbean,862
+VNM,Viet Nam,South-eastern Asia,704
+VGB,Virgin Islands (British),Latin America and the Caribbean,92
+VIR,Virgin Islands (U.S.),Latin America and the Caribbean,850
+WLF,Wallis and Futuna,Polynesia,876
+ESH,Western Sahara,Northern Africa,732
+YEM,Yemen,Western Asia,887
+ZMB,Zambia,Sub-Saharan Africa,894
+ZWE,Zimbabwe,Sub-Saharan Africa,716

@@ -1,0 +1,383 @@
+RecordID,TableName,ColumnName,SQLType,Role,Definition
+1,DimEnergySource,EnergySourceID,INTEGER,PK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+2,DimEnergySource,EnergySourceName,TEXT,Attribute,Energy Source Name
+3,DimEnergySource,EnergyGroup,TEXT,Attribute,Bioenergy is renewable; lifecycle intensity depends on feedstock and land use.
+4,DimEnergySource,EnergySubcategory,TEXT,Attribute,Energy Subcategory
+5,DimEnergySource,OriginalEnergyProduct,TEXT,Attribute,Original Energy Product
+6,DimEnergySource,RenewableFlag,INTEGER,Attribute,Renewable Flag
+7,DimEnergySource,LowCarbonFlag,INTEGER,Attribute,Low Carbon Flag
+8,DimEnergySource,FossilFlag,INTEGER,Attribute,Fossil Flag
+9,DimEnergySource,PrimaryOrSecondary,TEXT,Attribute,Primary Or Secondary
+10,DimEnergySource,DefaultUnit,TEXT,Attribute,Default Unit
+11,DimSector,SectorID,INTEGER,PK,Nullable. Set on end-use or power-sector records.
+12,DimSector,SectorName,TEXT,Attribute,Sector Name
+13,DimRegion,RegionID,TEXT,PK,Region ID
+14,DimRegion,Continent,TEXT,Attribute,Continent
+15,DimCountry,CountryID,TEXT,PK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+16,DimCountry,CountryName,TEXT,Attribute,Country Name
+17,DimCountry,RegionID,TEXT,FK,Region ID
+18,DimCountry,M49,INTEGER,Attribute,M49
+19,DimYear,Year,INTEGER,PK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+20,DimYear,Period,TEXT,Attribute,Period
+21,DimTradePartner,PartnerID,INTEGER,PK,Partner ID
+22,DimTradePartner,PartnerName,TEXT,Attribute,Partner Name
+23,DimEnergyFlow,FlowID,TEXT,PK,Flow ID
+24,DimEnergyFlow,FlowName,TEXT,Attribute,Flow Name
+25,EnergyProductMapping,RecordID,INTEGER,PK,Record ID
+26,EnergyProductMapping,Publisher,TEXT,Attribute,Publisher
+27,EnergyProductMapping,OriginalEnergyProduct,TEXT,Attribute,Original Energy Product
+28,EnergyProductMapping,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+29,EnergyProductMapping,Metric,TEXT,Attribute,Metric
+30,EnergyProductMapping,Scope,TEXT,Attribute,Scope
+31,Egypt2040PolicyTargets,TargetID,INTEGER,PK,Target ID
+32,Egypt2040PolicyTargets,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+33,Egypt2040PolicyTargets,TargetYear,INTEGER,FK,Target Year
+34,Egypt2040PolicyTargets,Indicator,TEXT,Attribute,Indicator
+35,Egypt2040PolicyTargets,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+36,Egypt2040PolicyTargets,TargetValue,REAL,Attribute,Target Value
+37,Egypt2040PolicyTargets,Unit,TEXT,FK,Unit
+38,Egypt2040PolicyTargets,MetricDefinition,TEXT,Attribute,Metric Definition
+39,Egypt2040PolicyTargets,PublicationDate,TEXT,Attribute,Publication Date
+40,Egypt2040PolicyTargets,SourceURL,TEXT,Attribute,Source URL
+41,Egypt2040PolicyTargets,PolicyVersion,TEXT,Attribute,Policy Version
+42,Egypt2040PolicyTargets,TargetStatus,TEXT,Attribute,Target Status
+43,DimScenario,ScenarioID,INTEGER,PK,Scenario ID
+44,DimScenario,ScenarioName,TEXT,Attribute,Scenario Name
+45,DimScenario,Design,TEXT,Attribute,Design
+46,ForecastBacktest,RecordID,INTEGER,PK,Record ID
+47,ForecastBacktest,Indicator,TEXT,Attribute,Indicator
+48,ForecastBacktest,TrainThrough,INTEGER,Attribute,Train Through
+49,ForecastBacktest,TestYear,INTEGER,Attribute,Test Year
+50,ForecastBacktest,Prediction,REAL,Attribute,Prediction
+51,ForecastBacktest,Actual,REAL,Attribute,Actual
+52,ForecastBacktest,AbsolutePctError,REAL,Attribute,Absolute Pct Error
+53,ScenarioAssumptions,ScenarioID,INTEGER,PK,Scenario ID
+54,ScenarioAssumptions,DemandGrowth,REAL,Attribute,Demand Growth
+55,ScenarioAssumptions,RealGDPGrowth,REAL,Attribute,Real GDPGrowth
+56,ScenarioAssumptions,PopulationGrowth,REAL,Attribute,Population Growth
+57,ScenarioAssumptions,HistoricalIntensityGrowth,REAL,Attribute,Historical Intensity Growth
+58,ScenarioAssumptions,AnnualEfficiencyGain,REAL,Attribute,Annual Efficiency Gain
+59,ScenarioAssumptions,FinalDemandGrowth,REAL,Attribute,Final Demand Growth
+60,ScenarioAssumptions,WindCF,REAL,Attribute,Wind CF
+61,ScenarioAssumptions,SolarCF,REAL,Attribute,Solar CF
+62,ScenarioAssumptions,HydroCF,REAL,Attribute,Hydro CF
+63,ScenarioAssumptions,NuclearCF,REAL,Attribute,Nuclear CF
+64,ScenarioAssumptions,BalanceBaseYear,INTEGER,Attribute,Balance Base Year
+65,ScenarioAssumptions,Basis,TEXT,Attribute,Basis
+66,ForecastTargetComparison,RecordID,INTEGER,PK,Record ID
+67,ForecastTargetComparison,ScenarioID,INTEGER,FK,Scenario ID
+68,ForecastTargetComparison,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+69,ForecastTargetComparison,TargetYear,INTEGER,FK,Target Year
+70,ForecastTargetComparison,ForecastRenewableShare,REAL,Attribute,Forecast Renewable Share
+71,ForecastTargetComparison,BenchmarkShare,REAL,Attribute,Benchmark Share
+72,ForecastTargetComparison,Gap_pp,REAL,Attribute,"Forecast share less endpoint share, percentage points."
+73,ForecastTargetComparison,PositionVsBenchmark,TEXT,Attribute,Comparison to the specified endpoint; interpret achievement in TargetYear only.
+74,ForecastTargetComparison,RenewableCapacity_GW,REAL,Attribute,Renewable Capacity GW
+75,ForecastTargetComparison,BenchmarkNamedRenewables_GW,REAL,Attribute,"Sum of solar, wind and hydro targets (68.1 GW)."
+76,ForecastTargetComparison,CapacityGap_GW,REAL,Attribute,Capacity Gap GW
+77,ForecastTargetComparison,RequiredAnnualAddition_GW,REAL,Attribute,(68.1 GW - current portfolio GW) / years remaining; blank in endpoint year.
+78,ForecastSensitivity,RecordID,INTEGER,PK,Record ID
+79,ForecastSensitivity,ScenarioID,INTEGER,FK,Scenario ID
+80,ForecastSensitivity,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+81,ForecastSensitivity,WindCFChange,REAL,Attribute,Wind CFChange
+82,ForecastSensitivity,RenewableGenerationSharePct,REAL,Attribute,Renewable Generation Share Pct
+83,ForecastSensitivity,Interpretation,TEXT,Attribute,Interpretation
+84,FactElectricityGeneration,RecordID,INTEGER,PK,Record ID
+85,FactElectricityGeneration,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+86,FactElectricityGeneration,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+87,FactElectricityGeneration,Indicator,TEXT,Attribute,Indicator
+88,FactElectricityGeneration,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+89,FactElectricityGeneration,Unit,TEXT,FK,Unit
+90,FactElectricityGeneration,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+91,FactElectricityGeneration,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+92,FactElectricityGeneration,DataStatus,TEXT,Attribute,Data Status
+93,FactElectricityGeneration,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+94,FactElectricityGeneration,EstimationMethod,TEXT,Attribute,Estimation Method
+95,FactElectricityGeneration,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+96,FactElectricityGeneration,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+97,FactElectricityGeneration,OriginalUnit,TEXT,Attribute,Original Unit
+98,FactElectricityGeneration,OriginalSeries,TEXT,Attribute,Field in archived provider dataset.
+99,FactElectricityGeneration,GenerationShare_Percent,REAL,Attribute,100 × source GWh / published total generation. Null for invalid denominators.
+100,FactEnergyConsumption,RecordID,INTEGER,PK,Record ID
+101,FactEnergyConsumption,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+102,FactEnergyConsumption,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+103,FactEnergyConsumption,Indicator,TEXT,Attribute,Indicator
+104,FactEnergyConsumption,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+105,FactEnergyConsumption,Unit,TEXT,FK,Unit
+106,FactEnergyConsumption,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+107,FactEnergyConsumption,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+108,FactEnergyConsumption,DataStatus,TEXT,Attribute,Data Status
+109,FactEnergyConsumption,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+110,FactEnergyConsumption,EstimationMethod,TEXT,Attribute,Estimation Method
+111,FactEnergyConsumption,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+112,FactEnergyConsumption,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+113,FactEnergyConsumption,OriginalUnit,TEXT,Attribute,Original Unit
+114,FactEnergyConsumption,OriginalSeries,TEXT,Attribute,Field in archived provider dataset.
+115,FactPrimaryEnergyProduction,RecordID,INTEGER,PK,Record ID
+116,FactPrimaryEnergyProduction,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+117,FactPrimaryEnergyProduction,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+118,FactPrimaryEnergyProduction,Indicator,TEXT,Attribute,Indicator
+119,FactPrimaryEnergyProduction,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+120,FactPrimaryEnergyProduction,Unit,TEXT,FK,Unit
+121,FactPrimaryEnergyProduction,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+122,FactPrimaryEnergyProduction,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+123,FactPrimaryEnergyProduction,DataStatus,TEXT,Attribute,Data Status
+124,FactPrimaryEnergyProduction,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+125,FactPrimaryEnergyProduction,EstimationMethod,TEXT,Attribute,Estimation Method
+126,FactPrimaryEnergyProduction,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+127,FactPrimaryEnergyProduction,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+128,FactPrimaryEnergyProduction,OriginalUnit,TEXT,Attribute,Original Unit
+129,FactPrimaryEnergyProduction,OriginalSeries,TEXT,Attribute,Field in archived provider dataset.
+130,FactNationalIndicators,RecordID,INTEGER,PK,Record ID
+131,FactNationalIndicators,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+132,FactNationalIndicators,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+133,FactNationalIndicators,Indicator,TEXT,Attribute,Indicator
+134,FactNationalIndicators,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+135,FactNationalIndicators,Unit,TEXT,FK,Unit
+136,FactNationalIndicators,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+137,FactNationalIndicators,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+138,FactNationalIndicators,DataStatus,TEXT,Attribute,Data Status
+139,FactNationalIndicators,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+140,FactNationalIndicators,EstimationMethod,TEXT,Attribute,Estimation Method
+141,FactNationalIndicators,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+142,FactNationalIndicators,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+143,FactNationalIndicators,OriginalUnit,TEXT,Attribute,Original Unit
+144,FactCO2Emissions,RecordID,INTEGER,PK,Record ID
+145,FactCO2Emissions,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+146,FactCO2Emissions,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+147,FactCO2Emissions,Indicator,TEXT,Attribute,Indicator
+148,FactCO2Emissions,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+149,FactCO2Emissions,Unit,TEXT,FK,Unit
+150,FactCO2Emissions,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+151,FactCO2Emissions,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+152,FactCO2Emissions,DataStatus,TEXT,Attribute,Data Status
+153,FactCO2Emissions,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+154,FactCO2Emissions,EstimationMethod,TEXT,Attribute,Estimation Method
+155,FactCO2Emissions,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+156,FactCO2Emissions,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+157,FactCO2Emissions,OriginalUnit,TEXT,Attribute,Original Unit
+158,FactCO2Emissions,OriginalSeries,TEXT,Attribute,Field in archived provider dataset.
+159,FactEconomicIndicators,RecordID,INTEGER,PK,Record ID
+160,FactEconomicIndicators,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+161,FactEconomicIndicators,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+162,FactEconomicIndicators,Indicator,TEXT,Attribute,Indicator
+163,FactEconomicIndicators,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+164,FactEconomicIndicators,Unit,TEXT,FK,Unit
+165,FactEconomicIndicators,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+166,FactEconomicIndicators,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+167,FactEconomicIndicators,DataStatus,TEXT,Attribute,Data Status
+168,FactEconomicIndicators,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+169,FactEconomicIndicators,EstimationMethod,TEXT,Attribute,Estimation Method
+170,FactEconomicIndicators,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+171,FactEconomicIndicators,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+172,FactEconomicIndicators,OriginalUnit,TEXT,Attribute,Original Unit
+173,FactEnergyRevenue,RecordID,INTEGER,PK,Record ID
+174,FactEnergyRevenue,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+175,FactEnergyRevenue,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+176,FactEnergyRevenue,Indicator,TEXT,Attribute,Indicator
+177,FactEnergyRevenue,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+178,FactEnergyRevenue,Unit,TEXT,FK,Unit
+179,FactEnergyRevenue,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+180,FactEnergyRevenue,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+181,FactEnergyRevenue,DataStatus,TEXT,Attribute,Data Status
+182,FactEnergyRevenue,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+183,FactEnergyRevenue,EstimationMethod,TEXT,Attribute,Estimation Method
+184,FactEnergyRevenue,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+185,FactEnergyRevenue,OriginalValue,TEXT,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+186,FactEnergyRevenue,OriginalUnit,TEXT,Attribute,Original Unit
+187,FactEnergyRevenue,SupportingSourceID,TEXT,FK,Supporting Source ID
+188,FactInstalledCapacity,RecordID,INTEGER,PK,Record ID
+189,FactInstalledCapacity,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+190,FactInstalledCapacity,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+191,FactInstalledCapacity,Indicator,TEXT,Attribute,Indicator
+192,FactInstalledCapacity,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+193,FactInstalledCapacity,Unit,TEXT,FK,Unit
+194,FactInstalledCapacity,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+195,FactInstalledCapacity,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+196,FactInstalledCapacity,DataStatus,TEXT,Attribute,Data Status
+197,FactInstalledCapacity,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+198,FactInstalledCapacity,EstimationMethod,TEXT,Attribute,Estimation Method
+199,FactInstalledCapacity,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+200,FactInstalledCapacity,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+201,FactInstalledCapacity,OriginalUnit,TEXT,Attribute,Original Unit
+202,FactInstalledCapacity,PeriodBasis,TEXT,Attribute,Period Basis
+203,FactInstalledCapacity,OriginalSeries,TEXT,Attribute,Field in archived provider dataset.
+204,FactEnergyPrices,RecordID,INTEGER,PK,Record ID
+205,FactEnergyPrices,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+206,FactEnergyPrices,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+207,FactEnergyPrices,Indicator,TEXT,Attribute,Indicator
+208,FactEnergyPrices,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+209,FactEnergyPrices,Unit,TEXT,FK,Unit
+210,FactEnergyPrices,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+211,FactEnergyPrices,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+212,FactEnergyPrices,DataStatus,TEXT,Attribute,Data Status
+213,FactEnergyPrices,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+214,FactEnergyPrices,EstimationMethod,TEXT,Attribute,Estimation Method
+215,FactEnergyPrices,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+216,FactEnergyPrices,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+217,FactEnergyPrices,OriginalUnit,TEXT,Attribute,Original Unit
+218,FactEnergyPrices,Market,TEXT,Attribute,Market
+219,FactEnergyTrade,RecordID,INTEGER,PK,Record ID
+220,FactEnergyTrade,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+221,FactEnergyTrade,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+222,FactEnergyTrade,Indicator,TEXT,Attribute,Indicator
+223,FactEnergyTrade,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+224,FactEnergyTrade,Unit,TEXT,FK,Unit
+225,FactEnergyTrade,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+226,FactEnergyTrade,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+227,FactEnergyTrade,DataStatus,TEXT,Attribute,Data Status
+228,FactEnergyTrade,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+229,FactEnergyTrade,EstimationMethod,TEXT,Attribute,Estimation Method
+230,FactEnergyTrade,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+231,FactEnergyTrade,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+232,FactEnergyTrade,OriginalUnit,TEXT,Attribute,Original Unit
+233,FactEnergyTrade,PartnerID,INTEGER,FK,Partner ID
+234,FactEnergyTrade,TradeFlow,TEXT,Attribute,Trade Flow
+235,FactEnergyTrade,HSCode,TEXT,Attribute,Commodity heading; 2711 overlaps its 6-digit children. Filter one level.
+236,FactEnergyTrade,HSVersion,TEXT,Attribute,HSVersion
+237,FactEnergyTrade,TradeQuantity_kg,REAL,Attribute,Comtrade net weight. Missing or nonpositive source weights suppressed.
+238,FactEnergyTrade,WeightEstimated,INTEGER,Attribute,Weight Estimated
+239,FactEnergyTrade,PartnerScope,TEXT,Attribute,World partner totals overlap bilateral flows.
+240,FactRenewableInvestment,RecordID,INTEGER,PK,Record ID
+241,FactRenewableInvestment,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+242,FactRenewableInvestment,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+243,FactRenewableInvestment,Indicator,TEXT,Attribute,Indicator
+244,FactRenewableInvestment,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+245,FactRenewableInvestment,Unit,TEXT,FK,Unit
+246,FactRenewableInvestment,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+247,FactRenewableInvestment,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+248,FactRenewableInvestment,DataStatus,TEXT,Attribute,Data Status
+249,FactRenewableInvestment,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+250,FactRenewableInvestment,EstimationMethod,TEXT,Attribute,Estimation Method
+251,FactRenewableInvestment,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+252,FactRenewableInvestment,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+253,FactRenewableInvestment,OriginalUnit,TEXT,Attribute,Original Unit
+254,FactRenewableInvestment,OriginalProduct,TEXT,Attribute,Source product; totals and components overlap.
+255,FactEnergyBalance,RecordID,INTEGER,PK,Record ID
+256,FactEnergyBalance,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+257,FactEnergyBalance,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+258,FactEnergyBalance,Indicator,TEXT,Attribute,Indicator
+259,FactEnergyBalance,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+260,FactEnergyBalance,Unit,TEXT,FK,Unit
+261,FactEnergyBalance,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+262,FactEnergyBalance,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+263,FactEnergyBalance,DataStatus,TEXT,Attribute,Data Status
+264,FactEnergyBalance,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+265,FactEnergyBalance,EstimationMethod,TEXT,Attribute,Estimation Method
+266,FactEnergyBalance,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+267,FactEnergyBalance,OriginalValue,INTEGER,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+268,FactEnergyBalance,OriginalUnit,TEXT,Attribute,Original Unit
+269,FactEnergyBalance,OriginalProduct,TEXT,Attribute,Source product; totals and components overlap.
+270,FactEnergyBalance,OriginalFlow,TEXT,Attribute,Original Flow
+271,FactEnergyBalance,DataScope,TEXT,Attribute,"Total energy, renewable subtotal or disaggregated original product. Filter one scope."
+272,FactEnergyBalance,FlowID,TEXT,FK,Flow ID
+273,FactSectorEnergyConsumption,RecordID,INTEGER,PK,Record ID
+274,FactSectorEnergyConsumption,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+275,FactSectorEnergyConsumption,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+276,FactSectorEnergyConsumption,Indicator,TEXT,Attribute,Indicator
+277,FactSectorEnergyConsumption,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+278,FactSectorEnergyConsumption,Unit,TEXT,FK,Unit
+279,FactSectorEnergyConsumption,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+280,FactSectorEnergyConsumption,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+281,FactSectorEnergyConsumption,DataStatus,TEXT,Attribute,Data Status
+282,FactSectorEnergyConsumption,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+283,FactSectorEnergyConsumption,EstimationMethod,TEXT,Attribute,Estimation Method
+284,FactSectorEnergyConsumption,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+285,FactSectorEnergyConsumption,OriginalValue,REAL,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+286,FactSectorEnergyConsumption,OriginalUnit,TEXT,Attribute,Original Unit
+287,FactSectorEnergyConsumption,OriginalProduct,TEXT,Attribute,Source product; totals and components overlap.
+288,FactSectorEnergyConsumption,OriginalFlow,TEXT,Attribute,Original Flow
+289,FactSectorEnergyConsumption,DataScope,TEXT,Attribute,"Total energy, renewable subtotal or disaggregated original product. Filter one scope."
+290,FactSectorEnergyConsumption,FlowID,TEXT,FK,Flow ID
+291,FactSectorEnergyConsumption,SupportingSourceID,TEXT,FK,Supporting Source ID
+292,FactGlobalAggregate,RecordID,INTEGER,PK,Record ID
+293,FactGlobalAggregate,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+294,FactGlobalAggregate,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+295,FactGlobalAggregate,Indicator,TEXT,Attribute,Indicator
+296,FactGlobalAggregate,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+297,FactGlobalAggregate,Unit,TEXT,FK,Unit
+298,FactGlobalAggregate,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+299,FactGlobalAggregate,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+300,FactGlobalAggregate,DataStatus,TEXT,Attribute,Data Status
+301,FactGlobalAggregate,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+302,FactGlobalAggregate,EstimationMethod,TEXT,Attribute,Estimation Method
+303,FactGlobalAggregate,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+304,FactGlobalAggregate,OriginalValue,TEXT,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+305,FactGlobalAggregate,OriginalUnit,TEXT,Attribute,Original Unit
+306,FactGlobalAggregate,ReportingAreas,INTEGER,Attribute,Number of ISO areas providing the relevant series and year.
+307,FactGlobalAggregate,UnderlyingTable,TEXT,Attribute,Underlying Table
+308,FactEnergyForecast,ForecastID,INTEGER,PK,Forecast ID
+309,FactEnergyForecast,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+310,FactEnergyForecast,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+311,FactEnergyForecast,Indicator,TEXT,Attribute,Indicator
+312,FactEnergyForecast,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+313,FactEnergyForecast,Unit,TEXT,FK,Unit
+314,FactEnergyForecast,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+315,FactEnergyForecast,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+316,FactEnergyForecast,DataStatus,TEXT,Attribute,Data Status
+317,FactEnergyForecast,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+318,FactEnergyForecast,EstimationMethod,TEXT,Attribute,Estimation Method
+319,FactEnergyForecast,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+320,FactEnergyForecast,OriginalValue,TEXT,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+321,FactEnergyForecast,OriginalUnit,TEXT,Attribute,Original Unit
+322,FactEnergyForecast,ScenarioID,INTEGER,FK,Scenario ID
+323,FactEnergyForecast,LowerBound,TEXT,Attribute,Lower Bound
+324,FactEnergyForecast,UpperBound,TEXT,Attribute,Upper Bound
+325,FactEnergyForecast,Assumptions,TEXT,Attribute,Assumptions
+326,FactSectorEmissions,RecordID,INTEGER,PK,Record ID
+327,FactSectorEmissions,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+328,FactSectorEmissions,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+329,FactSectorEmissions,Indicator,TEXT,Attribute,Indicator
+330,FactSectorEmissions,Value,REAL,Attribute,Numeric measure in Unit. Filter Indicator and intended scope before aggregation.
+331,FactSectorEmissions,Unit,TEXT,FK,Unit
+332,FactSectorEmissions,EnergySourceID,INTEGER,FK,"Nullable. A carrier, total, mixed heading or unallocated measure has no single source."
+333,FactSectorEmissions,SectorID,INTEGER,FK,Nullable. Set on end-use or power-sector records.
+334,FactSectorEmissions,DataStatus,TEXT,Attribute,Data Status
+335,FactSectorEmissions,SourceID,TEXT,FK,Primary raw file or source supporting the model; generated values are authored here.
+336,FactSectorEmissions,EstimationMethod,TEXT,Attribute,Estimation Method
+337,FactSectorEmissions,ConfidenceLevel,TEXT,Attribute,Qualitative provenance descriptor; no statistical probability.
+338,FactSectorEmissions,OriginalValue,TEXT,Attribute,"Value as disseminated, before unit conversion; generated values may have no raw observation."
+339,FactSectorEmissions,OriginalUnit,TEXT,Attribute,Original Unit
+340,DimUnit,Unit,TEXT,PK,Unit
+341,DimUnit,UnitDescription,TEXT,Attribute,Unit Description
+342,DataSourceCatalog,SourceID,TEXT,PK,Primary raw file or source supporting the model; generated values are authored here.
+343,DataSourceCatalog,Publisher,TEXT,Attribute,Publisher
+344,DataSourceCatalog,SourceURL,TEXT,Attribute,Source URL
+345,DataSourceCatalog,PublicationOrUpdateDate,TEXT,Attribute,Publication Or Update Date
+346,DataSourceCatalog,RetrievalDate,TEXT,Attribute,Retrieval Date
+347,DataSourceCatalog,FirstYearUsed,REAL,Attribute,First Year Used
+348,DataSourceCatalog,LastYearUsed,REAL,Attribute,Last Year Used
+349,DataSourceCatalog,SHA256,TEXT,Attribute,SHA256
+350,DataSourceCatalog,LicenseNotes,TEXT,Attribute,License Notes
+351,DataSourceCatalog,Limitations,TEXT,Attribute,Limitations
+352,EstimationMethodology,MethodID,INTEGER,PK,Method ID
+353,EstimationMethodology,Method,TEXT,Attribute,Method
+354,EstimationMethodology,Application,TEXT,Attribute,Application
+355,DataQualityLog,IssueID,INTEGER,PK,Issue ID
+356,DataQualityLog,PracticeTable,TEXT,Attribute,Practice Table
+357,DataQualityLog,PracticeRow,INTEGER,Attribute,Practice Row
+358,DataQualityLog,ColumnName,TEXT,Attribute,Column Name
+359,DataQualityLog,BeforeValue,TEXT,Attribute,Before Value
+360,DataQualityLog,AfterValue,TEXT,Attribute,After Value
+361,DataQualityLog,Issue,TEXT,Attribute,Issue
+362,ReconciliationAudit,RecordID,INTEGER,PK,Record ID
+363,ReconciliationAudit,CountryID,TEXT,FK,ISO 3166-1 alpha-3. Blank for world aggregates and international benchmarks.
+364,ReconciliationAudit,Year,INTEGER,FK,Calendar reporting year unless PeriodBasis marks fiscal year-end.
+365,ReconciliationAudit,CheckName,TEXT,Attribute,Check Name
+366,ReconciliationAudit,Residual,REAL,Attribute,"Difference under the named check, in Unit. Retained for inspection."
+367,ReconciliationAudit,Unit,TEXT,FK,Unit
+368,ReconciliationAudit,Result,TEXT,Attribute,Result
+369,TableCoverage,RecordID,INTEGER,PK,Record ID
+370,TableCoverage,TableName,TEXT,Attribute,Table Name
+371,TableCoverage,DataStatus,TEXT,Attribute,Data Status
+372,TableCoverage,Rows,INTEGER,Attribute,Rows
+373,TableCoverage,Areas,INTEGER,Attribute,Areas
+374,TableCoverage,FirstYear,INTEGER,Attribute,First Year
+375,TableCoverage,LastYear,INTEGER,Attribute,Last Year
+376,Relationships,RecordID,INTEGER,PK,Record ID
+377,Relationships,OneTable,TEXT,Attribute,One Table
+378,Relationships,PrimaryKey,TEXT,Attribute,Primary Key
+379,Relationships,ManyTable,TEXT,Attribute,Many Table
+380,Relationships,ForeignKey,TEXT,Attribute,Foreign Key
+381,Relationships,Cardinality,TEXT,Attribute,Cardinality
+382,Relationships,FilterDirection,TEXT,Attribute,Filter Direction

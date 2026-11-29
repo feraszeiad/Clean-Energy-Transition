@@ -1,0 +1,35 @@
+RecordID,Publisher,OriginalEnergyProduct,EnergySourceID,Metric,Scope
+1,owid.csv,solar_electricity,1.0,Electricity generation,See codebook.csv
+2,owid.csv,solar_consumption,1.0,Primary energy consumption,See codebook.csv
+3,owid.csv,wind_electricity,2.0,Electricity generation,See codebook.csv
+4,owid.csv,wind_consumption,2.0,Primary energy consumption,See codebook.csv
+5,owid.csv,hydro_electricity,3.0,Electricity generation,See codebook.csv
+6,owid.csv,hydro_consumption,3.0,Primary energy consumption,See codebook.csv
+7,owid.csv,biofuel_electricity,4.0,Electricity generation,See codebook.csv
+8,owid.csv,biofuel_consumption,4.0,Primary energy consumption,Biofuel consumption covers liquid biofuels only
+9,owid.csv,nuclear_electricity,6.0,Electricity generation,See codebook.csv
+10,owid.csv,nuclear_consumption,6.0,Primary energy consumption,See codebook.csv
+11,owid.csv,coal_electricity,7.0,Electricity generation,See codebook.csv
+12,owid.csv,coal_consumption,7.0,Primary energy consumption,See codebook.csv
+13,owid.csv,coal_production,7.0,Primary production,See codebook.csv
+14,owid.csv,oil_electricity,8.0,Electricity generation,See codebook.csv
+15,owid.csv,oil_consumption,8.0,Primary energy consumption,See codebook.csv
+16,owid.csv,oil_production,8.0,Primary production,See codebook.csv
+17,owid.csv,gas_electricity,9.0,Electricity generation,See codebook.csv
+18,owid.csv,gas_consumption,9.0,Primary energy consumption,See codebook.csv
+19,owid.csv,gas_production,9.0,Primary production,See codebook.csv
+20,UN Energy Balances,Primary coal and peat,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+21,UN Energy Balances,Coal and peat products,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+22,UN Energy Balances,Primary Oil,8.0,Balance product,Classified
+23,UN Energy Balances,Oil Products,8.0,Balance product,Classified
+24,UN Energy Balances,Natural Gas,9.0,Balance product,Classified
+25,UN Energy Balances,Biofuels and waste,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+26,UN Energy Balances,Nuclear,6.0,Balance product,Classified
+27,UN Energy Balances,Electricity,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+28,UN Energy Balances,Heat,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+29,UN Energy Balances,Total energy,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+30,UN Energy Balances,of which renewables,,Balance product,"Mixed products, carriers and totals retain a blank source ID"
+31,UN Comtrade,2701,7.0,Coal,Four-digit heading
+32,UN Comtrade,2709,8.0,Crude petroleum,Four-digit heading
+33,UN Comtrade,2710,8.0,Petroleum oils and preparations,Four-digit heading
+34,UN Comtrade,2711,,Petroleum gases including LPG and natural gas,HS 2711 needs six-digit detail for source attribution

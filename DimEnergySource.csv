@@ -1,0 +1,10 @@
+EnergySourceID,EnergySourceName,EnergyGroup,EnergySubcategory,OriginalEnergyProduct,RenewableFlag,LowCarbonFlag,FossilFlag,PrimaryOrSecondary,DefaultUnit
+1,Solar Energy,Renewable,See EnergyProductMapping,See fact or mapping,1,1,0,Product-dependent,TJ
+2,Wind Energy,Renewable,See EnergyProductMapping,See fact or mapping,1,1,0,Product-dependent,TJ
+3,Hydropower,Renewable,See EnergyProductMapping,See fact or mapping,1,1,0,Product-dependent,TJ
+4,Bioenergy,Renewable,See EnergyProductMapping,See fact or mapping,1,1,0,Product-dependent,TJ
+5,Geothermal Energy,Renewable,See EnergyProductMapping,See fact or mapping,1,1,0,Product-dependent,TJ
+6,Nuclear Energy,Low-carbon non-renewable,See EnergyProductMapping,See fact or mapping,0,1,0,Product-dependent,TJ
+7,Coal,Fossil fuels,See EnergyProductMapping,See fact or mapping,0,0,1,Product-dependent,TJ
+8,Oil,Fossil fuels,See EnergyProductMapping,See fact or mapping,0,0,1,Product-dependent,TJ
+9,Natural Gas,Fossil fuels,See EnergyProductMapping,See fact or mapping,0,0,1,Product-dependent,TJ

@@ -1,0 +1,18 @@
+Unit,UnitDescription
+%,Percent; never additive
+GW,Gigawatt
+GWh,Gigawatt-hour
+MW,Megawatt
+Mt CO2,Mt CO2
+TJ,Terajoule; 1 TWh = 3600 TJ
+TWh,Terawatt-hour
+USD,Nominal US dollars
+USD/bbl,USD/bbl
+USD/mmbtu,USD/mmbtu
+USD/mt,USD/mt
+constant 2015 USD,constant 2015 USD
+constant 2023 USD,constant 2023 USD
+g CO2/kWh,g CO2/kWh
+kg CO2/GJ,kg CO2/GJ
+million constant 2023 USD,million constant 2023 USD
+people,people
