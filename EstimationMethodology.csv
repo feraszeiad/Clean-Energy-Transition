@@ -1,8 +1,0 @@
-MethodID,Method,Application
-1,Published,As disseminated; upstream modeling or preliminary status can be unspecified. Consult raw source and series.
-2,Observed,Unstarred numeric cell in published UN energy balance.
-3,Estimated,UNSD starred estimates; SDG estimated nature; WDI cross-source trade value proxy; interpolation where neighbors exist.
-4,Calculated,Coverage-limited world sum across ISO countries/territories. ReportingAreas supplies denominator.
-5,Synthetic,2023 Egyptian sector totals scaled by observed electricity-demand change for the 2024–25 cleaning/model exercise.
-6,Forecast,Deterministic annual scenario conditional on assumptions. Bounds null; no probabilistic intervals fitted.
-7,Preliminary,Only used when supported by provider flags. Calendar 2025 alone does not establish provisional status.
