@@ -32,10 +32,8 @@ This project is developed collaboratively by the following team members:
 
 ## 🛠️ Tools & Technologies
 
-* **Python:** Data analysis and exploration.
-* **Pandas:** Data cleaning and transformation.
-* **SQL:** Data querying and analysis.
-* **Power BI:** Interactive dashboards and data visualization.
+* **SQL:** Data modeling and analysis.
+* **Power BI:** Interactive dashboards, Data cleaning and transformation.
 
 ## 📊 Key Areas of Analysis
 
