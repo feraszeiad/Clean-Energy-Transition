@@ -10,12 +10,17 @@ This project analyzes Egypt’s transition toward clean energy, focusing on rene
 
 This project is developed collaboratively by the following team members:
 
-* **Feras Zeiad Aly Khalil** — Team Leader 
-* **Haneen Mohammed Ali Atta** — Team Member
-* **Moamen Mohamed Abdel Aziz Ahmed** — Team Member
-* **Nagham Hamdy Mohamed** — Team Member
-* **Mennatullah Amr Hamdi Ali** — Team Member
+| Team Member | Role | Key Responsibilities |
+| :--- | :--- | :--- |
+| **Feras Zeiad Aly Khalil** | Team Leader & Lead Analyst | Data collection & preparation, data cleaning & transformation, DAX measures creation, and building 3 Power BI dashboards |
+| **Moamen Mohamed Abdel Aziz Ahmed** | Data Engineer & Analyst | Repository setup (GitHub), relational data modeling in SSMS using SQL, and building 1 Power BI dashboard |
+| **Haneen Mohammed Ali Atta** | Data Analyst | Dashboard development (1 Power BI dashboard) |
+| **Mennatullah Amr Hamdi Ali** | Data Analyst | Dashboard development (1 Power BI dashboard) |
+| **Nagham Hamdy Mohamed** | Presentation Specialist | Designing and preparing the final project presentation (PowerPoint) |
 
+## 👨‍🏫 Project Instructor
+
+- **Supervised by:** Eng. Mohamed Assem
 ## 🎯 Objectives
 
 * Analyze the growth of solar and other renewable energy sources in Egypt.
@@ -47,6 +52,36 @@ This project is developed collaboratively by the following team members:
 * What trends can be observed in electricity-related CO₂ emissions?
 * How do economic indicators change alongside renewable energy adoption?
 * How does Egypt’s energy transition compare with selected countries?
+## 📏 Key Metrics & Dashboard Coverage (KPIs)
+
+### 1. Global Energy Overview
+- **Global Scope:** 249 Countries Covered
+- **Total Energy Production:** 16.07B
+- **Total Energy Consumption:** 8.36B
+- **Total Electricity Generation:** 591.89M
+- **Total CO₂ Emissions:** 788.29K
+- **Renewable Energy Share:** 16.18%
+- **Key Visualizations:** Energy Consumption by Sector & Source, CO₂ Emissions by Country, Electricity Production vs. Consumption.
+
+### 2. Egypt Energy Overview
+- **Renewable Share:** 5.90% (Rank: 27)
+- **Production Rank:** 134 | **CO₂ Emissions Rank:** 149
+- **Production vs. Consumption:** 14.82M
+- **Key Visualizations:** Electricity Production by Source, Energy Consumption by Sector, CO₂ Emissions by Energy Source, Energy Sources Distribution.
+
+### 3. Egypt Trade & Economic Overview
+- **Total Renewable Investment:** $8.37B
+- **Macro Indicators (2025):** GDP ($355.26B), Population (118.37M), Inflation (14.07%)
+- **Trade & Cost Ratios:** Trade Balance / GDP: 0.94 (Rank: 121) | Energy Cost / GDP: 1.23 (Rank: 98)
+
+### 4. Global Energy Trade Benchmarking
+- **Average Global Indicators:** GDP ($333.96B), Average Population (33.42M), Average Inflation (5.73%)
+- **Trade Metrics:** Fuel Trade Balance ($698.84B), Average Energy Cost (2.82), Trade Balance / GDP (0.04)
+
+### 5. Egypt Predictive Modeling & Forecast (2040)
+- **Transition Axis:** Energy source evolution, net fuel imports, and energy dependence metrics.
+- **Impact Axis:** Projected CO₂ emissions and electricity generation mix distribution by source.
+- **Security Axis:** Renewable Share targets and Installed Capacity projections by energy source.
 
 ## 📂 Project Structure
 
