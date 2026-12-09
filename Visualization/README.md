@@ -1,5 +1,7 @@
-# Visualization
+## Power BI Dashboard
 
-This folder contains the visualizations and dashboards developed for the Clean Energy Transition project.
+The Clean Energy Transition project includes an interactive Power BI dashboard.
 
-It showcases key findings and analytical insights derived from the prepared datasets.
+**Download the Power BI File (.pbix):**
+
+[Download Clean Energy Transition.pbix](https://drive.google.com/file/d/1yRhGh89-o0bK8JvXvazr-F32sbdFDcvp/view?usp=sharing)
