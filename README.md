@@ -97,7 +97,7 @@ Clean-Energy-Transition/
 └── README.md
 ```
 
-## 🔍 Methodology
+## 🔍 Work plan
 
 1. Collect historical data from reliable energy, economic, and environmental sources.
 2. Clean, validate, and prepare datasets using Python and Pandas.
